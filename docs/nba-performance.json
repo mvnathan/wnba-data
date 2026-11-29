@@ -1,31 +1,77 @@
 {
-  "generated_at_utc": "2026-11-29T00:01:27.144282+00:00",
+  "generated_at_utc": "2026-11-29T03:15:57.764182+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 339,
+    "n": 341,
     "ml": {
-      "wins": 215,
-      "losses": 124,
+      "wins": 216,
+      "losses": 125,
       "pushes": 0,
-      "graded": 339,
-      "rate": 0.6342182890855457
+      "graded": 341,
+      "rate": 0.6334310850439883
     },
     "ats": {
       "wins": 22,
-      "losses": 35,
+      "losses": 36,
       "pushes": 0,
-      "graded": 57,
-      "rate": 0.38596491228070173
+      "graded": 58,
+      "rate": 0.3793103448275862
     },
     "ou": {
-      "wins": 22,
-      "losses": 34,
+      "wins": 23,
+      "losses": 35,
       "pushes": 0,
-      "graded": 56,
-      "rate": 0.39285714285714285
+      "graded": 58,
+      "rate": 0.39655172413793105
     }
   },
   "games": [
+    {
+      "game_id": "401910046",
+      "game_date_utc": "2026-11-28T22:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "home_abbr": "WSH",
+      "away_abbr": "ORL",
+      "prediction_issued_at": "2026-11-28T20:30:25.275437+00:00",
+      "prediction_commit": "b5239392",
+      "home_win_probability": 0.3680563322644192,
+      "predicted_margin": -3.8580293553971536,
+      "predicted_total": 226.57433814921114,
+      "actual_home_score": 91.0,
+      "actual_away_score": 116.0,
+      "actual_margin": -25.0,
+      "actual_total": 207.0,
+      "winner_correct": true,
+      "market_home_spread": 5.5,
+      "market_total": 218.5,
+      "market_bookmaker": "DraftKings",
+      "ats_result": "loss",
+      "ou_result": "loss"
+    },
+    {
+      "game_id": "401910047",
+      "game_date_utc": "2026-11-28T23:00Z",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Brooklyn Nets",
+      "home_abbr": "CHA",
+      "away_abbr": "BKN",
+      "prediction_issued_at": "2026-11-28T20:30:25.275437+00:00",
+      "prediction_commit": "b5239392",
+      "home_win_probability": 0.7017170644666646,
+      "predicted_margin": 6.657996748297756,
+      "predicted_total": 220.13562992294402,
+      "actual_home_score": 116.0,
+      "actual_away_score": 118.0,
+      "actual_margin": -2.0,
+      "actual_total": 234.0,
+      "winner_correct": false,
+      "market_home_spread": -6.5,
+      "market_total": 212.5,
+      "market_bookmaker": "DraftKings",
+      "ats_result": null,
+      "ou_result": "win"
+    },
     {
       "game_id": "401909332",
       "game_date_utc": "2026-11-28T02:00Z",
