@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-11-29T07:21:10.411231Z",
+  "generated_at_utc": "2026-11-29T20:29:40.273780Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1286,
-    "winner_accuracy": 0.6423017107309487,
-    "winner_auc": 0.6918043710021322,
-    "winner_log_loss": 0.642035795084644,
-    "winner_brier_score": 0.22365531169517883,
-    "spread_mae_games": 4.256609642301711,
-    "spread_bias_games": -0.005598755832037316,
-    "total_mae_games": 5.341990668740281,
-    "total_bias_games": -1.0463452566096423
+    "matches_evaluated": 1287,
+    "winner_accuracy": 0.6418026418026418,
+    "winner_auc": 0.6916661021541797,
+    "winner_log_loss": 0.6420872519791937,
+    "winner_brier_score": 0.22368165275058272,
+    "spread_mae_games": 4.256876456876457,
+    "spread_bias_games": -0.009168609168609166,
+    "total_mae_games": 5.338927738927739,
+    "total_bias_games": -1.0444444444444443
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.4216071428571429
     },
     "WTA": {
-      "matches_evaluated": 726,
-      "winner_accuracy": 0.6446280991735537,
-      "winner_auc": 0.6860989611809731,
-      "winner_log_loss": 0.6533488631652741,
-      "winner_brier_score": 0.2274223781680441,
-      "spread_mae_games": 4.585950413223141,
-      "spread_bias_games": 0.17272727272727273,
-      "total_mae_games": 5.060743801652892,
-      "total_bias_games": -1.528236914600551
+      "matches_evaluated": 727,
+      "winner_accuracy": 0.6437414030261348,
+      "winner_auc": 0.6858878235712881,
+      "winner_log_loss": 0.653424395428279,
+      "winner_brier_score": 0.22746382778541957,
+      "spread_mae_games": 4.585969738651994,
+      "spread_bias_games": 0.16616231086657499,
+      "total_mae_games": 5.055708390646492,
+      "total_bias_games": -1.5242090784044016
     }
   },
   "by_day": [
@@ -1056,6 +1056,18 @@
       "spread_bias_games": -7.9,
       "total_mae_games": 0.6999999999999993,
       "total_bias_games": 0.6999999999999993
+    },
+    {
+      "date": "2026-11-29",
+      "matches_evaluated": 1,
+      "winner_accuracy": 0.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.7082608183699934,
+      "winner_brier_score": 0.25755625000000004,
+      "spread_mae_games": 4.6,
+      "spread_bias_games": -4.6,
+      "total_mae_games": 1.3999999999999986,
+      "total_bias_games": 1.3999999999999986
     }
   ],
   "matches": [
@@ -44782,6 +44794,40 @@
       "absolute_margin_error": 7.9,
       "total_error": 0.6999999999999993,
       "absolute_total_error": 0.6999999999999993
+    },
+    {
+      "match_id": "186843",
+      "target_date": "2026-11-29",
+      "start_time_utc": "2026-11-29T16:00Z",
+      "tour": "WTA",
+      "tournament": "IEB+ Argentina Open",
+      "round": "Final",
+      "player_1": "Veronika Erjavec",
+      "player_2": "Guiomar Maristany Zuleta De Reales",
+      "player_1_rank": 106,
+      "player_2_rank": 178,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-11-29T07:20:43.654194+00:00",
+      "prediction_commit": "0cc3dc49",
+      "player_1_win_probability": 0.4925,
+      "predicted_winner": "Guiomar Maristany Zuleta De Reales",
+      "predicted_game_margin_player_1": -0.6,
+      "predicted_total_games": 21.4,
+      "actual_player_1": "Veronika Erjavec",
+      "actual_player_2": "Guiomar Maristany Zuleta De Reales",
+      "actual_player_1_games": 12.0,
+      "actual_player_2_games": 8.0,
+      "actual_margin_player_1": 4.0,
+      "actual_total_games": 20.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": false,
+      "brier_score": 0.25755625000000004,
+      "log_loss": 0.7082608183699934,
+      "margin_error": -4.6,
+      "absolute_margin_error": 4.6,
+      "total_error": 1.3999999999999986,
+      "absolute_total_error": 1.3999999999999986
     }
   ]
 }
