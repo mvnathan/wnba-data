@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-29T07:44:59.057825+00:00",
+  "generated_at_utc": "2026-11-29T20:44:17.214013+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 5,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2126552022552043717",
-  "newest_id": "2126925451293786199",
+  "since_id_used": "2126925451293786199",
+  "newest_id": "2127126312091627967",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,39 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2126925451293786199",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-11-29T06:25:18.000Z",
-      "text": "SHOUT OUT to Fournews for a masterful job winning the Westgate CFB \n\n62-29!\n\nGREAT JOB by Napa Mike and @NotTheeWillHill steering the Fezzik1 CFB Ship All Season Long to a 2nd place (61).\n\n\"Nobody \" does his Odysseus line (I am nobody!) and gets 3rd (60)\n\nDon't Forget Defending",
-      "url": "https://x.com/FezzikSports/status/2126925451293786199"
-    },
-    {
-      "post_id": "2126915450160529919",
+      "post_id": "2127126312091627967",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-11-29T05:45:34.000Z",
-      "text": "I had a model edge on this too and passed on it. Nets beat them on November 4th in a game I bet the Nets so I decided to pass on it and enjoy my Saturday afternoon. This team just can\u2019t score. There\u2019s just some teams in this league that are so dumpster fire that I\u2019d rather https://t.co/PZl8NE1x1G",
-      "url": "https://x.com/iamrahstradamus/status/2126915450160529919"
+      "published_at_utc": "2026-11-29T19:43:27.000Z",
+      "text": "Houston Texans Live ML +140 at the half.\n\nHate this Texans team and they've frustrated me all year but this is their season. I'm trusting them against a Ravens team that is 2-9 ATS in the 2nd half.",
+      "url": "https://x.com/iamrahstradamus/status/2127126312091627967"
     },
     {
-      "post_id": "2126897246084202508",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-11-29T04:33:13.000Z",
-      "text": "Tough beat for those on the Oregon ALT total OVER 27.5-240......",
-      "url": "https://x.com/FezzikSports/status/2126897246084202508"
-    },
-    {
-      "post_id": "2126823626565714232",
+      "post_id": "2127039814717632688",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-11-28T23:40:41.000Z",
-      "text": "Here's a raw footage of the Quad Studio Shooting Aftermath\n\nhttps://t.co/KUS8mz78Me\n\nJimmy Henchman is in the Green Jacket walking out of the studio with Puff with a hoodie over his head.......but somehow 2pac is UNHINGED despite seeing the person who set him up to be shot with",
-      "url": "https://x.com/iamrahstradamus/status/2126823626565714232"
-    },
-    {
-      "post_id": "2126815394451116199",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-11-28T23:07:59.000Z",
-      "text": "@katiebakes @TheStalwart It\u2019s crazy how many brackets pick Gonzaga, Xavier, and Villanova at an outsize rate in my contest every year. Never fails!",
-      "url": "https://x.com/wheatonbrando/status/2126815394451116199"
+      "published_at_utc": "2026-11-29T13:59:44.000Z",
+      "text": "@SalFrucci You clearly weren't around back then and aren't qualified to have this discussion.\n\nIn the Vibe Magazine 2pac said thug life is dead &amp; then Mobb Deep on Survival of the Fittest says \"thug life we're still living it\" with Puff popping up dancing. Then Puff goes in Vibe and says",
+      "url": "https://x.com/iamrahstradamus/status/2127039814717632688"
     }
   ],
   "promotion_thresholds": {
