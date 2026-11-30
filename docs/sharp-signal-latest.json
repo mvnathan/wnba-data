@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-29T20:44:17.214013+00:00",
+  "generated_at_utc": "2026-11-30T08:46:13.263875+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 0,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2126925451293786199",
+  "since_id_used": "2127126312091627967",
   "newest_id": "2127126312091627967",
   "accounts": {
     "@RufusPeabody": {
@@ -60,22 +60,7 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [
-    {
-      "post_id": "2127126312091627967",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-11-29T19:43:27.000Z",
-      "text": "Houston Texans Live ML +140 at the half.\n\nHate this Texans team and they've frustrated me all year but this is their season. I'm trusting them against a Ravens team that is 2-9 ATS in the 2nd half.",
-      "url": "https://x.com/iamrahstradamus/status/2127126312091627967"
-    },
-    {
-      "post_id": "2127039814717632688",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-11-29T13:59:44.000Z",
-      "text": "@SalFrucci You clearly weren't around back then and aren't qualified to have this discussion.\n\nIn the Vibe Magazine 2pac said thug life is dead &amp; then Mobb Deep on Survival of the Fittest says \"thug life we're still living it\" with Puff popping up dancing. Then Puff goes in Vibe and says",
-      "url": "https://x.com/iamrahstradamus/status/2127039814717632688"
-    }
-  ],
+  "candidate_posts": [],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
