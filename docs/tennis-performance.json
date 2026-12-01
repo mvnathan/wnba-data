@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-11-30T08:12:18.957514Z",
+  "generated_at_utc": "2026-12-01T01:56:57.901309Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1287,
-    "winner_accuracy": 0.6418026418026418,
-    "winner_auc": 0.6916661021541797,
-    "winner_log_loss": 0.6420872519791937,
-    "winner_brier_score": 0.22368165275058272,
-    "spread_mae_games": 4.256876456876457,
-    "spread_bias_games": -0.009168609168609166,
-    "total_mae_games": 5.338927738927739,
-    "total_bias_games": -1.0444444444444443
+    "matches_evaluated": 1289,
+    "winner_accuracy": 0.6423584173778123,
+    "winner_auc": 0.692550605530074,
+    "winner_log_loss": 0.6414951505623289,
+    "winner_brier_score": 0.22341671521334366,
+    "spread_mae_games": 4.253064391000776,
+    "spread_bias_games": -0.011947245927075245,
+    "total_mae_games": 5.347633824670288,
+    "total_bias_games": -1.0598138091543832
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.4216071428571429
     },
     "WTA": {
-      "matches_evaluated": 727,
-      "winner_accuracy": 0.6437414030261348,
-      "winner_auc": 0.6858878235712881,
-      "winner_log_loss": 0.653424395428279,
-      "winner_brier_score": 0.22746382778541957,
-      "spread_mae_games": 4.585969738651994,
-      "spread_bias_games": 0.16616231086657499,
-      "total_mae_games": 5.055708390646492,
-      "total_bias_games": -1.5242090784044016
+      "matches_evaluated": 729,
+      "winner_accuracy": 0.644718792866941,
+      "winner_auc": 0.6873964514865801,
+      "winner_log_loss": 0.652346352886116,
+      "winner_brier_score": 0.22698499536351172,
+      "spread_mae_games": 4.578326474622771,
+      "spread_bias_games": 0.1607681755829904,
+      "total_mae_games": 5.071879286694101,
+      "total_bias_games": -1.5500685871056241
     }
   },
   "by_day": [
@@ -1068,6 +1068,18 @@
       "spread_bias_games": -4.6,
       "total_mae_games": 1.3999999999999986,
       "total_bias_games": 1.3999999999999986
+    },
+    {
+      "date": "2026-11-30",
+      "matches_evaluated": 2,
+      "winner_accuracy": 1.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.26047788880983935,
+      "winner_brier_score": 0.052929409999999996,
+      "spread_mae_games": 1.7999999999999998,
+      "spread_bias_games": -1.7999999999999998,
+      "total_mae_games": 10.950000000000001,
+      "total_bias_games": -10.950000000000001
     }
   ],
   "matches": [
@@ -44828,6 +44840,74 @@
       "absolute_margin_error": 4.6,
       "total_error": 1.3999999999999986,
       "absolute_total_error": 1.3999999999999986
+    },
+    {
+      "match_id": "186853",
+      "target_date": "2026-11-30",
+      "start_time_utc": "2026-11-30T13:30Z",
+      "tour": "WTA",
+      "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+      "round": "Round 1",
+      "player_1": "Anna-Lena Friedsam",
+      "player_2": "Lisa Pigato",
+      "player_1_rank": null,
+      "player_2_rank": 141,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-11-30T08:11:55.642750+00:00",
+      "prediction_commit": "6b5c68c4",
+      "player_1_win_probability": 0.2069,
+      "predicted_winner": "Lisa Pigato",
+      "predicted_game_margin_player_1": -5.0,
+      "predicted_total_games": 20.4,
+      "actual_player_1": "Anna-Lena Friedsam",
+      "actual_player_2": "Lisa Pigato",
+      "actual_player_1_games": 17.0,
+      "actual_player_2_games": 19.0,
+      "actual_margin_player_1": -2.0,
+      "actual_total_games": 36.0,
+      "actual_winner_player_1": false,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.04280761,
+      "log_loss": 0.2318059618928631,
+      "margin_error": -3.0,
+      "absolute_margin_error": 3.0,
+      "total_error": -15.600000000000001,
+      "absolute_total_error": 15.600000000000001
+    },
+    {
+      "match_id": "186860",
+      "target_date": "2026-11-30",
+      "start_time_utc": "2026-11-30T19:00Z",
+      "tour": "WTA",
+      "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+      "round": "Round 1",
+      "player_1": "Manon Leonard",
+      "player_2": "Teodora Kostovic",
+      "player_1_rank": null,
+      "player_2_rank": 141,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-11-30T08:11:55.642750+00:00",
+      "prediction_commit": "6b5c68c4",
+      "player_1_win_probability": 0.2511,
+      "predicted_winner": "Teodora Kostovic",
+      "predicted_game_margin_player_1": -4.6,
+      "predicted_total_games": 19.7,
+      "actual_player_1": "Manon Leonard",
+      "actual_player_2": "Teodora Kostovic",
+      "actual_player_1_games": 11.0,
+      "actual_player_2_games": 15.0,
+      "actual_margin_player_1": -4.0,
+      "actual_total_games": 26.0,
+      "actual_winner_player_1": false,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.06305121,
+      "log_loss": 0.28914981572681564,
+      "margin_error": -0.5999999999999996,
+      "absolute_margin_error": 0.5999999999999996,
+      "total_error": -6.300000000000001,
+      "absolute_total_error": 6.300000000000001
     }
   ]
 }
