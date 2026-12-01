@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T08:46:13.263875+00:00",
+  "generated_at_utc": "2026-12-01T02:46:26.022664+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 5,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2127126312091627967",
-  "newest_id": "2127126312091627967",
+  "newest_id": "2127548922717732980",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,43 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2127548922717732980",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-11-30T23:42:45.000Z",
+      "text": "My bet is already in. Not turning back now. https://t.co/2nngF4SOBf",
+      "url": "https://x.com/iamrahstradamus/status/2127548922717732980"
+    },
+    {
+      "post_id": "2127516005782192450",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-11-30T21:31:57.000Z",
+      "text": "@splashsports \n\n@RossTuckerPod EVEN MONEY year long contest 1k buy-in.\n\nFez is YTD 40-20 15th place, 1000 people.  \n\nEVERY week on Thursday @RossTuckerNFL goes over with me my top 5 Early Look selections I am looking to use!",
+      "url": "https://x.com/FezzikSports/status/2127516005782192450"
+    },
+    {
+      "post_id": "2127515445838409928",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-11-30T21:29:44.000Z",
+      "text": "Maybe in game is different.\n\nHOWEVER\n\nNFL Sides and Totals\nDay of the game\n\nThe BEST LINE on every Fav/dog/under/over you like is 95% is at a betting exchange. https://t.co/txD1kxM0Zc",
+      "url": "https://x.com/FezzikSports/status/2127515445838409928"
+    },
+    {
+      "post_id": "2127460386689753206",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-11-30T17:50:57.000Z",
+      "text": "I like the Rockets but they still haven't proven they can produce a competent late game offense under Ime Udoka.\n\nThe Rockets are 5-4 in the Clutch this season with a Net Rating of -20.2, an Offensive Rating of 114.3 and a Defensive Rating of 134.5. https://t.co/O8OlMDb0rr",
+      "url": "https://x.com/iamrahstradamus/status/2127460386689753206"
+    },
+    {
+      "post_id": "2127424650426855695",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-11-30T15:28:56.000Z",
+      "text": "The Portland Trailblazers have an SRS 3 points higher than any team in the Eastern Conference.\n\nThe Boston Celtics who are 1-6 in their last 7 games and are 29th in Offensive Rating over the last 2 weeks, have the highest SRS in the East.",
+      "url": "https://x.com/iamrahstradamus/status/2127424650426855695"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
