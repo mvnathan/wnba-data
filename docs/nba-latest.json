@@ -1,7 +1,7 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-11-30T03:41:10.485355+00:00",
-  "target_date": "2026-11-29",
+  "generated_at_utc": "2026-12-01T03:02:18.273437+00:00",
+  "target_date": "2026-11-30",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
   "model_status": "production",
@@ -52,7 +52,7 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858192
+        "mae": 15.750307765858189
       },
       "total_extra_trees": {
         "mae": 15.823980776889647
@@ -6053,172 +6053,61 @@
   },
   "games": [
     {
-      "game_id": "401910054",
-      "date": "2026-11-29T20:30Z",
+      "game_id": "401910061",
+      "date": "2026-12-01T00:00Z",
       "status": "Final",
       "season_type": 2,
       "decision_eligible": true,
-      "home_id": 5,
-      "away_id": 14,
-      "home_abbr": "CLE",
-      "away_abbr": "MIA",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Miami Heat",
+      "home_id": 30,
+      "away_id": 27,
+      "home_abbr": "CHA",
+      "away_abbr": "WSH",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Washington Wizards",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6899329016054095,
-      "away_win_probability": 0.31006709839459046,
-      "predicted_margin": 3.831337281684866,
-      "predicted_total": 233.6249147489885,
-      "predicted_home_points": 118.72812601533667,
-      "predicted_away_points": 114.89678873365182,
-      "predicted_winner": "Cleveland Cavaliers",
+      "home_win_probability": 0.5849587785538847,
+      "away_win_probability": 0.4150412214461153,
+      "predicted_margin": 3.6470088004089707,
+      "predicted_total": 219.05665662310636,
+      "predicted_home_points": 111.35183271175767,
+      "predicted_away_points": 107.7048239113487,
+      "predicted_winner": "Charlotte Hornets",
       "roster_context": {
         "home": {
-          "continuity": 0.7563871896365599,
-          "incoming_share": 0.24361281036344007,
-          "top3_share": 0.4126184478829315,
-          "roster_value": 14.128277942581526
+          "continuity": 0.5734400474284868,
+          "incoming_share": 0.42655995257151325,
+          "top3_share": 0.33451904550170447,
+          "roster_value": 11.4132515372596
         },
         "away": {
-          "continuity": 0.6345036889749359,
-          "incoming_share": 0.3654963110250641,
-          "top3_share": 0.3432054837528125,
-          "roster_value": 11.77311115565334
+          "continuity": 0.8044377585558481,
+          "incoming_share": 0.1955622414441519,
+          "top3_share": 0.3151560737119218,
+          "roster_value": 10.526583602412547
         }
       },
       "x_availability_adjustments": [],
       "model_market_home_win_edge": null
     },
     {
-      "game_id": "401910051",
-      "date": "2026-11-29T21:00Z",
-      "status": "Final",
-      "season_type": 2,
-      "decision_eligible": true,
-      "home_id": 29,
-      "away_id": 13,
-      "home_abbr": "MEM",
-      "away_abbr": "LAL",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Los Angeles Lakers",
-      "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.5941961027101162,
-      "away_win_probability": 0.40580389728988375,
-      "predicted_margin": 2.009419375991925,
-      "predicted_total": 228.73871220225163,
-      "predicted_home_points": 115.37406578912177,
-      "predicted_away_points": 113.36464641312986,
-      "predicted_winner": "Memphis Grizzlies",
-      "roster_context": {
-        "home": {
-          "continuity": 0.6624387254901961,
-          "incoming_share": 0.3375612745098039,
-          "top3_share": 0.32077205882352944,
-          "roster_value": 9.975678989877283
-        },
-        "away": {
-          "continuity": 0.47362052274927396,
-          "incoming_share": 0.526379477250726,
-          "top3_share": 0.39774927395934173,
-          "roster_value": 12.420138354056037
-        }
-      },
-      "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
-    },
-    {
-      "game_id": "401910052",
-      "date": "2026-11-29T21:00Z",
-      "status": "Final",
-      "season_type": 2,
-      "decision_eligible": true,
-      "home_id": 24,
-      "away_id": 2,
-      "home_abbr": "SA",
-      "away_abbr": "BOS",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Boston Celtics",
-      "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.5623567137972926,
-      "away_win_probability": 0.4376432862027074,
-      "predicted_margin": 3.7014726194937086,
-      "predicted_total": 214.81510522106672,
-      "predicted_home_points": 109.25828892028021,
-      "predicted_away_points": 105.55681630078651,
-      "predicted_winner": "San Antonio Spurs",
-      "roster_context": {
-        "home": {
-          "continuity": 0.9147992985190959,
-          "incoming_share": 0.08520070148090408,
-          "top3_share": 0.32385035074045204,
-          "roster_value": 13.09913667182242
-        },
-        "away": {
-          "continuity": 0.7871585856447173,
-          "incoming_share": 0.2128414143552827,
-          "top3_share": 0.37672030489095915,
-          "roster_value": 11.941139396958707
-        }
-      },
-      "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
-    },
-    {
-      "game_id": "401910053",
-      "date": "2026-11-29T22:00Z",
-      "status": "Final",
-      "season_type": 2,
-      "decision_eligible": true,
-      "home_id": 26,
-      "away_id": 21,
-      "home_abbr": "UTAH",
-      "away_abbr": "PHX",
-      "home_team": "Utah Jazz",
-      "away_team": "Phoenix Suns",
-      "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.4624388667296034,
-      "away_win_probability": 0.5375611332703967,
-      "predicted_margin": -0.5223118916186738,
-      "predicted_total": 222.6218904153854,
-      "predicted_home_points": 111.04978926188336,
-      "predicted_away_points": 111.57210115350203,
-      "predicted_winner": "Phoenix Suns",
-      "roster_context": {
-        "home": {
-          "continuity": 0.6945886250690226,
-          "incoming_share": 0.30541137493097736,
-          "top3_share": 0.30767531750414134,
-          "roster_value": 11.45697867579867
-        },
-        "away": {
-          "continuity": 0.719976765574326,
-          "incoming_share": 0.280023234425674,
-          "top3_share": 0.33109056585507524,
-          "roster_value": 11.346538770951012
-        }
-      },
-      "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
-    },
-    {
-      "game_id": "401910055",
-      "date": "2026-11-29T23:00Z",
+      "game_id": "401910062",
+      "date": "2026-12-01T00:00Z",
       "status": "Final",
       "season_type": 2,
       "decision_eligible": true,
       "home_id": 8,
-      "away_id": 19,
+      "away_id": 7,
       "home_abbr": "DET",
-      "away_abbr": "ORL",
+      "away_abbr": "DEN",
       "home_team": "Detroit Pistons",
-      "away_team": "Orlando Magic",
+      "away_team": "Denver Nuggets",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.5067649585308832,
-      "away_win_probability": 0.4932350414691168,
-      "predicted_margin": 1.561133043399422,
-      "predicted_total": 220.31043113615792,
-      "predicted_home_points": 110.93578208977867,
-      "predicted_away_points": 109.37464904637925,
+      "home_win_probability": 0.5446667380023926,
+      "away_win_probability": 0.4553332619976074,
+      "predicted_margin": 2.5131046933806385,
+      "predicted_total": 224.94997619604047,
+      "predicted_home_points": 113.73154044471055,
+      "predicted_away_points": 111.21843575132992,
       "predicted_winner": "Detroit Pistons",
       "roster_context": {
         "home": {
@@ -6226,80 +6115,6 @@
           "incoming_share": 0.30312842482813585,
           "top3_share": 0.314386768954867,
           "roster_value": 12.379148735639733
-        },
-        "away": {
-          "continuity": 0.8551610627792147,
-          "incoming_share": 0.14483893722078534,
-          "top3_share": 0.35485539619092404,
-          "roster_value": 13.009685985756574
-        }
-      },
-      "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
-    },
-    {
-      "game_id": "401910056",
-      "date": "2026-11-29T23:00Z",
-      "status": "Final",
-      "season_type": 2,
-      "decision_eligible": true,
-      "home_id": 18,
-      "away_id": 1,
-      "home_abbr": "NY",
-      "away_abbr": "ATL",
-      "home_team": "New York Knicks",
-      "away_team": "Atlanta Hawks",
-      "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6682891609123699,
-      "away_win_probability": 0.3317108390876301,
-      "predicted_margin": 4.020472649277357,
-      "predicted_total": 221.61866503941945,
-      "predicted_home_points": 112.81956884434841,
-      "predicted_away_points": 108.79909619507104,
-      "predicted_winner": "New York Knicks",
-      "roster_context": {
-        "home": {
-          "continuity": 0.8419319968553459,
-          "incoming_share": 0.15806800314465408,
-          "top3_share": 0.38133844339622647,
-          "roster_value": 12.811838599658905
-        },
-        "away": {
-          "continuity": 0.6989192210938228,
-          "incoming_share": 0.30108077890617724,
-          "top3_share": 0.35777508618280074,
-          "roster_value": 12.906899534104463
-        }
-      },
-      "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
-    },
-    {
-      "game_id": "401910057",
-      "date": "2026-11-29T23:00Z",
-      "status": "Final",
-      "season_type": 2,
-      "decision_eligible": true,
-      "home_id": 28,
-      "away_id": 7,
-      "home_abbr": "TOR",
-      "away_abbr": "DEN",
-      "home_team": "Toronto Raptors",
-      "away_team": "Denver Nuggets",
-      "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6078470221401144,
-      "away_win_probability": 0.39215297785988557,
-      "predicted_margin": 3.3810789021367524,
-      "predicted_total": 224.50620340463647,
-      "predicted_home_points": 113.94364115338661,
-      "predicted_away_points": 110.56256225124986,
-      "predicted_winner": "Toronto Raptors",
-      "roster_context": {
-        "home": {
-          "continuity": 0.7657662947739283,
-          "incoming_share": 0.23423370522607168,
-          "top3_share": 0.41456253669994125,
-          "roster_value": 13.373133819414269
         },
         "away": {
           "continuity": 0.6643076585472899,
@@ -6312,99 +6127,185 @@
       "model_market_home_win_edge": null
     },
     {
-      "game_id": "401910058",
-      "date": "2026-11-29T23:00Z",
+      "game_id": "401910063",
+      "date": "2026-12-01T00:30Z",
       "status": "Final",
       "season_type": 2,
       "decision_eligible": true,
-      "home_id": 22,
-      "away_id": 3,
-      "home_abbr": "POR",
-      "away_abbr": "NO",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "New Orleans Pelicans",
+      "home_id": 17,
+      "away_id": 25,
+      "home_abbr": "BKN",
+      "away_abbr": "OKC",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Oklahoma City Thunder",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.8417040861323396,
-      "away_win_probability": 0.1582959138676604,
-      "predicted_margin": 12.920077730416665,
-      "predicted_total": 218.135852256964,
-      "predicted_home_points": 115.52796499369033,
-      "predicted_away_points": 102.60788726327367,
-      "predicted_winner": "Portland Trail Blazers",
+      "home_win_probability": 0.3592208094916877,
+      "away_win_probability": 0.6407791905083122,
+      "predicted_margin": -3.702101021561834,
+      "predicted_total": 232.4066553657548,
+      "predicted_home_points": 114.35227717209648,
+      "predicted_away_points": 118.05437819365832,
+      "predicted_winner": "Oklahoma City Thunder",
       "roster_context": {
         "home": {
-          "continuity": 0.7912273548086445,
-          "incoming_share": 0.20877264519135552,
-          "top3_share": 0.41008912448301976,
-          "roster_value": 12.330303899471478
+          "continuity": 0.7007331952762076,
+          "incoming_share": 0.2992668047237924,
+          "top3_share": 0.34051603514859796,
+          "roster_value": 10.3371628906299
         },
         "away": {
-          "continuity": 0.8338971246642125,
-          "incoming_share": 0.1661028753357875,
-          "top3_share": 0.333150930255696,
-          "roster_value": 12.00395226052946
+          "continuity": 0.7738156466083776,
+          "incoming_share": 0.22618435339162235,
+          "top3_share": 0.36150637179267386,
+          "roster_value": 12.868951361047579
         }
       },
       "x_availability_adjustments": [],
       "model_market_home_win_edge": null
     },
     {
-      "game_id": "401910059",
-      "date": "2026-11-30T01:30Z",
+      "game_id": "401910064",
+      "date": "2026-12-01T00:30Z",
       "status": "In Progress",
       "season_type": 2,
       "decision_eligible": true,
-      "home_id": 9,
-      "away_id": 12,
-      "home_abbr": "GS",
-      "away_abbr": "LAC",
-      "home_team": "Golden State Warriors",
-      "away_team": "LA Clippers",
+      "home_id": 10,
+      "away_id": 13,
+      "home_abbr": "HOU",
+      "away_abbr": "LAL",
+      "home_team": "Houston Rockets",
+      "away_team": "Los Angeles Lakers",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.75251690787999,
-      "away_win_probability": 0.24748309212000996,
-      "predicted_margin": 9.305786000541016,
-      "predicted_total": 222.2887106555047,
-      "predicted_home_points": 115.79724832802286,
-      "predicted_away_points": 106.49146232748184,
-      "predicted_winner": "Golden State Warriors",
+      "home_win_probability": 0.8251,
+      "away_win_probability": 0.1749,
+      "predicted_margin": 12.1,
+      "predicted_total": 227.94,
+      "predicted_home_points": 120.02,
+      "predicted_away_points": 107.92,
+      "predicted_winner": "Houston Rockets",
       "roster_context": {
         "home": {
-          "continuity": 0.8703424260011607,
-          "incoming_share": 0.12965757399883926,
-          "top3_share": 0.3334300638421358,
-          "roster_value": 11.672387268147963
+          "continuity": 0.8442746556750779,
+          "incoming_share": 0.15572534432492213,
+          "top3_share": 0.4287222278073791,
+          "roster_value": 14.132103816168014
         },
         "away": {
-          "continuity": 0.48908153187753756,
-          "incoming_share": 0.5109184681224624,
-          "top3_share": 0.37144738285965107,
-          "roster_value": 9.871650518540758
+          "continuity": 0.47362052274927396,
+          "incoming_share": 0.526379477250726,
+          "top3_share": 0.39774927395934173,
+          "roster_value": 12.420138354056037
+        }
+      },
+      "base_predicted_home_points": 120.02120044578622,
+      "base_predicted_away_points": 108.91379936426178,
+      "x_availability_adjustments": [
+        {
+          "team_side": "away",
+          "player": "Luka Doncic",
+          "status": "out",
+          "points": 0.99,
+          "source": "@ShamsCharania",
+          "url": "https://x.com/ShamsCharania/status/2127576133281485246",
+          "text": "Sources: Lakers star Luka Doncic reached out to the fan who shoved him in a postgame incident Friday in San Antonio and he expressed a desire to the Spurs and the league office that the fan not be subject to further disciplinary action as the team weighed a potential ban."
+        }
+      ],
+      "model_market_home_win_edge": null
+    },
+    {
+      "game_id": "401910065",
+      "date": "2026-12-01T01:00Z",
+      "status": "In Progress",
+      "season_type": 2,
+      "decision_eligible": true,
+      "home_id": 6,
+      "away_id": 2,
+      "home_abbr": "DAL",
+      "away_abbr": "BOS",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Boston Celtics",
+      "model_version": "nba-v2-roster-four-factors",
+      "home_win_probability": 0.4631454865854637,
+      "away_win_probability": 0.5368545134145364,
+      "predicted_margin": -0.706584215164944,
+      "predicted_total": 222.08332745231598,
+      "predicted_home_points": 110.68837161857552,
+      "predicted_away_points": 111.39495583374047,
+      "predicted_winner": "Boston Celtics",
+      "roster_context": {
+        "home": {
+          "continuity": 0.6802258514965698,
+          "incoming_share": 0.3197741485034302,
+          "top3_share": 0.4113290024892235,
+          "roster_value": 11.047126860528898
+        },
+        "away": {
+          "continuity": 0.7871585856447173,
+          "incoming_share": 0.2128414143552827,
+          "top3_share": 0.37672030489095915,
+          "roster_value": 11.941139396958707
         }
       },
       "x_availability_adjustments": [],
       "model_market_home_win_edge": null
     },
     {
-      "game_id": "401910060",
-      "date": "2026-11-30T02:00Z",
+      "game_id": "401910066",
+      "date": "2026-12-01T01:00Z",
       "status": "In Progress",
+      "season_type": 2,
+      "decision_eligible": true,
+      "home_id": 15,
+      "away_id": 24,
+      "home_abbr": "MIL",
+      "away_abbr": "SA",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "San Antonio Spurs",
+      "model_version": "nba-v2-roster-four-factors",
+      "home_win_probability": 0.20388095074661947,
+      "away_win_probability": 0.7961190492533805,
+      "predicted_margin": -9.65867972809839,
+      "predicted_total": 220.54318360196987,
+      "predicted_home_points": 105.44225193693575,
+      "predicted_away_points": 115.10093166503412,
+      "predicted_winner": "San Antonio Spurs",
+      "roster_context": {
+        "home": {
+          "continuity": 0.6347293845486529,
+          "incoming_share": 0.3652706154513471,
+          "top3_share": 0.3263289797098655,
+          "roster_value": 10.619766671802397
+        },
+        "away": {
+          "continuity": 0.9147992985190959,
+          "incoming_share": 0.08520070148090408,
+          "top3_share": 0.32385035074045204,
+          "roster_value": 13.09913667182242
+        }
+      },
+      "x_availability_adjustments": [],
+      "model_market_home_win_edge": null
+    },
+    {
+      "game_id": "401910067",
+      "date": "2026-12-01T03:00Z",
+      "status": "Scheduled",
       "season_type": 2,
       "decision_eligible": true,
       "home_id": 23,
-      "away_id": 16,
+      "away_id": 3,
       "home_abbr": "SAC",
-      "away_abbr": "MIN",
+      "away_abbr": "NO",
       "home_team": "Sacramento Kings",
-      "away_team": "Minnesota Timberwolves",
+      "away_team": "New Orleans Pelicans",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.3341465516561684,
-      "away_win_probability": 0.6658534483438316,
-      "predicted_margin": -7.072938539249636,
-      "predicted_total": 225.71820598185025,
-      "predicted_home_points": 109.3226337213003,
-      "predicted_away_points": 116.39557226054994,
-      "predicted_winner": "Minnesota Timberwolves",
+      "home_win_probability": 0.4877194250970235,
+      "away_win_probability": 0.5122805749029765,
+      "predicted_margin": -1.1415472641794735,
+      "predicted_total": 219.6817504451091,
+      "predicted_home_points": 109.2701015904648,
+      "predicted_away_points": 110.41164885464428,
+      "predicted_winner": "New Orleans Pelicans",
       "roster_context": {
         "home": {
           "continuity": 0.7621359223300971,
@@ -6413,14 +6314,23 @@
           "roster_value": 10.306463134738115
         },
         "away": {
-          "continuity": 0.6581920903954802,
-          "incoming_share": 0.3418079096045198,
-          "top3_share": 0.38338130263298154,
-          "roster_value": 12.899837952652078
+          "continuity": 0.8338971246642125,
+          "incoming_share": 0.1661028753357875,
+          "top3_share": 0.333150930255696,
+          "roster_value": 12.00395226052946
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-01T03:03:52.495032+00:00",
+      "market_home_moneyline": 105,
+      "market_away_moneyline": -125,
+      "market_home_spread": 1.5,
+      "market_away_spread": -1.5,
+      "market_total": 232.5,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 0.36,
+      "model_market_total_edge": -12.82,
+      "model_market_home_win_edge": 0.0202
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
