@@ -112,6 +112,12 @@ async function fetchNBALatest() {
   return response.json();
 }
 
+async function fetchJson(url, options = {}) {
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error(`${response.status} from ${url}`);
+  return response.json();
+}
+
 async function fetchNBALive(date) {
   const stamp = String(date || "").replaceAll("-", "");
   return fetchJson(`${NBA_SCOREBOARD}?dates=${stamp}&_=${Date.now()}`, {

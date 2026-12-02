@@ -138,7 +138,9 @@ jobs:
               raise SystemExit(f'NBA production status missing: {data}')
           if not isinstance(data.get('games'), list):
               raise SystemExit(f'NBA endpoint missing games list: {data}')
-          print('NBA prediction endpoint OK')
+          if data.get('cloudflare_delivery') != 'nba-live-overlay' or data.get('live_score_error'):
+              raise SystemExit(f"NBA live overlay unavailable: {data.get('live_score_error') or data.get('cloudflare_delivery')}")
+          print('NBA live prediction endpoint OK')
           print('NBA games:', len(data.get('games') or []))
           print('NBA model:', data.get('model_version'))
           PY
