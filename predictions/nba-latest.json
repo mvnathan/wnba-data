@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-02T15:17:15.288513+00:00",
+  "generated_at_utc": "2026-12-02T17:47:53.040846+00:00",
   "target_date": "2026-12-02",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -26,7 +26,7 @@
         "accuracy": 0.6091644204851752
       },
       "winner_rf": {
-        "brier": 0.2419912357988593,
+        "brier": 0.24199123579885937,
         "accuracy": 0.5822102425876011
       },
       "winner_extra_trees": {
@@ -55,7 +55,7 @@
         "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889648
+        "mae": 15.823980776889643
       }
     },
     "test": {
@@ -6065,12 +6065,12 @@
       "home_team": "Detroit Pistons",
       "away_team": "Memphis Grizzlies",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6067,
-      "away_win_probability": 0.3933,
-      "predicted_margin": 3.38,
-      "predicted_total": 213.66,
-      "predicted_home_points": 108.52,
-      "predicted_away_points": 105.14,
+      "home_win_probability": 0.6111775957034018,
+      "away_win_probability": 0.3888224042965982,
+      "predicted_margin": 3.567070790834371,
+      "predicted_total": 219.17513433105358,
+      "predicted_home_points": 111.37110256094398,
+      "predicted_away_points": 107.8040317701096,
       "predicted_winner": "Detroit Pistons",
       "roster_context": {
         "home": {
@@ -6086,119 +6086,17 @@
           "roster_value": 9.975678989877283
         }
       },
-      "base_predicted_home_points": 111.37110256094398,
-      "base_predicted_away_points": 107.8040317701096,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Cade Cunningham",
-          "status": "out",
-          "points": 0.59,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Cade Cunningham G Dec 2 Out Nov 30: Cunningham (knee) has been ruled out for Monday's game against Denver."
-        },
-        {
-          "team_side": "home",
-          "player": "Jalen Duren",
-          "status": "out",
-          "points": 0.56,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jalen Duren C Dec 2 Out Nov 30: Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
-        },
-        {
-          "team_side": "home",
-          "player": "Kevin Huerter",
-          "status": "out",
-          "points": 0.49,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Kevin Huerter G Dec 2 Day-To-Day Nov 30: Huerter (calf) is out for Monday's meeting with the Nuggets."
-        },
-        {
-          "team_side": "home",
-          "player": "Ebuka Okorie",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Ebuka Okorie G Dec 13 Out Nov 24: The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com."
-        },
-        {
-          "team_side": "home",
-          "player": "Taurean Prince",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Taurean Prince F Dec 26 Out Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Paul Reed",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Paul Reed F Dec 2 Day-To-Day Nov 30: Reed (wrist) has been ruled out for Monday's game against the Nuggets."
-        },
-        {
-          "team_side": "away",
-          "player": "Cameron Boozer",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Cameron Boozer F Dec 21 Out Nov 23: Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Zach Edey",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Zach Edey C Dec 2 Out Nov 30: Edey (ankle) has been ruled out for Tuesday's game against the 76ers."
-        },
-        {
-          "team_side": "away",
-          "player": "Jerami Grant",
-          "status": "out",
-          "points": 0.57,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jerami Grant F Dec 12 Out Nov 22: Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
-        },
-        {
-          "team_side": "away",
-          "player": "GG Jackson",
-          "status": "out",
-          "points": 0.47,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "GG Jackson F Jan 18 Out Nov 17: Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months."
-        },
-        {
-          "team_side": "away",
-          "player": "Scotty Pippen Jr.",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Scotty Pippen Jr. G Dec 12 Out Nov 24: Pippen (back) is out for Wednesday's game against the Clippers."
-        },
-        {
-          "team_side": "away",
-          "player": "Richie Saunders",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Richie Saunders G Jan 18 Out Nov 7: Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -242,
+      "market_away_moneyline": 200,
+      "market_home_spread": -6.5,
+      "market_away_spread": 6.5,
+      "market_total": 215.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -2.93,
+      "model_market_total_edge": 3.68,
+      "model_market_home_win_edge": -0.0686
     },
     {
       "game_id": "401910077",
@@ -6213,13 +6111,13 @@
       "home_team": "Philadelphia 76ers",
       "away_team": "Denver Nuggets",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.5144,
-      "away_win_probability": 0.4856,
-      "predicted_margin": 0.45,
-      "predicted_total": 229.33,
-      "predicted_home_points": 114.89,
-      "predicted_away_points": 114.44,
-      "predicted_winner": "Philadelphia 76ers",
+      "home_win_probability": 0.49002676925454874,
+      "away_win_probability": 0.5099732307454512,
+      "predicted_margin": -0.8649866572828646,
+      "predicted_total": 233.52277796103016,
+      "predicted_home_points": 116.32889565187365,
+      "predicted_away_points": 117.1938823091565,
+      "predicted_winner": "Denver Nuggets",
       "roster_context": {
         "home": {
           "continuity": 0.5071555131525146,
@@ -6234,83 +6132,17 @@
           "roster_value": 13.993160713942164
         }
       },
-      "base_predicted_home_points": 116.32889565187365,
-      "base_predicted_away_points": 117.1938823091565,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Jaylen Brown",
-          "status": "out",
-          "points": 0.6,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jaylen Brown G Dec 2 Out Nov 30: Brown (hamstring) won't play Tuesday against Memphis."
-        },
-        {
-          "team_side": "home",
-          "player": "Ariel Hukporti",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Ariel Hukporti C Oct 1 Out Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-        },
-        {
-          "team_side": "home",
-          "player": "Dean Wade",
-          "status": "out",
-          "points": 0.44,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Dean Wade F Dec 2 Out Nov 30: Wade (hamstring) won't play in Tuesday's game against the Grizzlies."
-        },
-        {
-          "team_side": "away",
-          "player": "Christian Braun",
-          "status": "out",
-          "points": 0.49,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Christian Braun G Dec 2 Day-To-Day Nov 30: Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports."
-        },
-        {
-          "team_side": "away",
-          "player": "DeMar DeRozan",
-          "status": "out",
-          "points": 0.66,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "DeMar DeRozan G Dec 2 Day-To-Day Nov 30: DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Aaron Gordon",
-          "status": "out",
-          "points": 0.42,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Aaron Gordon F Dec 2 Day-To-Day Nov 30: Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Spencer Jones",
-          "status": "out",
-          "points": 0.49,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Spencer Jones F Dec 2 Day-To-Day Dec 1: Jones (thumb) has been ruled out for Monday's game at Detroit."
-        },
-        {
-          "team_side": "away",
-          "player": "Jamal Murray",
-          "status": "out",
-          "points": 0.7,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jamal Murray G Dec 2 Day-To-Day Nov 30: Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": 196,
+      "market_away_moneyline": -237,
+      "market_home_spread": 7.5,
+      "market_away_spread": -7.5,
+      "market_total": 227.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": 6.64,
+      "model_market_total_edge": 6.02,
+      "model_market_home_win_edge": 0.1655
     },
     {
       "game_id": "401910078",
@@ -6325,12 +6157,12 @@
       "home_team": "Boston Celtics",
       "away_team": "Charlotte Hornets",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.7878,
-      "away_win_probability": 0.2122,
-      "predicted_margin": 10.23,
-      "predicted_total": 211.42,
-      "predicted_home_points": 110.82,
-      "predicted_away_points": 100.59,
+      "home_win_probability": 0.7682241111635741,
+      "away_win_probability": 0.23177588883642586,
+      "predicted_margin": 9.524008894349297,
+      "predicted_total": 212.9965438189797,
+      "predicted_home_points": 111.26027635666449,
+      "predicted_away_points": 101.7362674623152,
       "predicted_winner": "Boston Celtics",
       "roster_context": {
         "home": {
@@ -6346,38 +6178,17 @@
           "roster_value": 11.4132515372596
         }
       },
-      "base_predicted_home_points": 111.26027635666449,
-      "base_predicted_away_points": 101.7362674623152,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Paul George",
-          "status": "out",
-          "points": 0.44,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Paul George F Dec 2 Day-To-Day Nov 30: George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Kon Knueppel",
-          "status": "out",
-          "points": 0.64,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Kon Knueppel G Dec 12 Out Nov 8: Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks."
-        },
-        {
-          "team_side": "away",
-          "player": "Dennis Schroder",
-          "status": "out",
-          "points": 0.51,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Dennis Schroder G Dec 12 Out Nov 24: Schroder (hamstring) is out for Wednesday's game the Bulls."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -610,
+      "market_away_moneyline": 448,
+      "market_home_spread": -12.5,
+      "market_away_spread": 12.5,
+      "market_total": 204.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -2.98,
+      "model_market_total_edge": 8.5,
+      "model_market_home_win_edge": -0.0566
     },
     {
       "game_id": "401910079",
@@ -6392,12 +6203,12 @@
       "home_team": "Dallas Mavericks",
       "away_team": "Orlando Magic",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.3125,
-      "away_win_probability": 0.6875,
-      "predicted_margin": -6.15,
-      "predicted_total": 218.75,
-      "predicted_home_points": 106.3,
-      "predicted_away_points": 112.45,
+      "home_win_probability": 0.3266049617346681,
+      "away_win_probability": 0.673395038265332,
+      "predicted_margin": -6.375500571382084,
+      "predicted_total": 223.0420658494888,
+      "predicted_home_points": 108.33328263905337,
+      "predicted_away_points": 114.70878321043544,
       "predicted_winner": "Orlando Magic",
       "roster_context": {
         "home": {
@@ -6413,101 +6224,17 @@
           "roster_value": 13.009685985756574
         }
       },
-      "base_predicted_home_points": 108.33328263905337,
-      "base_predicted_away_points": 114.70878321043544,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Tarik Biberovic",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Tarik Biberovic F Dec 4 Out Nov 26: Biberovic (heel) is out for Friday's game against the Suns."
-        },
-        {
-          "team_side": "home",
-          "player": "Sergio de Larrea",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Sergio de Larrea F Dec 14 Out Nov 26: De Larrea (knee) is out for Friday's game against the Suns."
-        },
-        {
-          "team_side": "home",
-          "player": "Tobi Lawal",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Tobi Lawal F Dec 2 Out Nov 29: Lawal (groin) has been ruled out for Monday's game against the Celtics."
-        },
-        {
-          "team_side": "home",
-          "player": "Dereck Lively II",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Dereck Lively II C Dec 2 Out Nov 29: Lively (foot) has been ruled out for Monday's game against Boston."
-        },
-        {
-          "team_side": "home",
-          "player": "Caleb Martin",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Caleb Martin F Dec 2 Day-To-Day Nov 30: Martin (ankle) won't play Monday against the Celtics."
-        },
-        {
-          "team_side": "away",
-          "player": "Paolo Banchero",
-          "status": "out",
-          "points": 0.61,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Paolo Banchero F Dec 6 Out Nov 29: Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Jonathan Isaac",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jonathan Isaac F Dec 6 Out Nov 29: Isaac (knee) has been ruled out for Sunday's game against the Pistons."
-        },
-        {
-          "team_side": "away",
-          "player": "Izaiyah Nelson",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Izaiyah Nelson F Dec 6 Out Nov 29: Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons."
-        },
-        {
-          "team_side": "away",
-          "player": "Noah Penda",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Noah Penda F Dec 6 Out Nov 29: Penda (hamstring) has been ruled out for Sunday's game against the Pistons."
-        },
-        {
-          "team_side": "away",
-          "player": "Kevin Porter Jr.",
-          "status": "out",
-          "points": 0.43,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Kevin Porter Jr. G Dec 2 Day-To-Day Nov 30: Porter won't play Sunday against the Pistons as he continues his return to competition conditioning."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -120,
+      "market_away_moneyline": 101,
+      "market_home_spread": -1.5,
+      "market_away_spread": 1.5,
+      "market_total": 219.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -7.88,
+      "model_market_total_edge": 3.54,
+      "model_market_home_win_edge": -0.1964
     },
     {
       "game_id": "401910080",
@@ -6522,12 +6249,12 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "New York Knicks",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.3851,
-      "away_win_probability": 0.6149,
-      "predicted_margin": -3.65,
-      "predicted_total": 220.52,
-      "predicted_home_points": 108.43,
-      "predicted_away_points": 112.09,
+      "home_win_probability": 0.3553714318537404,
+      "away_win_probability": 0.6446285681462596,
+      "predicted_margin": -3.5911909624073237,
+      "predicted_total": 223.4657430986215,
+      "predicted_home_points": 109.93727606810708,
+      "predicted_away_points": 113.5284670305144,
       "predicted_winner": "New York Knicks",
       "roster_context": {
         "home": {
@@ -6543,65 +6270,17 @@
           "roster_value": 12.811838599658905
         }
       },
-      "base_predicted_home_points": 109.93727606810708,
-      "base_predicted_away_points": 113.5284670305144,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Kasparas Jakucionis",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Kasparas Jakucionis G Dec 2 Out Nov 30: Jakucionis (ankle) has been ruled out for Monday's game against the Spurs."
-        },
-        {
-          "team_side": "home",
-          "player": "Jaime Jaquez Jr.",
-          "status": "out",
-          "points": 0.56,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jaime Jaquez Jr. F Dec 2 Day-To-Day Nov 30: Jaquez (ankle) won't play Monday against San Antonio."
-        },
-        {
-          "team_side": "home",
-          "player": "Myles Turner",
-          "status": "out",
-          "points": 0.53,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Myles Turner C Jan 12 Out Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
-        },
-        {
-          "team_side": "away",
-          "player": "Jordan Clarkson",
-          "status": "out",
-          "points": 0.45,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jordan Clarkson G Dec 2 Out Dec 1: Clarkson (foot) has been ruled out for Tuesday's game against Chicago."
-        },
-        {
-          "team_side": "away",
-          "player": "Andre Drummond",
-          "status": "out",
-          "points": 0.44,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Andre Drummond C Dec 2 Out Nov 30: Drummond (concussion) has been ruled out for Tuesday's game against Chicago."
-        },
-        {
-          "team_side": "away",
-          "player": "Josh Hart",
-          "status": "out",
-          "points": 0.56,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Josh Hart G Dec 2 Out Dec 1: Hart (calf) is out for Tuesday's game against the Bulls."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": 231,
+      "market_away_moneyline": -284,
+      "market_home_spread": 7.5,
+      "market_away_spread": -7.5,
+      "market_total": 220.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": 3.91,
+      "model_market_total_edge": 2.97,
+      "model_market_home_win_edge": 0.0653
     },
     {
       "game_id": "401910081",
@@ -6616,12 +6295,12 @@
       "home_team": "New Orleans Pelicans",
       "away_team": "Los Angeles Lakers",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.5282,
-      "away_win_probability": 0.4718,
-      "predicted_margin": 0.88,
-      "predicted_total": 220.42,
-      "predicted_home_points": 110.65,
-      "predicted_away_points": 109.77,
+      "home_win_probability": 0.5793824158182905,
+      "away_win_probability": 0.42061758418170947,
+      "predicted_margin": 2.840648857654334,
+      "predicted_total": 222.38131552461923,
+      "predicted_home_points": 112.61098219113678,
+      "predicted_away_points": 109.77033333348244,
       "predicted_winner": "New Orleans Pelicans",
       "roster_context": {
         "home": {
@@ -6637,47 +6316,17 @@
           "roster_value": 12.420138354056037
         }
       },
-      "base_predicted_home_points": 112.61098219113678,
-      "base_predicted_away_points": 109.77033333348244,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Herbert Jones",
-          "status": "out",
-          "points": 0.49,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Herbert Jones F Dec 2 Day-To-Day Nov 30: Jones (knee) has been ruled out for Monday's game against the Kings."
-        },
-        {
-          "team_side": "home",
-          "player": "Yves Missi",
-          "status": "out",
-          "points": 0.45,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Yves Missi C Dec 2 Day-To-Day Nov 30: Missi has been ruled out for Monday's game against the Kings due to left knee soreness."
-        },
-        {
-          "team_side": "home",
-          "player": "Trey Murphy III",
-          "status": "out",
-          "points": 0.61,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Trey Murphy III F Dec 2 Day-To-Day Nov 30: Murphy (knees) has been ruled out for Monday's game against the Kings."
-        },
-        {
-          "team_side": "home",
-          "player": "Dejounte Murray",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Dejounte Murray G Dec 7 Out Nov 13: Murray (ankle) is out for Friday's game against Memphis."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": 286,
+      "market_away_moneyline": -359,
+      "market_home_spread": 8.5,
+      "market_away_spread": -8.5,
+      "market_total": 228.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": 11.34,
+      "model_market_total_edge": -6.12,
+      "model_market_home_win_edge": 0.3306
     },
     {
       "game_id": "401910082",
@@ -6692,12 +6341,12 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Brooklyn Nets",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.7038,
-      "away_win_probability": 0.2962,
-      "predicted_margin": 6.75,
-      "predicted_total": 225.03,
-      "predicted_home_points": 115.89,
-      "predicted_away_points": 109.14,
+      "home_win_probability": 0.7751333030352925,
+      "away_win_probability": 0.2248666969647075,
+      "predicted_margin": 9.206252038667884,
+      "predicted_total": 229.2245429046164,
+      "predicted_home_points": 119.21539747164215,
+      "predicted_away_points": 110.00914543297426,
       "predicted_winner": "Oklahoma City Thunder",
       "roster_context": {
         "home": {
@@ -6713,92 +6362,17 @@
           "roster_value": 10.3371628906299
         }
       },
-      "base_predicted_home_points": 119.21539747164215,
-      "base_predicted_away_points": 110.00914543297426,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Chet Holmgren",
-          "status": "out",
-          "points": 0.6,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Chet Holmgren C Jan 2 Out Oct 30: Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Aday Mara",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Aday Mara C Dec 2 Out Nov 29: Mara (shin) has been ruled out for Monday's game against the Nets."
-        },
-        {
-          "team_side": "home",
-          "player": "Thomas Sorber",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Thomas Sorber C Jan 31 Out Nov 17: Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Nikola Topic",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Nikola Topic G Dec 13 Out Nov 27: Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Cason Wallace",
-          "status": "out",
-          "points": 0.61,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Cason Wallace G Mar 2 Out Oct 30: Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Jalen Williams",
-          "status": "out",
-          "points": 0.42,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jalen Williams G Mar 2 Out Nov 23: Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
-        },
-        {
-          "team_side": "home",
-          "player": "Jaylin Williams",
-          "status": "out",
-          "points": 0.48,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jaylin Williams F Dec 2 Out Nov 29: Williams (back) has been ruled out for Monday's game against the Nets."
-        },
-        {
-          "team_side": "away",
-          "player": "Nolan Traore",
-          "status": "out",
-          "points": 0.47,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Nolan Traore G Jan 27 Out Nov 23: Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Moritz Wagner",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Moritz Wagner C Dec 7 Out Nov 30: Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -570,
+      "market_away_moneyline": 427,
+      "market_home_spread": -12.5,
+      "market_away_spread": 12.5,
+      "market_total": 222.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -3.29,
+      "model_market_total_edge": 6.72,
+      "model_market_home_win_edge": -0.0425
     },
     {
       "game_id": "401910085",
@@ -6813,12 +6387,12 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Indiana Pacers",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6326,
-      "away_win_probability": 0.3674,
-      "predicted_margin": 4.24,
-      "predicted_total": 218.38,
-      "predicted_home_points": 111.31,
-      "predicted_away_points": 107.07,
+      "home_win_probability": 0.6423541715156372,
+      "away_win_probability": 0.35764582848436277,
+      "predicted_margin": 5.215998904902538,
+      "predicted_total": 221.94955795381887,
+      "predicted_home_points": 113.5827784293607,
+      "predicted_away_points": 108.36677952445817,
       "predicted_winner": "Atlanta Hawks",
       "roster_context": {
         "home": {
@@ -6834,83 +6408,17 @@
           "roster_value": 11.153526668651265
         }
       },
-      "base_predicted_home_points": 113.5827784293607,
-      "base_predicted_away_points": 108.36677952445817,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Mouhamed Gueye",
-          "status": "out",
-          "points": 0.42,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Mouhamed Gueye F Dec 12 Out Nov 12: Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Jock Landale",
-          "status": "out",
-          "points": 0.47,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jock Landale C Dec 4 Out Nov 30: Landale (toe) is out for Tuesday's game against Miami."
-        },
-        {
-          "team_side": "home",
-          "player": "CJ McCollum",
-          "status": "out",
-          "points": 0.57,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "CJ McCollum G Dec 19 Out Nov 17: McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
-        },
-        {
-          "team_side": "home",
-          "player": "Asa Newell",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Asa Newell F Mar 17 Out Nov 17: Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Henri Veesaar",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Henri Veesaar C Jul 1 Out Sep 21: Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
-        },
-        {
-          "team_side": "away",
-          "player": "Johnny Furphy",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Johnny Furphy G Dec 13 Out Nov 28: The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Tyrese Haliburton",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Tyrese Haliburton G Dec 1 Out Nov 30: Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers."
-        },
-        {
-          "team_side": "away",
-          "player": "Ben Sheppard",
-          "status": "out",
-          "points": 0.49,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Ben Sheppard G Jan 2 Out Oct 28: Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -217,
+      "market_away_moneyline": 180,
+      "market_home_spread": -5.5,
+      "market_away_spread": 5.5,
+      "market_total": 226.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -0.28,
+      "model_market_total_edge": -4.55,
+      "model_market_home_win_edge": -0.0148
     },
     {
       "game_id": "401910088",
@@ -6946,8 +6454,17 @@
           "roster_value": 13.373133819414269
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -700,
+      "market_away_moneyline": 505,
+      "market_home_spread": -14.5,
+      "market_away_spread": 14.5,
+      "market_total": 215.5,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -6.92,
+      "model_market_total_edge": 4.68,
+      "model_market_home_win_edge": -0.1739
     },
     {
       "game_id": "401910083",
@@ -6962,12 +6479,12 @@
       "home_team": "Phoenix Suns",
       "away_team": "Sacramento Kings",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.729,
-      "away_win_probability": 0.271,
-      "predicted_margin": 7.72,
-      "predicted_total": 220.75,
-      "predicted_home_points": 114.24,
-      "predicted_away_points": 106.52,
+      "home_win_probability": 0.7154841541050652,
+      "away_win_probability": 0.28451584589493484,
+      "predicted_margin": 8.181380646368297,
+      "predicted_total": 221.21584750629813,
+      "predicted_home_points": 114.69861407633321,
+      "predicted_away_points": 106.51723342996492,
       "predicted_winner": "Phoenix Suns",
       "roster_context": {
         "home": {
@@ -6983,20 +6500,17 @@
           "roster_value": 10.306463134738115
         }
       },
-      "base_predicted_home_points": 114.69861407633321,
-      "base_predicted_away_points": 106.51723342996492,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Mark Williams",
-          "status": "out",
-          "points": 0.46,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Mark Williams C Feb 3 Out Sep 11: Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": -408,
+      "market_away_moneyline": 320,
+      "market_home_spread": -9.5,
+      "market_away_spread": 9.5,
+      "market_total": 221.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -1.32,
+      "model_market_total_edge": -0.28,
+      "model_market_home_win_edge": -0.0559
     },
     {
       "game_id": "401910084",
@@ -7011,12 +6525,12 @@
       "home_team": "LA Clippers",
       "away_team": "Minnesota Timberwolves",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.2984,
-      "away_win_probability": 0.7016,
-      "predicted_margin": -6.67,
-      "predicted_total": 220.67,
-      "predicted_home_points": 107.0,
-      "predicted_away_points": 113.67,
+      "home_win_probability": 0.2842165201292381,
+      "away_win_probability": 0.7157834798707619,
+      "predicted_margin": -7.631759486290617,
+      "predicted_total": 224.2034493181593,
+      "predicted_home_points": 108.28584491593435,
+      "predicted_away_points": 115.91760440222495,
       "predicted_winner": "Minnesota Timberwolves",
       "roster_context": {
         "home": {
@@ -7032,74 +6546,17 @@
           "roster_value": 12.899837952652078
         }
       },
-      "base_predicted_home_points": 108.28584491593435,
-      "base_predicted_away_points": 115.91760440222495,
-      "x_availability_adjustments": [
-        {
-          "team_side": "home",
-          "player": "Bradley Beal",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Bradley Beal G Dec 6 Out Oct 14: Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
-        },
-        {
-          "team_side": "home",
-          "player": "Jordan Miller",
-          "status": "out",
-          "points": 0.47,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jordan Miller G Mar 2 Out Aug 26: Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
-        },
-        {
-          "team_side": "home",
-          "player": "Yanic Konan Niederhauser",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Yanic Konan Niederhauser C Dec 2 Out Dec 1: Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports."
-        },
-        {
-          "team_side": "away",
-          "player": "LaMelo Ball",
-          "status": "out",
-          "points": 0.58,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "LaMelo Ball G Dec 2 Out Nov 30: Ball (ankle) is out for Tuesday's game against Portland."
-        },
-        {
-          "team_side": "away",
-          "player": "Jaylen Clark",
-          "status": "out",
-          "points": 0.41,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Jaylen Clark G Dec 10 Out Nov 29: Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days."
-        },
-        {
-          "team_side": "away",
-          "player": "Donte DiVincenzo",
-          "status": "out",
-          "points": 0.66,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Donte DiVincenzo G Jan 3 Out Nov 24: DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports."
-        },
-        {
-          "team_side": "away",
-          "player": "Anthony Edwards",
-          "status": "out",
-          "points": 0.6,
-          "source": "ESPN NBA Injuries",
-          "url": "https://www.espn.com/nba/injuries",
-          "text": "Anthony Edwards G Dec 21 Out Oct 29: Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
-        }
-      ],
-      "model_market_home_win_edge": null
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-02T17:50:09.409314+00:00",
+      "market_home_moneyline": 180,
+      "market_away_moneyline": -217,
+      "market_home_spread": 5.5,
+      "market_away_spread": -5.5,
+      "market_total": 214.5,
+      "x_availability_adjustments": [],
+      "model_market_spread_edge": -2.13,
+      "model_market_total_edge": 9.7,
+      "model_market_home_win_edge": -0.0586
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
