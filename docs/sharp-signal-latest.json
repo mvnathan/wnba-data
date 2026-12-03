@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-02T03:11:31.839093+00:00",
+  "generated_at_utc": "2026-12-03T07:55:55.794231+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 3,
+  "new_posts_seen": 5,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2127548922717732980",
-  "newest_id": "2127874203210895734",
+  "since_id_used": "2127874203210895734",
+  "newest_id": "2128354624898015392",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,25 +62,39 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2127874203210895734",
+      "post_id": "2128354624898015392",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-03T05:04:20.000Z",
+      "text": "@SkolTheCountry @MylesGorham85 dobbins career starts are meaningless. his knee blew up multiple times over since he was last good",
+      "url": "https://x.com/wheatonbrando/status/2128354624898015392"
+    },
+    {
+      "post_id": "2128296058090590626",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-01T21:15:18.000Z",
-      "text": "Kinda flabbergasted that this total in Knicks-Bulls is dropping but I\u2019m respecting that maybe the market knows something I don\u2019t. The last two matchups between these two teams had 260 and 240 points and the Bulls has one of the best offenses in the league over the past two weeks.",
-      "url": "https://x.com/iamrahstradamus/status/2127874203210895734"
+      "published_at_utc": "2026-12-03T01:11:36.000Z",
+      "text": "-We're at the point where the Nuggets are going to have to consider trading Jokic and starting over. This team stinks. \n\n-The Celtics continue to live and die by the 3. 3-13 from 3 in the First Quarter and down 2 to a Hornets team that can't score.",
+      "url": "https://x.com/iamrahstradamus/status/2128296058090590626"
     },
     {
-      "post_id": "2127641599748505866",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-01T05:51:01.000Z",
-      "text": "One month ago, the Bucs ran for 250 yards on Carolina and threw just 11 passes, rolling to a 43-13 win.\n\nTonight the Bucs were 98th percentile or better in both EPA per play and Success Rate rushing the ball.\n\nThey ran 15 times and called 56 passes. Malpractice.",
-      "url": "https://x.com/wheatonbrando/status/2127641599748505866"
+      "post_id": "2128213061718987127",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-02T19:41:48.000Z",
+      "text": "LOL, someone just told me AI is saying I was 'burned out' early in 2026 in March.\n\nI had a a great 2nd half of the football season in 2025;  I had a  GREAT Superbowl.  I won over 80 units in CFB in 2025, I won in the NFL in 2025  for the year.\n\n2026 1st quarter i won 60+ units.",
+      "url": "https://x.com/FezzikSports/status/2128213061718987127"
     },
     {
-      "post_id": "2127604054507290688",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-01T03:21:50.000Z",
-      "text": "@DomIzzoWDAY This sucks so much. Let them play a real team.",
-      "url": "https://x.com/wheatonbrando/status/2127604054507290688"
+      "post_id": "2128211431921492128",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-02T19:35:20.000Z",
+      "text": "Dan and I are up over +50 units for the CFB Season.\n\nDan IS the best CFB capper in the World you have never heard of.\n\nLet's have a great finish to a great season! https://t.co/kO7Mv0hI0v",
+      "url": "https://x.com/FezzikSports/status/2128211431921492128"
+    },
+    {
+      "post_id": "2127972899642544558",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-02T03:47:29.000Z",
+      "text": "Absolutely regret not playing the over in this game.  Tough loss on Knicks -7.5. 17 point lead in the 3rd and just dead from that point on. Get them tomorrow. https://t.co/O3K9JZZtXX",
+      "url": "https://x.com/iamrahstradamus/status/2127972899642544558"
     }
   ],
   "promotion_thresholds": {
