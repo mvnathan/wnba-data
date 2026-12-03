@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T08:00:20.197983+00:00",
+  "generated_at_utc": "2026-12-03T12:38:36.128429+00:00",
   "season": 2026,
   "status": "ok",
   "models": [
@@ -389,13 +389,13 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 361,
+        "n": 372,
         "ml": {
-          "wins": 226,
-          "losses": 135,
+          "wins": 232,
+          "losses": 140,
           "pushes": 0,
-          "graded": 361,
-          "rate": 0.6260387811634349
+          "graded": 372,
+          "rate": 0.6236559139784946
         },
         "ats": {
           "wins": 28,
@@ -624,13 +624,13 @@
         {
           "week_start": "2026-11-30",
           "week_label": "Nov 30\u2013Dec 6",
-          "n": 10,
+          "n": 21,
           "ml": {
-            "wins": 5,
-            "losses": 5,
+            "wins": 11,
+            "losses": 10,
             "pushes": 0,
-            "graded": 10,
-            "rate": 0.5
+            "graded": 21,
+            "rate": 0.5238095238095238
           },
           "ats": {
             "wins": 0,
@@ -1447,13 +1447,13 @@
         "ou": "Historical sportsbook totals were not retained with issued forecasts."
       },
       "overall": {
-        "n": 734,
+        "n": 738,
         "ml": {
-          "wins": 474,
-          "losses": 260,
+          "wins": 477,
+          "losses": 261,
           "pushes": 0,
-          "graded": 734,
-          "rate": 0.6457765667574932
+          "graded": 738,
+          "rate": 0.6463414634146342
         },
         "ats": {
           "wins": 0,
@@ -1812,13 +1812,13 @@
         {
           "week_start": "2026-11-30",
           "week_label": "Nov 30\u2013Dec 6",
-          "n": 7,
+          "n": 11,
           "ml": {
-            "wins": 6,
-            "losses": 1,
+            "wins": 9,
+            "losses": 2,
             "pushes": 0,
-            "graded": 7,
-            "rate": 0.8571428571428571
+            "graded": 11,
+            "rate": 0.8181818181818182
           },
           "ats": {
             "wins": 0,
