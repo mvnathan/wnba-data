@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T16:07:10.130733+00:00",
+  "generated_at_utc": "2026-12-03T18:10:20.037771+00:00",
   "status": "ok",
   "direct_model_adjustment_enabled": false,
   "integration_stage": "context_and_edge_reliability_only",
@@ -15,7 +15,7 @@
       "sport": "NFL",
       "url": "https://www.nfl.com/injuries/",
       "status": "ok",
-      "snippets": 11
+      "snippets": 20
     },
     {
       "source": "WNBA Official Injury Report",
@@ -60,9 +60,9 @@
   },
   "x_source_diagnostics": {
     "status": "ok",
-    "posts": 16,
-    "posts_general": 16,
-    "posts_nba": 0,
+    "posts": 17,
+    "posts_general": 14,
+    "posts_nba": 3,
     "accounts": [
       "AdamSchefter",
       "RapSheet",
@@ -71,11 +71,11 @@
       "ShamsCharania",
       "ChrisBHaynes"
     ],
-    "since_id_used_general": "2127819523902300243",
+    "since_id_used_general": "2128140862181802026",
     "since_id_used_nba": "2127576133281485246",
-    "newest_id": "2128140862181802026",
-    "newest_id_general": "2128140862181802026",
-    "newest_id_nba": "2127576133281485246",
+    "newest_id": "2128534408181514334",
+    "newest_id_general": "2128534408181514334",
+    "newest_id_nba": "2128354173615808760",
     "query_general": "(from:AdamSchefter OR from:RapSheet OR from:JeffPassan OR from:alexaphilippou) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\") -is:retweet lang:en",
     "query_nba": "(from:ShamsCharania OR from:ChrisBHaynes) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\" OR \"will miss\" OR sidelined OR available OR cleared OR starting OR surgery OR sprain OR signed OR waived OR trade OR traded) -is:retweet lang:en"
   },
@@ -85,7 +85,67 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723103+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859169+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.65,
+      "text": "Jaylon Moore T Ankle Limited Participation in Practice Out",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859201+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.65,
+      "text": "Omarr Norman-Lott DT Not injury related - personal matter, Knee Did Not Participate In Practice Out",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859221+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.65,
+      "text": "Jalen Royals WR Ankle Did Not Participate In Practice Out",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859238+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.65,
+      "text": "Trey Smith G Ankle Did Not Participate In Practice Out",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859281+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.65,
+      "text": "Coleman Shelton C Hamstring Did Not Participate In Practice Out",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859639+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -97,7 +157,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723119+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859666+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -109,7 +169,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723135+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859691+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -121,7 +181,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723150+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859714+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -133,7 +193,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723165+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859738+00:00",
       "status_signal": "available",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -145,7 +205,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723195+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859785+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -153,23 +213,11 @@
       "url": "https://www.nfl.com/injuries/"
     },
     {
-      "sport": "NFL",
-      "source": "NFL Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723206+00:00",
-      "status_signal": "out",
-      "tactical_flags": [],
-      "confidence": 0.65,
-      "text": "Rams WR Puka Nacua likely out for season after undergoing knee surgery",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
       "sport": "MLB",
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:09.003460+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:19.105484+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -181,7 +229,7 @@
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:09.003569+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:19.105694+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -193,11 +241,11 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723179+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859111+00:00",
       "status_signal": "questionable",
       "tactical_flags": [],
       "confidence": 0.585,
-      "text": "Buccaneers' Baker Mayfield (foot/thumb) questionable to play Sunday vs. Lions",
+      "text": "Joshua Ezeudu G Foot Limited Participation in Practice Questionable",
       "url": "https://www.nfl.com/injuries/"
     },
     {
@@ -205,12 +253,50 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:08.723223+00:00",
+      "fetched_at_utc": "2026-12-03T18:10:18.859262+00:00",
       "status_signal": "questionable",
       "tactical_flags": [],
       "confidence": 0.585,
-      "text": "NFL news roundup: Patriots' Drake Maye has fractured fibula; Raiders' Brock Bowers questionable",
+      "text": "Peter Woods DT Neck, Ankle Limited Participation in Practice Questionable",
       "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:18.859760+00:00",
+      "status_signal": "questionable",
+      "tactical_flags": [],
+      "confidence": 0.585,
+      "text": "Buccaneers' Baker Mayfield (foot/thumb) questionable to play Sunday vs. Lions",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "MLB",
+      "source": "MLB Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-03T18:10:19.105377+00:00",
+      "status_signal": null,
+      "tactical_flags": [
+        "rest_candidate"
+      ],
+      "confidence": 0.4875,
+      "text": "Anthony not expected to need surgery: 'Rest is likely the best path to recovery'",
+      "url": "https://www.mlb.com/injury-report"
+    },
+    {
+      "sport": "NFL",
+      "source": "@RapSheet",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-02T21:27:16.000Z",
+      "fetched_at_utc": "2026-12-03T18:10:19.895548+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.1296,
+      "text": "#Saints coach Kellen Moore described QB Tyler Shough\u2019s AC joint sprain as one that will keep him out \u201ca few weeks.\u201d Sounds like the plan is to avoid immediate placement on IR and see how he responds. If all goes well, Shough could be healthy enough to play sooner than later.",
+      "url": "https://x.com/RapSheet/status/2128239599914746211"
     },
     {
       "sport": "NFL",
@@ -225,20 +311,6 @@
       "confidence": 0.527,
       "text": "Cowboys owner Jerry Jones on HC Brian Schottenheimer to the @1053thefan: \u201cThe decision I\u2019ve made is for him to coach this weekend and coach into the rest of the season, and we\u2019ll look and see how we\u2019re looking there.\u201d",
       "url": "https://x.com/AdamSchefter/status/2128140862181802026"
-    },
-    {
-      "sport": "MLB",
-      "source": "MLB Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-02T16:07:09.003394+00:00",
-      "status_signal": null,
-      "tactical_flags": [
-        "rest_candidate"
-      ],
-      "confidence": 0.4875,
-      "text": "Anthony not expected to need surgery: 'Rest is likely the best path to recovery'",
-      "url": "https://www.mlb.com/injury-report"
     },
     {
       "sport": "NFL",
@@ -337,34 +409,10 @@
       "confidence": 0.1296,
       "text": "Saints QB Tyler Shough is out indefinitely, as @TomPelissero reported. Shough suffered a separated right shoulder, and doctors consider it a roughly six-week injury, meaning it\u2019s possible that Shough\u2019s season is over. https://t.co/YNOCmktssy",
       "url": "https://x.com/AdamSchefter/status/2127846202586825005"
-    },
-    {
-      "sport": "NFL",
-      "source": "@AdamSchefter",
-      "source_tier": "trusted_media",
-      "published_at_utc": "2026-12-01T17:38:02.000Z",
-      "fetched_at_utc": "2026-12-01T19:17:30.064506+00:00",
-      "status_signal": "available",
-      "tactical_flags": [],
-      "confidence": 0.6756,
-      "text": "Steelers signed defensive tackle Esezi Otomewo to the active roster from the practice squad and placed defensive tackle Derrick Harmon on the Reserve/Injured List today.",
-      "url": "https://x.com/AdamSchefter/status/2127819523902300243"
-    },
-    {
-      "sport": "MLB",
-      "source": "@JeffPassan",
-      "source_tier": "trusted_media",
-      "published_at_utc": "2026-12-01T15:48:19.000Z",
-      "fetched_at_utc": "2026-12-01T19:17:30.064598+00:00",
-      "status_signal": "out",
-      "tactical_flags": [],
-      "confidence": 0.5766,
-      "text": "The long winter is here. At midnight, baseball is shutting down. No more signings. No more trades. Potential lost games. A nightmare scenario for the game. Free at ESPN: The state of play hours before MLB locks out the players and goes into hibernation. https://t.co/pOrIS2Q5u6",
-      "url": "https://x.com/JeffPassan/status/2127791915894763608"
     }
   ],
   "structured": {
-    "generated_at_utc": "2026-12-02T16:07:10.130630+00:00",
+    "generated_at_utc": "2026-12-03T18:10:20.037701+00:00",
     "players": [],
     "teams": {},
     "policy": {
