@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T06:06:54.032255+00:00",
+  "generated_at_utc": "2026-12-03T08:10:38.631580+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 14,
-    "games_changed_by_availability": 0,
-    "games_changed_by_combined": 0,
-    "availability_x_signals_available": 1,
+    "games_changed_by_availability": 2,
+    "games_changed_by_combined": 2,
+    "availability_x_signals_available": 7,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -173,27 +173,41 @@
         "predicted_winner": "Cincinnati Bengals"
       },
       "availability_shadow": {
-        "predicted_home_points": 20.6,
+        "predicted_home_points": 19.95,
         "predicted_away_points": 24.4,
-        "predicted_margin": -3.8,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.3764,
-        "away_win_probability": 0.6236,
+        "predicted_margin": -4.45,
+        "predicted_total": 44.35,
+        "home_win_probability": 0.3512,
+        "away_win_probability": 0.6488,
         "predicted_winner": "Cincinnati Bengals",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -0.65,
+        "availability_total_delta": -0.65,
+        "signals_applied": [
+          {
+            "team": "CLE",
+            "player": "Deshaun Watson",
+            "position": "QB",
+            "status": "out",
+            "confidence": 0.1447,
+            "base_points": 4.5,
+            "point_impact": 0.651,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-01T20:40:39.000Z",
+            "url": "https://x.com/AdamSchefter/status/2127865482053054954",
+            "text": "Browns officially placed QB Deshaun Watson on injured reserve. He\u2019s out for the season."
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 20.6,
+        "predicted_home_points": 19.95,
         "predicted_away_points": 24.4,
-        "predicted_margin": -3.8,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.3764,
-        "away_win_probability": 0.6236,
+        "predicted_margin": -4.45,
+        "predicted_total": 44.35,
+        "home_win_probability": 0.3512,
+        "away_win_probability": 0.6488,
         "predicted_winner": "Cincinnati Bengals",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -0.65,
+        "combined_total_delta_vs_production": -0.65,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
@@ -217,27 +231,41 @@
         "predicted_winner": "Green Bay Packers"
       },
       "availability_shadow": {
-        "predicted_home_points": 22.2,
+        "predicted_home_points": 21.1,
         "predicted_away_points": 22.9,
-        "predicted_margin": -0.7,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.477,
-        "away_win_probability": 0.523,
+        "predicted_margin": -1.8,
+        "predicted_total": 44.0,
+        "home_win_probability": 0.4381,
+        "away_win_probability": 0.5619,
         "predicted_winner": "Green Bay Packers",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -1.1,
+        "availability_total_delta": -1.0,
+        "signals_applied": [
+          {
+            "team": "NO",
+            "player": "Tyler Shough",
+            "position": "QB",
+            "status": "out",
+            "confidence": 0.2454,
+            "base_points": 4.5,
+            "point_impact": 1.104,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-02T02:46:15.000Z",
+            "url": "https://x.com/RapSheet/status/2127957488808943664",
+            "text": "From The Insiders on @nflnetwork: #Saints QB Tyler Shough is out, so Spencer Rattler is now QB1. https://t.co/nfTMVblVu7"
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 22.2,
+        "predicted_home_points": 21.1,
         "predicted_away_points": 22.9,
-        "predicted_margin": -0.7,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.477,
-        "away_win_probability": 0.523,
+        "predicted_margin": -1.8,
+        "predicted_total": 44.0,
+        "home_win_probability": 0.4381,
+        "away_win_probability": 0.5619,
         "predicted_winner": "Green Bay Packers",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -1.1,
+        "combined_total_delta_vs_production": -1.0,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
