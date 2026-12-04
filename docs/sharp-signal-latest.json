@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-04T08:05:05.016729+00:00",
+  "generated_at_utc": "2026-12-04T21:02:01.046983+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 4,
+  "new_posts_seen": 1,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2128354624898015392",
-  "newest_id": "2128743153780052464",
+  "since_id_used": "2128743153780052464",
+  "newest_id": "2128864496198242625",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,32 +62,11 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2128743153780052464",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-04T06:48:12.000Z",
-      "text": "ANYONE selling a Friday or Saturday Night \"CONF GAME of the year\" IMO you should very likely NEVER buy anything from them ever again.\n\nThis pick selling thing is just a complete JOKE to most of these people.  ALL they care about is maximizing sales.\n\nOBVIOUSLY it is possible the",
-      "url": "https://x.com/FezzikSports/status/2128743153780052464"
-    },
-    {
-      "post_id": "2128589379639910548",
+      "post_id": "2128864496198242625",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-03T20:37:10.000Z",
-      "text": "@tommy_pasta9 Narrator: he did not take that over",
-      "url": "https://x.com/wheatonbrando/status/2128589379639910548"
-    },
-    {
-      "post_id": "2128542800388243479",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-03T17:32:04.000Z",
-      "text": "It is just silly that many old school Cappers when releasing plays still give \"tolerances\" of 2 points in the nfl where it is still a play, etc.\n\nIt is 2026, not 1995.\n\nVERY rarely are you going to find good NFL bets at +4 that are still good at +3 IMO........",
-      "url": "https://x.com/FezzikSports/status/2128542800388243479"
-    },
-    {
-      "post_id": "2128538938499305772",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-03T17:16:43.000Z",
-      "text": "QB play in November, some interesting movement...\n\nCam Ward top 10!! Josh Allen bottom 10!! https://t.co/wj3YprNajy",
-      "url": "https://x.com/wheatonbrando/status/2128538938499305772"
+      "published_at_utc": "2026-12-04T14:50:22.000Z",
+      "text": "@thow15 What a disappointment. Let them play a real team, cmon.",
+      "url": "https://x.com/wheatonbrando/status/2128864496198242625"
     }
   ],
   "promotion_thresholds": {
