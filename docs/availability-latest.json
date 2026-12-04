@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T09:41:05.882918+00:00",
+  "generated_at_utc": "2026-12-04T19:04:13.011079+00:00",
   "status": "ok",
   "direct_model_adjustment_enabled": false,
   "integration_stage": "context_and_edge_reliability_only",
@@ -60,8 +60,8 @@
   },
   "x_source_diagnostics": {
     "status": "ok",
-    "posts": 4,
-    "posts_general": 4,
+    "posts": 8,
+    "posts_general": 8,
     "posts_nba": 0,
     "accounts": [
       "AdamSchefter",
@@ -71,10 +71,10 @@
       "ShamsCharania",
       "ChrisBHaynes"
     ],
-    "since_id_used_general": "2128534408181514334",
+    "since_id_used_general": "2128741444500300139",
     "since_id_used_nba": "2128354173615808760",
-    "newest_id": "2128741444500300139",
-    "newest_id_general": "2128741444500300139",
+    "newest_id": "2128920211919081886",
+    "newest_id_general": "2128920211919081886",
     "newest_id_nba": "2128354173615808760",
     "query_general": "(from:AdamSchefter OR from:RapSheet OR from:JeffPassan OR from:alexaphilippou) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\") -is:retweet lang:en",
     "query_nba": "(from:ShamsCharania OR from:ChrisBHaynes) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\" OR \"will miss\" OR sidelined OR available OR cleared OR starting OR surgery OR sprain OR signed OR waived OR trade OR traded) -is:retweet lang:en"
@@ -82,10 +82,50 @@
   "signals": [
     {
       "sport": "NFL",
+      "source": "@AdamSchefter",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-04T17:33:43.000Z",
+      "fetched_at_utc": "2026-12-04T19:04:12.879366+00:00",
+      "status_signal": "out",
+      "tactical_flags": [
+        "expected_to_start"
+      ],
+      "confidence": 0.6844,
+      "text": "Cardinals ruled out rookie QB Carson Beck; QB Kedon Slovis will start Sunday vs. the Eagles.",
+      "url": "https://x.com/AdamSchefter/status/2128905600952086746"
+    },
+    {
+      "sport": "NFL",
+      "source": "@RapSheet",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-04T17:32:54.000Z",
+      "fetched_at_utc": "2026-12-04T19:04:12.879411+00:00",
+      "status_signal": "out",
+      "tactical_flags": [
+        "expected_to_start"
+      ],
+      "confidence": 0.6836,
+      "text": "Another starting QB for the #AZCardinals: Kedon Slovis officially will start, coach Mike LaFleur announces. Carson Beck is out.",
+      "url": "https://x.com/RapSheet/status/2128905398916702516"
+    },
+    {
+      "sport": "NFL",
+      "source": "@AdamSchefter",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-04T18:31:46.000Z",
+      "fetched_at_utc": "2026-12-04T19:04:12.879295+00:00",
+      "status_signal": "questionable",
+      "tactical_flags": [],
+      "confidence": 0.6699,
+      "text": "Falcons are listing QB Michael Penix Jr. as questionable for Sunday\u2019s game against Detroit due to a back injury. If he cannot start, Andy Dalton would replace him.",
+      "url": "https://x.com/AdamSchefter/status/2128920211919081886"
+    },
+    {
+      "sport": "NFL",
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693529+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791061+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -97,7 +137,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693561+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791095+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -109,7 +149,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693582+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791115+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -121,7 +161,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693601+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791134+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -133,7 +173,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693645+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791176+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -145,7 +185,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694006+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791567+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -157,7 +197,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694036+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791594+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -169,7 +209,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694062+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791619+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -181,7 +221,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694085+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791643+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -193,7 +233,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694111+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:11.791668+00:00",
       "status_signal": "available",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -205,7 +245,7 @@
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:05.108647+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:12.148591+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -217,12 +257,86 @@
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:05.108826+00:00",
+      "fetched_at_utc": "2026-12-04T19:04:12.148768+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
       "text": "Young out for season, but avoids serious injury after 'terrifying' collision with McLean",
       "url": "https://www.mlb.com/injury-report"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-04T19:04:11.790989+00:00",
+      "status_signal": "questionable",
+      "tactical_flags": [],
+      "confidence": 0.585,
+      "text": "Joshua Ezeudu G Foot Limited Participation in Practice Questionable",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-04T19:04:11.791157+00:00",
+      "status_signal": "questionable",
+      "tactical_flags": [],
+      "confidence": 0.585,
+      "text": "Peter Woods DT Neck, Ankle Limited Participation in Practice Questionable",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-04T19:04:11.791456+00:00",
+      "status_signal": "probable",
+      "tactical_flags": [],
+      "confidence": 0.585,
+      "text": "NFL news roundup: Bengals' Tee Higgins (hamstring) expected to play Sunday vs. Browns",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "@AdamSchefter",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-04T14:59:26.000Z",
+      "fetched_at_utc": "2026-12-04T19:04:12.879524+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.5477,
+      "text": "Saints DE Cam Jordan is the Week 13 NFLPA Community MVP for leading three charitable events in New Orleans. After stopping by Meitarie Academy for his weekly school visit, Jordan surprised shoppers at Rouses with $50 grocery gift cards. Then he personally passed out 500 turkeys https://t.co/4NuNUxxhHs",
+      "url": "https://x.com/AdamSchefter/status/2128866777656353118"
+    },
+    {
+      "sport": "MLB",
+      "source": "MLB Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-04T19:04:12.148481+00:00",
+      "status_signal": null,
+      "tactical_flags": [
+        "rest_candidate"
+      ],
+      "confidence": 0.4875,
+      "text": "Anthony not expected to need surgery: 'Rest is likely the best path to recovery'",
+      "url": "https://www.mlb.com/injury-report"
+    },
+    {
+      "sport": "NFL",
+      "source": "@AdamSchefter",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-04T11:50:01.000Z",
+      "fetched_at_utc": "2026-12-04T19:04:12.879637+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.4167,
+      "text": "Seahawks QB Drew Lock is now likely out for the season due to his elbow injury. More via @BradyHenderson: https://t.co/l7GTnDSUPN",
+      "url": "https://x.com/AdamSchefter/status/2128819109819306215"
     },
     {
       "sport": "MLB",
@@ -235,56 +349,6 @@
       "confidence": 0.6017,
       "text": "The union will make available for all 1,200 players $15,000 in January, February and March, then $30,000 a month for the season's six months. It comes days after the league locked out the players. First on the news was @EvanDrellich.",
       "url": "https://x.com/JeffPassan/status/2128741444500300139"
-    },
-    {
-      "sport": "NFL",
-      "source": "NFL Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693469+00:00",
-      "status_signal": "questionable",
-      "tactical_flags": [],
-      "confidence": 0.585,
-      "text": "Joshua Ezeudu G Foot Limited Participation in Practice Questionable",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
-      "sport": "NFL",
-      "source": "NFL Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.693626+00:00",
-      "status_signal": "questionable",
-      "tactical_flags": [],
-      "confidence": 0.585,
-      "text": "Peter Woods DT Neck, Ankle Limited Participation in Practice Questionable",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
-      "sport": "NFL",
-      "source": "NFL Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:04.694137+00:00",
-      "status_signal": "questionable",
-      "tactical_flags": [],
-      "confidence": 0.585,
-      "text": "Buccaneers' Baker Mayfield (foot/thumb) questionable to play Sunday vs. Lions",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
-      "sport": "MLB",
-      "source": "MLB Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-04T09:41:05.108535+00:00",
-      "status_signal": null,
-      "tactical_flags": [
-        "rest_candidate"
-      ],
-      "confidence": 0.4875,
-      "text": "Anthony not expected to need surgery: 'Rest is likely the best path to recovery'",
-      "url": "https://www.mlb.com/injury-report"
     },
     {
       "sport": "NFL",
@@ -309,38 +373,10 @@
       "confidence": 0.1296,
       "text": "#Saints coach Kellen Moore described QB Tyler Shough\u2019s AC joint sprain as one that will keep him out \u201ca few weeks.\u201d Sounds like the plan is to avoid immediate placement on IR and see how he responds. If all goes well, Shough could be healthy enough to play sooner than later.",
       "url": "https://x.com/RapSheet/status/2128239599914746211"
-    },
-    {
-      "sport": "NFL",
-      "source": "@AdamSchefter",
-      "source_tier": "trusted_media",
-      "published_at_utc": "2026-12-02T14:54:55.000Z",
-      "fetched_at_utc": "2026-12-02T16:07:09.970161+00:00",
-      "status_signal": null,
-      "tactical_flags": [
-        "rest_candidate"
-      ],
-      "confidence": 0.527,
-      "text": "Cowboys owner Jerry Jones on HC Brian Schottenheimer to the @1053thefan: \u201cThe decision I\u2019ve made is for him to coach this weekend and coach into the rest of the season, and we\u2019ll look and see how we\u2019re looking there.\u201d",
-      "url": "https://x.com/AdamSchefter/status/2128140862181802026"
-    },
-    {
-      "sport": "NFL",
-      "source": "@RapSheet",
-      "source_tier": "trusted_media",
-      "published_at_utc": "2026-12-02T13:19:13.000Z",
-      "fetched_at_utc": "2026-12-02T16:07:09.970245+00:00",
-      "status_signal": null,
-      "tactical_flags": [
-        "expected_to_start"
-      ],
-      "confidence": 0.459,
-      "text": "Former All-Pro and 10-time Pro Bowl LB Bobby Wagner, who most recently played for the #Commanders, is signing with the #Lions after visiting, sources say. A high-profile addition to their defense, Wagner will start on the practice squad to get acclimated. https://t.co/s8zpNI1IHX",
-      "url": "https://x.com/RapSheet/status/2128116778546995437"
     }
   ],
   "structured": {
-    "generated_at_utc": "2026-12-04T09:41:05.882841+00:00",
+    "generated_at_utc": "2026-12-04T19:04:13.010973+00:00",
     "players": [],
     "teams": {},
     "policy": {
