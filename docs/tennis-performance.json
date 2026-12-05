@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-05T07:40:45.134814Z",
+  "generated_at_utc": "2026-12-05T20:26:50.606915Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1308,
-    "winner_accuracy": 0.6429663608562691,
-    "winner_auc": 0.6933637961829363,
-    "winner_log_loss": 0.6406375044506818,
-    "winner_brier_score": 0.2230949361620795,
-    "spread_mae_games": 4.26414373088685,
-    "spread_bias_games": 0.015214067278287478,
-    "total_mae_games": 5.352522935779817,
-    "total_bias_games": -1.0769877675840978
+    "matches_evaluated": 1310,
+    "winner_accuracy": 0.6427480916030535,
+    "winner_auc": 0.6936391495837311,
+    "winner_log_loss": 0.6403674241466188,
+    "winner_brier_score": 0.2229810383206107,
+    "spread_mae_games": 4.260076335877862,
+    "spread_bias_games": 0.012748091603053437,
+    "total_mae_games": 5.355343511450382,
+    "total_bias_games": -1.0861832061068701
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.4216071428571429
     },
     "WTA": {
-      "matches_evaluated": 748,
-      "winner_accuracy": 0.6457219251336899,
-      "winner_auc": 0.6888188143095152,
-      "winner_log_loss": 0.6505709866318562,
-      "winner_brier_score": 0.22633167407754012,
-      "spread_mae_games": 4.589438502673796,
-      "spread_bias_games": 0.20387700534759365,
-      "total_mae_games": 5.087433155080214,
-      "total_bias_games": -1.5676470588235294
+      "matches_evaluated": 750,
+      "winner_accuracy": 0.6453333333333333,
+      "winner_auc": 0.6893213551558087,
+      "winner_log_loss": 0.6500727570816097,
+      "winner_brier_score": 0.22612410121333335,
+      "spread_mae_games": 4.581466666666667,
+      "spread_bias_games": 0.19906666666666667,
+      "total_mae_games": 5.093066666666667,
+      "total_bias_games": -1.5824000000000003
     }
   },
   "by_day": [
@@ -1128,6 +1128,18 @@
       "spread_bias_games": 3.0,
       "total_mae_games": 6.55,
       "total_bias_games": -3.3
+    },
+    {
+      "date": "2026-12-05",
+      "matches_evaluated": 2,
+      "winner_accuracy": 0.5,
+      "winner_auc": null,
+      "winner_log_loss": 0.4637349052894305,
+      "winner_brier_score": 0.14849184999999998,
+      "spread_mae_games": 1.6,
+      "spread_bias_games": -1.6,
+      "total_mae_games": 7.200000000000001,
+      "total_bias_games": -7.1
     }
   ],
   "matches": [
@@ -45602,6 +45614,74 @@
       "absolute_margin_error": 3.3,
       "total_error": -12.5,
       "absolute_total_error": 12.5
+    },
+    {
+      "match_id": "186876",
+      "target_date": "2026-12-05",
+      "start_time_utc": "2026-12-05T15:30Z",
+      "tour": "WTA",
+      "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+      "round": "Semifinal",
+      "player_1": "Clara Burel",
+      "player_2": "Teodora Kostovic",
+      "player_1_rank": 148,
+      "player_2_rank": 141,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-05T07:40:13.646340+00:00",
+      "prediction_commit": "771dbe24",
+      "player_1_win_probability": 0.4907,
+      "predicted_winner": "Teodora Kostovic",
+      "predicted_game_margin_player_1": 0.3,
+      "predicted_total_games": 20.7,
+      "actual_player_1": "Clara Burel",
+      "actual_player_2": "Teodora Kostovic",
+      "actual_player_1_games": 18.0,
+      "actual_player_2_games": 17.0,
+      "actual_margin_player_1": 1.0,
+      "actual_total_games": 35.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": false,
+      "brier_score": 0.25938648999999997,
+      "log_loss": 0.7119223358862793,
+      "margin_error": -0.7,
+      "absolute_margin_error": 0.7,
+      "total_error": -14.3,
+      "absolute_total_error": 14.3
+    },
+    {
+      "match_id": "186918",
+      "target_date": "2026-12-05",
+      "start_time_utc": "2026-12-05T17:00Z",
+      "tour": "WTA",
+      "tournament": "Quito Open",
+      "round": "Semifinal",
+      "player_1": "Darja Semenistaja",
+      "player_2": "Anastasia Zolotareva",
+      "player_1_rank": 120,
+      "player_2_rank": null,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-05T07:40:13.646340+00:00",
+      "prediction_commit": "771dbe24",
+      "player_1_win_probability": 0.8061,
+      "predicted_winner": "Darja Semenistaja",
+      "predicted_game_margin_player_1": 3.5,
+      "predicted_total_games": 20.1,
+      "actual_player_1": "Darja Semenistaja",
+      "actual_player_2": "Anastasia Zolotareva",
+      "actual_player_1_games": 13.0,
+      "actual_player_2_games": 7.0,
+      "actual_margin_player_1": 6.0,
+      "actual_total_games": 20.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.037597209999999985,
+      "log_loss": 0.21554747469258176,
+      "margin_error": -2.5,
+      "absolute_margin_error": 2.5,
+      "total_error": 0.10000000000000142,
+      "absolute_total_error": 0.10000000000000142
     }
   ]
 }
