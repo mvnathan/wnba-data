@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-04T20:47:33.464058Z",
+  "generated_at_utc": "2026-12-05T07:40:45.134814Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1307,
-    "winner_accuracy": 0.6426931905126243,
-    "winner_auc": 0.6929450657663361,
-    "winner_log_loss": 0.6409087777126271,
-    "winner_brier_score": 0.2232182670696251,
-    "spread_mae_games": 4.264881407804132,
-    "spread_bias_games": 0.017750573833205815,
-    "total_mae_games": 5.347054322876818,
-    "total_bias_games": -1.0682478959449118
+    "matches_evaluated": 1308,
+    "winner_accuracy": 0.6429663608562691,
+    "winner_auc": 0.6933637961829363,
+    "winner_log_loss": 0.6406375044506818,
+    "winner_brier_score": 0.2230949361620795,
+    "spread_mae_games": 4.26414373088685,
+    "spread_bias_games": 0.015214067278287478,
+    "total_mae_games": 5.352522935779817,
+    "total_bias_games": -1.0769877675840978
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.4216071428571429
     },
     "WTA": {
-      "matches_evaluated": 747,
-      "winner_accuracy": 0.6452476572958501,
-      "winner_auc": 0.6881237811173568,
-      "winner_log_loss": 0.6510589218869348,
-      "winner_brier_score": 0.22655179487282462,
-      "spread_mae_games": 4.591164658634538,
-      "spread_bias_games": 0.20856760374832667,
-      "total_mae_games": 5.077510040160643,
-      "total_bias_games": -1.553012048192771
+      "matches_evaluated": 748,
+      "winner_accuracy": 0.6457219251336899,
+      "winner_auc": 0.6888188143095152,
+      "winner_log_loss": 0.6505709866318562,
+      "winner_brier_score": 0.22633167407754012,
+      "spread_mae_games": 4.589438502673796,
+      "spread_bias_games": 0.20387700534759365,
+      "total_mae_games": 5.087433155080214,
+      "total_bias_games": -1.5676470588235294
     }
   },
   "by_day": [
@@ -1119,15 +1119,15 @@
     },
     {
       "date": "2026-12-04",
-      "matches_evaluated": 3,
+      "matches_evaluated": 4,
       "winner_accuracy": 1.0,
       "winner_auc": null,
-      "winner_log_loss": 0.5163158445739952,
-      "winner_brier_score": 0.17038545000000002,
-      "spread_mae_games": 5.1000000000000005,
-      "spread_bias_games": 5.1000000000000005,
-      "total_mae_games": 4.566666666666666,
-      "total_bias_games": -0.2333333333333331
+      "winner_log_loss": 0.45875772120251734,
+      "winner_brier_score": 0.1432644475,
+      "spread_mae_games": 4.65,
+      "spread_bias_games": 3.0,
+      "total_mae_games": 6.55,
+      "total_bias_games": -3.3
     }
   ],
   "matches": [
@@ -45568,6 +45568,40 @@
       "absolute_margin_error": 4.0,
       "total_error": -7.199999999999999,
       "absolute_total_error": 7.199999999999999
+    },
+    {
+      "match_id": "186879",
+      "target_date": "2026-12-04",
+      "start_time_utc": "2026-12-04T19:00Z",
+      "tour": "WTA",
+      "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+      "round": "Quarterfinal",
+      "player_1": "Weronika Falkowska",
+      "player_2": "Teodora Kostovic",
+      "player_1_rank": null,
+      "player_2_rank": 141,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-04T07:53:33.464287+00:00",
+      "prediction_commit": "59dc1cb7",
+      "player_1_win_probability": 0.2488,
+      "predicted_winner": "Teodora Kostovic",
+      "predicted_game_margin_player_1": -4.3,
+      "predicted_total_games": 20.5,
+      "actual_player_1": "Weronika Falkowska",
+      "actual_player_2": "Teodora Kostovic",
+      "actual_player_1_games": 16.0,
+      "actual_player_2_games": 17.0,
+      "actual_margin_player_1": -1.0,
+      "actual_total_games": 33.0,
+      "actual_winner_player_1": false,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.061901439999999995,
+      "log_loss": 0.2860833510880839,
+      "margin_error": -3.3,
+      "absolute_margin_error": 3.3,
+      "total_error": -12.5,
+      "absolute_total_error": 12.5
     }
   ]
 }
