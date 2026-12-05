@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-05T08:07:51.141163+00:00",
+  "generated_at_utc": "2026-12-05T20:44:07.717759+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 1,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2128864496198242625",
-  "newest_id": "2128864496198242625",
+  "newest_id": "2129304258805997893",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,15 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2129304258805997893",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-05T19:57:50.000Z",
+      "text": "@BradPowers7 has warned us over and over and over.\n\nYou CANNOT trust this Toledo team as a big favorite.  They lose these games OUTRIGHT more than ANY TEAM.",
+      "url": "https://x.com/FezzikSports/status/2129304258805997893"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
