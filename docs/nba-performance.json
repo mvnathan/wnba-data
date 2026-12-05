@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-05T03:50:12.455549+00:00",
+  "generated_at_utc": "2026-12-05T18:48:19.476243+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 376,
+    "n": 377,
     "ml": {
-      "wins": 235,
+      "wins": 236,
       "losses": 141,
       "pushes": 0,
-      "graded": 376,
-      "rate": 0.625
+      "graded": 377,
+      "rate": 0.6259946949602122
     },
     "ats": {
       "wins": 28,
@@ -26,6 +26,29 @@
     }
   },
   "games": [
+    {
+      "game_id": "401909451",
+      "game_date_utc": "2026-12-05T02:30Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "DAL",
+      "away_abbr": "SA",
+      "prediction_issued_at": "2026-12-04T11:14:21.789956+00:00",
+      "prediction_commit": "820de3f7",
+      "home_win_probability": 0.23867812822590556,
+      "predicted_margin": -9.939621122512165,
+      "predicted_total": 226.6583162843174,
+      "actual_home_score": 122.0,
+      "actual_away_score": 129.0,
+      "actual_margin": -7.0,
+      "actual_total": 251.0,
+      "winner_correct": true,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
     {
       "game_id": "401909450",
       "game_date_utc": "2026-12-05T00:00Z",
