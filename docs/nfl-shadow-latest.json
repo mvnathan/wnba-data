@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T17:23:38.573900+00:00",
+  "generated_at_utc": "2026-12-05T01:19:31.193623+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 13,
-    "games_changed_by_availability": 1,
-    "games_changed_by_combined": 1,
-    "availability_x_signals_available": 4,
+    "games_changed_by_availability": 4,
+    "games_changed_by_combined": 4,
+    "availability_x_signals_available": 7,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -30,8 +30,8 @@
       "away_team": "Detroit Lions",
       "home_abbr": "ATL",
       "away_abbr": "DET",
-      "market_home_spread": 5.5,
-      "market_total": 54.5,
+      "market_home_spread": 6.5,
+      "market_total": 53.5,
       "production": {
         "predicted_home_points": 22.2,
         "predicted_away_points": 26.3,
@@ -41,27 +41,41 @@
         "predicted_winner": "Detroit Lions"
       },
       "availability_shadow": {
-        "predicted_home_points": 22.2,
+        "predicted_home_points": 20.84,
         "predicted_away_points": 26.3,
-        "predicted_margin": -4.0,
-        "predicted_total": 48.5,
-        "home_win_probability": 0.3703,
-        "away_win_probability": 0.6297,
+        "predicted_margin": -5.46,
+        "predicted_total": 47.14,
+        "home_win_probability": 0.3202,
+        "away_win_probability": 0.6798,
         "predicted_winner": "Detroit Lions",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -1.46,
+        "availability_total_delta": -1.36,
+        "signals_applied": [
+          {
+            "team": "ATL",
+            "player": "Michael Penix Jr",
+            "position": "QB",
+            "status": "questionable",
+            "confidence": 0.6699,
+            "base_points": 4.5,
+            "point_impact": 1.357,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-04T18:31:46.000Z",
+            "url": "https://x.com/AdamSchefter/status/2128920211919081886",
+            "text": "Falcons are listing QB Michael Penix Jr. as questionable for Sunday\u2019s game against Detroit due to a back injury. If he cannot start, Andy Dalton would replace him."
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 22.2,
+        "predicted_home_points": 20.84,
         "predicted_away_points": 26.3,
-        "predicted_margin": -4.0,
-        "predicted_total": 48.5,
-        "home_win_probability": 0.3703,
-        "away_win_probability": 0.6297,
+        "predicted_margin": -5.46,
+        "predicted_total": 47.14,
+        "home_win_probability": 0.3202,
+        "away_win_probability": 0.6798,
         "predicted_winner": "Detroit Lions",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -1.46,
+        "combined_total_delta_vs_production": -1.36,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
@@ -119,7 +133,7 @@
       "home_abbr": "CLE",
       "away_abbr": "CIN",
       "market_home_spread": 7.5,
-      "market_total": 42.5,
+      "market_total": 41.5,
       "production": {
         "predicted_home_points": 20.6,
         "predicted_away_points": 24.4,
@@ -174,14 +188,14 @@
       },
       "availability_shadow": {
         "predicted_home_points": 21.62,
-        "predicted_away_points": 22.9,
-        "predicted_margin": -1.28,
-        "predicted_total": 44.52,
-        "home_win_probability": 0.4559,
-        "away_win_probability": 0.5441,
+        "predicted_away_points": 23.31,
+        "predicted_margin": -1.69,
+        "predicted_total": 44.93,
+        "home_win_probability": 0.4419,
+        "away_win_probability": 0.5581,
         "predicted_winner": "Green Bay Packers",
-        "availability_margin_delta": -0.58,
-        "availability_total_delta": -0.48,
+        "availability_margin_delta": -0.99,
+        "availability_total_delta": -0.07,
         "signals_applied": [
           {
             "team": "NO",
@@ -195,19 +209,32 @@
             "published_at_utc": "2026-12-02T21:27:16.000Z",
             "url": "https://x.com/RapSheet/status/2128239599914746211",
             "text": "#Saints coach Kellen Moore described QB Tyler Shough\u2019s AC joint sprain as one that will keep him out \u201ca few weeks.\u201d Sounds like the plan is to avoid immediate placement on IR and see how he responds. If all goes well, Shough could be healthy enough to play sooner than later."
+          },
+          {
+            "team": "NO",
+            "player": "Cam Jordan",
+            "position": "DE",
+            "status": "out",
+            "confidence": 0.5477,
+            "base_points": 1.0,
+            "point_impact": 0.548,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-04T14:59:26.000Z",
+            "url": "https://x.com/AdamSchefter/status/2128866777656353118",
+            "text": "Saints DE Cam Jordan is the Week 13 NFLPA Community MVP for leading three charitable events in New Orleans. After stopping by Meitarie Academy for his weekly school visit, Jordan surprised shoppers at Rouses with $50 grocery gift cards. Then he personally passed out 500 turkeys https://t.co/4NuNUxxhHs"
           }
         ]
       },
       "combined_shadow": {
         "predicted_home_points": 21.62,
-        "predicted_away_points": 22.9,
-        "predicted_margin": -1.28,
-        "predicted_total": 44.52,
-        "home_win_probability": 0.4559,
-        "away_win_probability": 0.5441,
+        "predicted_away_points": 23.31,
+        "predicted_margin": -1.69,
+        "predicted_total": 44.93,
+        "home_win_probability": 0.4419,
+        "away_win_probability": 0.5581,
         "predicted_winner": "Green Bay Packers",
-        "combined_margin_delta_vs_production": -0.58,
-        "combined_total_delta_vs_production": -0.48,
+        "combined_margin_delta_vs_production": -0.99,
+        "combined_total_delta_vs_production": -0.07,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
@@ -363,27 +390,41 @@
         "predicted_winner": "Philadelphia Eagles"
       },
       "availability_shadow": {
-        "predicted_home_points": 21.8,
+        "predicted_home_points": 18.72,
         "predicted_away_points": 23.1,
-        "predicted_margin": -1.3,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.457,
-        "away_win_probability": 0.543,
+        "predicted_margin": -4.38,
+        "predicted_total": 41.82,
+        "home_win_probability": 0.3534,
+        "away_win_probability": 0.6466,
         "predicted_winner": "Philadelphia Eagles",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -3.08,
+        "availability_total_delta": -3.18,
+        "signals_applied": [
+          {
+            "team": "ARI",
+            "player": "Carson Beck",
+            "position": "QB",
+            "status": "out",
+            "confidence": 0.6844,
+            "base_points": 4.5,
+            "point_impact": 3.08,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-04T17:33:43.000Z",
+            "url": "https://x.com/AdamSchefter/status/2128905600952086746",
+            "text": "Cardinals ruled out rookie QB Carson Beck; QB Kedon Slovis will start Sunday vs. the Eagles."
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 21.8,
+        "predicted_home_points": 18.72,
         "predicted_away_points": 23.1,
-        "predicted_margin": -1.3,
-        "predicted_total": 45.0,
-        "home_win_probability": 0.457,
-        "away_win_probability": 0.543,
+        "predicted_margin": -4.38,
+        "predicted_total": 41.82,
+        "home_win_probability": 0.3534,
+        "away_win_probability": 0.6466,
         "predicted_winner": "Philadelphia Eagles",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -3.08,
+        "combined_total_delta_vs_production": -3.18,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
@@ -396,7 +437,7 @@
       "away_team": "Miami Dolphins",
       "home_abbr": "DEN",
       "away_abbr": "MIA",
-      "market_home_spread": -16.5,
+      "market_home_spread": -17.5,
       "market_total": 36.5,
       "production": {
         "predicted_home_points": 23.6,
@@ -583,27 +624,41 @@
         "predicted_winner": "Seattle Seahawks"
       },
       "availability_shadow": {
-        "predicted_home_points": 25.2,
+        "predicted_home_points": 23.32,
         "predicted_away_points": 24.2,
-        "predicted_margin": 1.0,
-        "predicted_total": 49.4,
-        "home_win_probability": 0.534,
-        "away_win_probability": 0.466,
-        "predicted_winner": "Seattle Seahawks",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "predicted_margin": -0.88,
+        "predicted_total": 47.52,
+        "home_win_probability": 0.4699,
+        "away_win_probability": 0.5301,
+        "predicted_winner": "Dallas Cowboys",
+        "availability_margin_delta": -1.88,
+        "availability_total_delta": -1.88,
+        "signals_applied": [
+          {
+            "team": "SEA",
+            "player": "Drew Lock",
+            "position": "QB",
+            "status": "out",
+            "confidence": 0.4167,
+            "base_points": 4.5,
+            "point_impact": 1.875,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-04T11:50:01.000Z",
+            "url": "https://x.com/AdamSchefter/status/2128819109819306215",
+            "text": "Seahawks QB Drew Lock is now likely out for the season due to his elbow injury. More via @BradyHenderson: https://t.co/l7GTnDSUPN"
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 25.2,
+        "predicted_home_points": 23.32,
         "predicted_away_points": 24.2,
-        "predicted_margin": 1.0,
-        "predicted_total": 49.4,
-        "home_win_probability": 0.534,
-        "away_win_probability": 0.466,
-        "predicted_winner": "Seattle Seahawks",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "predicted_margin": -0.88,
+        "predicted_total": 47.52,
+        "home_win_probability": 0.4699,
+        "away_win_probability": 0.5301,
+        "predicted_winner": "Dallas Cowboys",
+        "combined_margin_delta_vs_production": -1.88,
+        "combined_total_delta_vs_production": -1.88,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
