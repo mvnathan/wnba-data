@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-06T18:44:21.185041+00:00",
+  "generated_at_utc": "2026-12-06T20:56:21.677188+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 377,
+    "n": 379,
     "ml": {
-      "wins": 235,
+      "wins": 237,
       "losses": 142,
       "pushes": 0,
-      "graded": 377,
-      "rate": 0.623342175066313
+      "graded": 379,
+      "rate": 0.6253298153034301
     },
     "ats": {
       "wins": 28,
-      "losses": 42,
-      "pushes": 0,
-      "graded": 70,
-      "rate": 0.4
-    },
-    "ou": {
-      "wins": 30,
-      "losses": 41,
+      "losses": 43,
       "pushes": 0,
       "graded": 71,
-      "rate": 0.4225352112676056
+      "rate": 0.39436619718309857
+    },
+    "ou": {
+      "wins": 31,
+      "losses": 41,
+      "pushes": 0,
+      "graded": 72,
+      "rate": 0.4305555555555556
     }
   },
   "games": [
@@ -8694,6 +8694,52 @@
       "market_home_spread": null,
       "market_total": null,
       "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
+    {
+      "game_id": "401914102",
+      "game_date_utc": "2026-10-06T00:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Minnesota Timberwolves",
+      "home_abbr": "MIL",
+      "away_abbr": "MIN",
+      "prediction_issued_at": "2026-10-05T23:52:12.309452+00:00",
+      "prediction_commit": "a69c75df",
+      "home_win_probability": 0.3313768919745009,
+      "predicted_margin": -4.993469724447666,
+      "predicted_total": 228.68081936838027,
+      "actual_home_score": 97.0,
+      "actual_away_score": 116.0,
+      "actual_margin": -19.0,
+      "actual_total": 213.0,
+      "winner_correct": true,
+      "market_home_spread": 6.5,
+      "market_total": 231.5,
+      "market_bookmaker": "DraftKings",
+      "ats_result": "loss",
+      "ou_result": "win"
+    },
+    {
+      "game_id": "401898716",
+      "game_date_utc": "2026-10-06T02:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Los Angeles Lakers",
+      "home_abbr": "SAC",
+      "away_abbr": "LAL",
+      "prediction_issued_at": "2026-10-05T23:52:12.309452+00:00",
+      "prediction_commit": "a69c75df",
+      "home_win_probability": 0.43315335092073526,
+      "predicted_margin": -5.017211263273762,
+      "predicted_total": 228.152751193466,
+      "actual_home_score": 103.0,
+      "actual_away_score": 127.0,
+      "actual_margin": -24.0,
+      "actual_total": 230.0,
+      "winner_correct": true,
+      "market_home_spread": 5.5,
+      "market_total": 228.5,
+      "market_bookmaker": "DraftKings",
       "ats_result": null,
       "ou_result": null
     }
