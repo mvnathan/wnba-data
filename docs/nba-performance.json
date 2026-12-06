@@ -1,31 +1,54 @@
 {
-  "generated_at_utc": "2026-12-06T00:33:46.804630+00:00",
+  "generated_at_utc": "2026-12-06T03:30:24.415717+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 377,
+    "n": 378,
     "ml": {
-      "wins": 236,
+      "wins": 237,
       "losses": 141,
       "pushes": 0,
-      "graded": 377,
-      "rate": 0.6259946949602122
+      "graded": 378,
+      "rate": 0.626984126984127
     },
     "ats": {
       "wins": 28,
-      "losses": 41,
-      "pushes": 0,
-      "graded": 69,
-      "rate": 0.4057971014492754
-    },
-    "ou": {
-      "wins": 29,
-      "losses": 41,
+      "losses": 42,
       "pushes": 0,
       "graded": 70,
-      "rate": 0.4142857142857143
+      "rate": 0.4
+    },
+    "ou": {
+      "wins": 30,
+      "losses": 41,
+      "pushes": 0,
+      "graded": 71,
+      "rate": 0.4225352112676056
     }
   },
   "games": [
+    {
+      "game_id": "401909452",
+      "game_date_utc": "2026-12-06T00:30Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "home_abbr": "DET",
+      "away_abbr": "BOS",
+      "prediction_issued_at": "2026-12-05T20:50:39.448027+00:00",
+      "prediction_commit": "7321d88c",
+      "home_win_probability": 0.43677497711715196,
+      "predicted_margin": -0.8200304644987124,
+      "predicted_total": 214.7079048386342,
+      "actual_home_score": 103.0,
+      "actual_away_score": 117.0,
+      "actual_margin": -14.0,
+      "actual_total": 220.0,
+      "winner_correct": true,
+      "market_home_spread": 5.5,
+      "market_total": 206.5,
+      "market_bookmaker": "DraftKings",
+      "ats_result": "loss",
+      "ou_result": "win"
+    },
     {
       "game_id": "401909451",
       "game_date_utc": "2026-12-05T02:30Z",

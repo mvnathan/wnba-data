@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-06T00:31:19.244274+00:00",
+  "generated_at_utc": "2026-12-06T03:28:03.372858+00:00",
   "target_date": "2026-12-05",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -52,10 +52,10 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858189
+        "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889648
+        "mae": 15.823980776889643
       }
     },
     "test": {
@@ -6055,7 +6055,7 @@
     {
       "game_id": "401909452",
       "date": "2026-12-06T00:30Z",
-      "status": "Scheduled",
+      "status": "Final",
       "season_type": 2,
       "decision_eligible": true,
       "home_id": 8,
@@ -6086,22 +6086,13 @@
           "roster_value": 11.941139396958707
         }
       },
-      "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-06T00:33:34.300436+00:00",
-      "market_home_moneyline": 165,
-      "market_away_moneyline": -197,
-      "market_home_spread": 5.5,
-      "market_away_spread": -5.5,
-      "market_total": 205.5,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": 4.68,
-      "model_market_total_edge": 9.21,
-      "model_market_home_win_edge": 0.0742
+      "model_market_home_win_edge": null
     },
     {
       "game_id": "401909453",
       "date": "2026-12-06T03:00Z",
-      "status": "Scheduled",
+      "status": "In Progress",
       "season_type": 2,
       "decision_eligible": true,
       "home_id": 22,
@@ -6132,17 +6123,8 @@
           "roster_value": 9.975678989877283
         }
       },
-      "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-06T00:33:34.300436+00:00",
-      "market_home_moneyline": -170,
-      "market_away_moneyline": 142,
-      "market_home_spread": -3.5,
-      "market_away_spread": 3.5,
-      "market_total": 222.5,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": 2.02,
-      "model_market_total_edge": -6.19,
-      "model_market_home_win_edge": 0.0859
+      "model_market_home_win_edge": null
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
