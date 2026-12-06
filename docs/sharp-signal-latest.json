@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-05T20:44:07.717759+00:00",
+  "generated_at_utc": "2026-12-06T07:53:22.833849+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2128864496198242625",
-  "newest_id": "2129304258805997893",
+  "since_id_used": "2129304258805997893",
+  "newest_id": "2129381753806856276",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2129304258805997893",
+      "post_id": "2129381753806856276",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-05T19:57:50.000Z",
-      "text": "@BradPowers7 has warned us over and over and over.\n\nYou CANNOT trust this Toledo team as a big favorite.  They lose these games OUTRIGHT more than ANY TEAM.",
-      "url": "https://x.com/FezzikSports/status/2129304258805997893"
+      "published_at_utc": "2026-12-06T01:05:46.000Z",
+      "text": "BLUE HORSESHOE LOVES UCLA +14  (under 41.5 good also) https://t.co/QRfyGeApn3",
+      "url": "https://x.com/FezzikSports/status/2129381753806856276"
+    },
+    {
+      "post_id": "2129330519372362226",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-05T21:42:11.000Z",
+      "text": "I\u2019ve seen enough. Playing Browns ML, should be able to find it around +300\n\nBeen staring at this all week. Between the bad weather, the Bengals struggles in Cleveland, and the mystery Burrow/Tee injuries, just feels like we\u2019re getting something weird:\n\nhttps://t.co/J7YHG8xCh6 https://t.co/2ln9nLsEiT",
+      "url": "https://x.com/wheatonbrando/status/2129330519372362226"
     }
   ],
   "promotion_thresholds": {
