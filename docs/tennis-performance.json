@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-06T07:28:21.377315Z",
+  "generated_at_utc": "2026-12-06T20:28:30.658056Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1310,
-    "winner_accuracy": 0.6427480916030535,
-    "winner_auc": 0.6936391495837311,
-    "winner_log_loss": 0.6403674241466188,
-    "winner_brier_score": 0.2229810383206107,
-    "spread_mae_games": 4.260076335877862,
-    "spread_bias_games": 0.012748091603053437,
-    "total_mae_games": 5.355343511450382,
-    "total_bias_games": -1.0861832061068701
+    "matches_evaluated": 1312,
+    "winner_accuracy": 0.6417682926829268,
+    "winner_auc": 0.6928400715829941,
+    "winner_log_loss": 0.6407793805175399,
+    "winner_brier_score": 0.22318564659298784,
+    "spread_mae_games": 4.265396341463415,
+    "spread_bias_games": 0.000914634146341498,
+    "total_mae_games": 5.362881097560976,
+    "total_bias_games": -1.0907774390243903
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.4216071428571429
     },
     "WTA": {
-      "matches_evaluated": 750,
-      "winner_accuracy": 0.6453333333333333,
-      "winner_auc": 0.6893213551558087,
-      "winner_log_loss": 0.6500727570816097,
-      "winner_brier_score": 0.22612410121333335,
-      "spread_mae_games": 4.581466666666667,
-      "spread_bias_games": 0.19906666666666667,
-      "total_mae_games": 5.093066666666667,
-      "total_bias_games": -1.5824000000000003
+      "matches_evaluated": 752,
+      "winner_accuracy": 0.6436170212765957,
+      "winner_auc": 0.6879506392975157,
+      "winner_log_loss": 0.6507656774177515,
+      "winner_brier_score": 0.2264727181382979,
+      "spread_mae_games": 4.589893617021277,
+      "spread_bias_games": 0.17792553191489363,
+      "total_mae_games": 5.106914893617021,
+      "total_bias_games": -1.5890957446808511
     }
   },
   "by_day": [
@@ -1140,6 +1140,18 @@
       "spread_bias_games": -1.6,
       "total_mae_games": 7.200000000000001,
       "total_bias_games": -7.1
+    },
+    {
+      "date": "2026-12-06",
+      "matches_evaluated": 2,
+      "winner_accuracy": 0.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.9106108034708827,
+      "winner_brier_score": 0.35720406499999996,
+      "spread_mae_games": 7.75,
+      "spread_bias_games": -7.75,
+      "total_mae_games": 10.299999999999999,
+      "total_bias_games": -4.1
     }
   ],
   "matches": [
@@ -45682,6 +45694,74 @@
       "absolute_margin_error": 2.5,
       "total_error": 0.10000000000000142,
       "absolute_total_error": 0.10000000000000142
+    },
+    {
+      "match_id": "186881",
+      "target_date": "2026-12-06",
+      "start_time_utc": "2026-12-06T14:00Z",
+      "tour": "WTA",
+      "tournament": "Open Angers Loire Tr\u00e9laz\u00e9",
+      "round": "Final",
+      "player_1": "Clara Burel",
+      "player_2": "Aliona Falei",
+      "player_1_rank": 148,
+      "player_2_rank": 210,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-06T07:27:37.730781+00:00",
+      "prediction_commit": "0e255a7f",
+      "player_1_win_probability": 0.4142,
+      "predicted_winner": "Aliona Falei",
+      "predicted_game_margin_player_1": 0.0,
+      "predicted_total_games": 21.6,
+      "actual_player_1": "Clara Burel",
+      "actual_player_2": "Aliona Falei",
+      "actual_player_1_games": 19.0,
+      "actual_player_2_games": 17.0,
+      "actual_margin_player_1": 2.0,
+      "actual_total_games": 36.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": false,
+      "brier_score": 0.34316164,
+      "log_loss": 0.8814063300206533,
+      "margin_error": -2.0,
+      "absolute_margin_error": 2.0,
+      "total_error": -14.399999999999999,
+      "absolute_total_error": 14.399999999999999
+    },
+    {
+      "match_id": "186920",
+      "target_date": "2026-12-06",
+      "start_time_utc": "2026-12-06T16:00Z",
+      "tour": "WTA",
+      "tournament": "Quito Open",
+      "round": "Final",
+      "player_1": "Ipek Oz",
+      "player_2": "Darja Semenistaja",
+      "player_1_rank": 402,
+      "player_2_rank": 120,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-06T07:27:37.730781+00:00",
+      "prediction_commit": "0e255a7f",
+      "player_1_win_probability": 0.3907,
+      "predicted_winner": "Darja Semenistaja",
+      "predicted_game_margin_player_1": -2.5,
+      "predicted_total_games": 19.2,
+      "actual_player_1": "Ipek Oz",
+      "actual_player_2": "Darja Semenistaja",
+      "actual_player_1_games": 12.0,
+      "actual_player_2_games": 1.0,
+      "actual_margin_player_1": 11.0,
+      "actual_total_games": 13.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": false,
+      "brier_score": 0.37124648999999993,
+      "log_loss": 0.9398152769211122,
+      "margin_error": -13.5,
+      "absolute_margin_error": 13.5,
+      "total_error": 6.199999999999999,
+      "absolute_total_error": 6.199999999999999
     }
   ]
 }
