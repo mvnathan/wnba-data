@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-06T07:53:22.833849+00:00",
+  "generated_at_utc": "2026-12-06T20:45:40.068497+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 1,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2129304258805997893",
-  "newest_id": "2129381753806856276",
+  "since_id_used": "2129381753806856276",
+  "newest_id": "2129629559612211215",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,11 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2129381753806856276",
+      "post_id": "2129629559612211215",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-06T01:05:46.000Z",
-      "text": "BLUE HORSESHOE LOVES UCLA +14  (under 41.5 good also) https://t.co/QRfyGeApn3",
-      "url": "https://x.com/FezzikSports/status/2129381753806856276"
-    },
-    {
-      "post_id": "2129330519372362226",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-05T21:42:11.000Z",
-      "text": "I\u2019ve seen enough. Playing Browns ML, should be able to find it around +300\n\nBeen staring at this all week. Between the bad weather, the Bengals struggles in Cleveland, and the mystery Burrow/Tee injuries, just feels like we\u2019re getting something weird:\n\nhttps://t.co/J7YHG8xCh6 https://t.co/2ln9nLsEiT",
-      "url": "https://x.com/wheatonbrando/status/2129330519372362226"
+      "published_at_utc": "2026-12-06T17:30:28.000Z",
+      "text": "I just gave out 5 NFL PROPS!\n\nI ONLY sell picks at https://t.co/E2xLaZxAcu\n\nLOVE the card today! (Props)\n\nRE Sides/totals.\n\nI gave out the weather unders EARLY in the week.\n\nRe:  Sides, I may have one play soon.",
+      "url": "https://x.com/FezzikSports/status/2129629559612211215"
     }
   ],
   "promotion_thresholds": {
