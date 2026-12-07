@@ -1,31 +1,54 @@
 {
-  "generated_at_utc": "2026-12-06T20:56:21.677188+00:00",
+  "generated_at_utc": "2026-12-07T00:38:54.598662+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 379,
+    "n": 380,
     "ml": {
-      "wins": 237,
+      "wins": 238,
       "losses": 142,
       "pushes": 0,
-      "graded": 379,
-      "rate": 0.6253298153034301
+      "graded": 380,
+      "rate": 0.6263157894736842
     },
     "ats": {
       "wins": 28,
-      "losses": 43,
+      "losses": 44,
       "pushes": 0,
-      "graded": 71,
-      "rate": 0.39436619718309857
+      "graded": 72,
+      "rate": 0.3888888888888889
     },
     "ou": {
       "wins": 31,
-      "losses": 41,
+      "losses": 42,
       "pushes": 0,
-      "graded": 72,
-      "rate": 0.4305555555555556
+      "graded": 73,
+      "rate": 0.4246575342465753
     }
   },
   "games": [
+    {
+      "game_id": "401937097",
+      "game_date_utc": "2026-12-06T22:00Z",
+      "home_team": "Utah Jazz",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "UTAH",
+      "away_abbr": "MIL",
+      "prediction_issued_at": "2026-12-06T20:52:44.641471+00:00",
+      "prediction_commit": "59970e5f",
+      "home_win_probability": 0.5667110975408478,
+      "predicted_margin": 1.8637922160298679,
+      "predicted_total": 226.83769143626296,
+      "actual_home_score": 136.0,
+      "actual_away_score": 109.0,
+      "actual_margin": 27.0,
+      "actual_total": 245.0,
+      "winner_correct": true,
+      "market_home_spread": -2.5,
+      "market_total": 231.5,
+      "market_bookmaker": "DraftKings",
+      "ats_result": "loss",
+      "ou_result": "loss"
+    },
     {
       "game_id": "401909453",
       "game_date_utc": "2026-12-06T03:00Z",
