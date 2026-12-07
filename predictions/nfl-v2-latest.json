@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T21:47:54.689562+00:00",
+  "generated_at_utc": "2026-12-07T00:05:53.499404+00:00",
   "target_date": "2026-12-06",
   "season": 2026,
   "week": 13,
@@ -84,7 +84,7 @@
       "market_away_moneyline": -212,
       "market_home_spread": 4.5,
       "market_total": 38.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": 3.19,
       "model_market_total_edge": 6.46
     },
@@ -164,7 +164,7 @@
       "market_away_moneyline": 970,
       "market_home_spread": -16.5,
       "market_total": 37.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": -11.9,
       "model_market_total_edge": 5.17
     },
@@ -244,7 +244,7 @@
       "market_away_moneyline": 235,
       "market_home_spread": -6.5,
       "market_total": 45.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": -4.86,
       "model_market_total_edge": -0.81
     },
@@ -324,7 +324,7 @@
       "market_away_moneyline": -467,
       "market_home_spread": 8.5,
       "market_total": 44.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": 5.65,
       "model_market_total_edge": 3.16
     },
@@ -400,11 +400,11 @@
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
       "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 111,
-      "market_away_moneyline": -131,
+      "market_home_moneyline": 110,
+      "market_away_moneyline": -130,
       "market_home_spread": 2.5,
       "market_total": 36.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": 2.95,
       "model_market_total_edge": 8.5
     },
@@ -484,7 +484,7 @@
       "market_away_moneyline": 265,
       "market_home_spread": -6.5,
       "market_total": 51.5,
-      "market_updated_at": "2026-12-06T21:47:52.957390+00:00",
+      "market_updated_at": "2026-12-07T00:05:52.227636+00:00",
       "model_market_spread_edge": -5.47,
       "model_market_total_edge": -2.15
     }

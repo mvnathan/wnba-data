@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T21:47:52.255113+00:00",
+  "generated_at_utc": "2026-12-07T00:05:51.458386+00:00",
   "target_date": "2026-12-06",
   "season": 2026,
   "week": 13,
@@ -25,8 +25,8 @@
       "predicted_margin": -2.0,
       "predicted_total": 45.4,
       "predicted_winner": "Philadelphia Eagles",
-      "home_win_probability": 0.4322,
-      "away_win_probability": 0.5678,
+      "home_win_probability": 0.4323,
+      "away_win_probability": 0.5677,
       "team_games_home": 12,
       "team_games_away": 11,
       "model_version": "nfl-v1-beta",
@@ -40,10 +40,10 @@
       "market_total": 38.5,
       "market_over_price": -112,
       "market_under_price": -107,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
-      "model_market_spread_edge": 2.52,
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
+      "model_market_spread_edge": 2.53,
       "model_market_total_edge": 6.86,
-      "model_market_home_win_edge": 0.0853
+      "model_market_home_win_edge": 0.0854
     },
     {
       "game_id": "2026_13_MIA_DEN",
@@ -62,8 +62,8 @@
       "predicted_margin": 3.3,
       "predicted_total": 43.7,
       "predicted_winner": "Denver Broncos",
-      "home_win_probability": 0.6109,
-      "away_win_probability": 0.3891,
+      "home_win_probability": 0.6108,
+      "away_win_probability": 0.3892,
       "team_games_home": 11,
       "team_games_away": 11,
       "model_version": "nfl-v1-beta",
@@ -77,10 +77,10 @@
       "market_total": 37.5,
       "market_over_price": -102,
       "market_under_price": -117,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
       "model_market_spread_edge": -13.23,
-      "model_market_total_edge": 6.23,
-      "model_market_home_win_edge": -0.2992
+      "model_market_total_edge": 6.24,
+      "model_market_home_win_edge": -0.2993
     },
     {
       "game_id": "2026_13_CAR_MIN",
@@ -114,7 +114,7 @@
       "market_total": 45.5,
       "market_over_price": -106,
       "market_under_price": -113,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
       "model_market_spread_edge": -6.3,
       "model_market_total_edge": -0.06,
       "model_market_home_win_edge": -0.2064
@@ -136,8 +136,8 @@
       "predicted_margin": -2.2,
       "predicted_total": 45.9,
       "predicted_winner": "Buffalo Bills",
-      "home_win_probability": 0.4259,
-      "away_win_probability": 0.5741,
+      "home_win_probability": 0.426,
+      "away_win_probability": 0.574,
       "team_games_home": 11,
       "team_games_away": 11,
       "model_version": "nfl-v1-beta",
@@ -151,10 +151,10 @@
       "market_total": 44.5,
       "market_over_price": -116,
       "market_under_price": -104,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
-      "model_market_spread_edge": 6.33,
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
+      "model_market_spread_edge": 6.34,
       "model_market_total_edge": 1.44,
-      "model_market_home_win_edge": 0.2177
+      "model_market_home_win_edge": 0.2178
     },
     {
       "game_id": "2026_13_HOU_PIT",
@@ -180,18 +180,18 @@
       "model_version": "nfl-v1-beta",
       "market_used_in_prediction": false,
       "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 111,
-      "market_away_moneyline": -131,
+      "market_home_moneyline": 110,
+      "market_away_moneyline": -130,
       "market_home_spread": 2.5,
       "market_home_spread_price": -115,
       "market_away_spread_price": -104,
       "market_total": 36.5,
       "market_over_price": -111,
       "market_under_price": -108,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
       "model_market_spread_edge": 2.4,
-      "model_market_total_edge": 8.62,
-      "model_market_home_win_edge": 0.0413
+      "model_market_total_edge": 8.63,
+      "model_market_home_win_edge": 0.0394
     },
     {
       "game_id": "2026_13_DAL_SEA",
@@ -225,9 +225,9 @@
       "market_total": 51.5,
       "market_over_price": -112,
       "market_under_price": -107,
-      "market_updated_at": "2026-12-06T21:47:52.253674+00:00",
+      "market_updated_at": "2026-12-07T00:05:51.456954+00:00",
       "model_market_spread_edge": -6.44,
-      "model_market_total_edge": -1.89,
+      "model_market_total_edge": -1.9,
       "model_market_home_win_edge": -0.2348
     }
   ],
