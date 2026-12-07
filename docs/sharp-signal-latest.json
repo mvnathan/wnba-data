@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-06T20:45:40.068497+00:00",
+  "generated_at_utc": "2026-12-07T08:40:21.269461+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 5,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2129381753806856276",
-  "newest_id": "2129629559612211215",
+  "since_id_used": "2129629559612211215",
+  "newest_id": "2129790677588566282",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,39 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2129629559612211215",
+      "post_id": "2129790677588566282",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-07T04:10:41.000Z",
+      "text": "\u2705 Lions -4.5, Bears -2.5, Hou/Pit u39.5\n\u2705 Ward o177.5, escalator 250+ +675\n\u2705 Cardinals ML +200\n\u2705 Browns ML +308\n\u2705 Patriots ML +430\n\nFinally another awesome day. \ud83d\udcb0 \ud83d\udcb0 \ud83d\udcb0 https://t.co/Q6e1f5zzIA https://t.co/tgt7IgVl5Z",
+      "url": "https://x.com/wheatonbrando/status/2129790677588566282"
+    },
+    {
+      "post_id": "2129748667972337785",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-06T17:30:28.000Z",
-      "text": "I just gave out 5 NFL PROPS!\n\nI ONLY sell picks at https://t.co/E2xLaZxAcu\n\nLOVE the card today! (Props)\n\nRE Sides/totals.\n\nI gave out the weather unders EARLY in the week.\n\nRe:  Sides, I may have one play soon.",
-      "url": "https://x.com/FezzikSports/status/2129629559612211215"
+      "published_at_utc": "2026-12-07T01:23:45.000Z",
+      "text": "I have an ULTRA RARE\n\nCFB 3* BEST BET on the games next week.\n\nHURRY!  Bet it before @BradPowers7 starts firing on it!\n\nhttps://t.co/E2xLaZxAcu",
+      "url": "https://x.com/FezzikSports/status/2129748667972337785"
+    },
+    {
+      "post_id": "2129730102707786076",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-07T00:09:59.000Z",
+      "text": "The Cards go OVER their 3.5 Season win number despite being on their 5th string QB",
+      "url": "https://x.com/FezzikSports/status/2129730102707786076"
+    },
+    {
+      "post_id": "2129687414058947020",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-06T21:20:21.000Z",
+      "text": "\u2705 Browns ML +300\n\nWrote about the potential upset in today\u2019s newsletter! A lookahead spot for Cincinnati, and Cleveland continues to be a house of horrors for Burrow.\n\nSubscribe here for free:\nhttps://t.co/pkgvOmaxxW https://t.co/6JbadxjjIP",
+      "url": "https://x.com/wheatonbrando/status/2129687414058947020"
+    },
+    {
+      "post_id": "2129683182064988339",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-06T21:03:32.000Z",
+      "text": "@adean_r He just cannot play in the rain for some reason, it\u2019s wild. I don\u2019t think it\u2019s a big game thing but we\u2019ll see",
+      "url": "https://x.com/wheatonbrando/status/2129683182064988339"
     }
   ],
   "promotion_thresholds": {
