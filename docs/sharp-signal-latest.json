@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-08T02:23:12.647332+00:00",
+  "generated_at_utc": "2026-12-08T18:52:01.416623+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2129790677588566282",
-  "newest_id": "2130064561176744255",
+  "since_id_used": "2130064561176744255",
+  "newest_id": "2130360633652814204",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,25 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2130064561176744255",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-07T22:19:00.000Z",
-      "text": "@nobody33k No play for tonight!",
-      "url": "https://x.com/wheatonbrando/status/2130064561176744255"
+      "post_id": "2130360633652814204",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-08T17:55:29.000Z",
+      "text": "The great guys at @Fanduel asked me for my Emirates NBA Cup Semi Finals Plays! I'm going with Celtics 1H -2.5, Celtics/Hawks Under 217.5 and Spurs/Grizzlies Over 218.5. You can check my full previews on the @ringer gambling show on @spotifypodcasts! If you want a written preview,",
+      "url": "https://x.com/iamrahstradamus/status/2130360633652814204"
     },
     {
-      "post_id": "2129935583485067719",
+      "post_id": "2130339368514834925",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-07T13:46:30.000Z",
-      "text": "@SamHoppen Firing DeMeco is what would be results oriented.\n\nThe team is 2-6 in one score games. Flip that and they\u2019d be 9-3 with a DPOY and top 3 MVP candidate. They\u2019re 1-2 plays away from wins over buf/pit/nyg/cle/nyg. They entered the weekend top 10 in DVOA and are above average in all",
-      "url": "https://x.com/wheatonbrando/status/2129935583485067719"
+      "published_at_utc": "2026-12-08T16:30:59.000Z",
+      "text": "The new @sports_ref Mapped is great! And conclusively proves that Illinois is the only good ethical state.\n\nLots to dig into, play around here:\nhttps://t.co/sVshnH9rpU https://t.co/IIDjjXh0jj",
+      "url": "https://x.com/wheatonbrando/status/2130339368514834925"
+    },
+    {
+      "post_id": "2130166170787418421",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-08T05:02:46.000Z",
+      "text": "@benbbaldwin any chance the \"explosive play rate\" on here could add pass &amp; run sub categories below it? especially if that could be something like 10+ yards for run and 20+ for pass or something more representative https://t.co/IDcsslwXGZ",
+      "url": "https://x.com/wheatonbrando/status/2130166170787418421"
     }
   ],
   "promotion_thresholds": {
