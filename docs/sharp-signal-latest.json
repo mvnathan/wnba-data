@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-07T08:40:21.269461+00:00",
+  "generated_at_utc": "2026-12-08T02:23:12.647332+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 5,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2129629559612211215",
-  "newest_id": "2129790677588566282",
+  "since_id_used": "2129790677588566282",
+  "newest_id": "2130064561176744255",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,39 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2129790677588566282",
+      "post_id": "2130064561176744255",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-07T04:10:41.000Z",
-      "text": "\u2705 Lions -4.5, Bears -2.5, Hou/Pit u39.5\n\u2705 Ward o177.5, escalator 250+ +675\n\u2705 Cardinals ML +200\n\u2705 Browns ML +308\n\u2705 Patriots ML +430\n\nFinally another awesome day. \ud83d\udcb0 \ud83d\udcb0 \ud83d\udcb0 https://t.co/Q6e1f5zzIA https://t.co/tgt7IgVl5Z",
-      "url": "https://x.com/wheatonbrando/status/2129790677588566282"
+      "published_at_utc": "2026-12-07T22:19:00.000Z",
+      "text": "@nobody33k No play for tonight!",
+      "url": "https://x.com/wheatonbrando/status/2130064561176744255"
     },
     {
-      "post_id": "2129748667972337785",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-07T01:23:45.000Z",
-      "text": "I have an ULTRA RARE\n\nCFB 3* BEST BET on the games next week.\n\nHURRY!  Bet it before @BradPowers7 starts firing on it!\n\nhttps://t.co/E2xLaZxAcu",
-      "url": "https://x.com/FezzikSports/status/2129748667972337785"
-    },
-    {
-      "post_id": "2129730102707786076",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-07T00:09:59.000Z",
-      "text": "The Cards go OVER their 3.5 Season win number despite being on their 5th string QB",
-      "url": "https://x.com/FezzikSports/status/2129730102707786076"
-    },
-    {
-      "post_id": "2129687414058947020",
+      "post_id": "2129935583485067719",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-06T21:20:21.000Z",
-      "text": "\u2705 Browns ML +300\n\nWrote about the potential upset in today\u2019s newsletter! A lookahead spot for Cincinnati, and Cleveland continues to be a house of horrors for Burrow.\n\nSubscribe here for free:\nhttps://t.co/pkgvOmaxxW https://t.co/6JbadxjjIP",
-      "url": "https://x.com/wheatonbrando/status/2129687414058947020"
-    },
-    {
-      "post_id": "2129683182064988339",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-06T21:03:32.000Z",
-      "text": "@adean_r He just cannot play in the rain for some reason, it\u2019s wild. I don\u2019t think it\u2019s a big game thing but we\u2019ll see",
-      "url": "https://x.com/wheatonbrando/status/2129683182064988339"
+      "published_at_utc": "2026-12-07T13:46:30.000Z",
+      "text": "@SamHoppen Firing DeMeco is what would be results oriented.\n\nThe team is 2-6 in one score games. Flip that and they\u2019d be 9-3 with a DPOY and top 3 MVP candidate. They\u2019re 1-2 plays away from wins over buf/pit/nyg/cle/nyg. They entered the weekend top 10 in DVOA and are above average in all",
+      "url": "https://x.com/wheatonbrando/status/2129935583485067719"
     }
   ],
   "promotion_thresholds": {
