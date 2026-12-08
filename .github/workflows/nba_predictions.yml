@@ -3,6 +3,8 @@ name: Generate NBA Predictions
 on:
   workflow_dispatch: {}
   schedule:
+    # Redundant morning run, after Chicago midnight year-round.
+    - cron: '17 7 * * *'
     - cron: '35 12 * * *'
     - cron: '35 18 * * *'
     - cron: '35 22 * * *'
@@ -21,7 +23,7 @@ permissions:
 
 concurrency:
   group: nba-predictions
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   nba:
@@ -36,11 +38,40 @@ jobs:
         with: {python-version: '3.12', cache: pip}
       - name: Install dependencies
         run: pip install pandas numpy scikit-learn requests curl_cffi
-      - name: Train, backtest and publish NBA model
+      - name: Check for a pregame slate
+        id: preflight
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+          import os
+          from src.nba_model import espn_schedule
+
+          now = datetime.now(timezone.utc)
+          today = now.astimezone(ZoneInfo("America/Chicago")).date()
+          for offset in range(3):
+              day = today + timedelta(days=offset)
+              games = espn_schedule(day.isoformat())
+              if games:
+                  first_tip = min(datetime.fromisoformat(g["date"].replace("Z", "+00:00")) for g in games)
+                  publish = now < first_tip
+                  print(f"NBA slate {day}: {len(games)} games; first tip {first_tip}; pregame={publish}")
+                  break
+          else:
+              publish = False
+              print("No NBA slate in the next three Chicago dates; retaining previous artifact.")
+          with Path(os.environ["GITHUB_OUTPUT"]).open("a") as out:
+              out.write(f"pregame={str(publish).lower()}\n")
+          PY
+      - name: Train, backtest and generate NBA model
+        if: steps.preflight.outputs.pregame == 'true'
         run: python scripts/generate_nba_predictions.py
       - name: Rebuild issued NBA performance
+        if: steps.preflight.outputs.pregame == 'true'
         run: python scripts/evaluate_nba_predictions.py
       - name: Validate NBA output
+        if: steps.preflight.outputs.pregame == 'true'
         run: |
           python - <<'PY'
           import json
@@ -52,6 +83,8 @@ jobs:
           assert latest["model_version"]=="nba-v2-roster-four-factors"
           assert latest["market_used_in_prediction"] is False
           assert len(latest["training_seasons"])==2
+          assert latest["games"], 'Refusing to replace a forecast with an empty slate'
+          assert len({g['game_id'] for g in latest['games']}) == len(latest['games']), 'Duplicate NBA games'
           test=perf["test"]
           assert test["n"] >= 200, test
           assert 0 <= test["winner_accuracy"] <= 1
@@ -67,6 +100,7 @@ jobs:
           print("NBA slate",len(latest["games"]))
           PY
       - name: Publish NBA outputs
+        if: steps.preflight.outputs.pregame == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -84,6 +118,24 @@ jobs:
             git add docs/nba-latest.json predictions/nba-latest.json data/nba_model_comparison.json docs/nba-performance.json
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Update NBA predictions"
+            # A long training run or retry must not issue new pregame forecasts after tip.
+            if ! python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          latest = json.load(open("docs/nba-latest.json"))
+          now = datetime.now(timezone.utc)
+          today = now.astimezone(ZoneInfo("America/Chicago")).date()
+          target = datetime.fromisoformat(latest["target_date"]).date()
+          if not 0 <= (target - today).days <= 2:
+              raise SystemExit("Forecast target no longer current.")
+          if any(datetime.fromisoformat(g["date"].replace("Z", "+00:00")) <= now for g in latest["games"]):
+              raise SystemExit("First tip passed before publication.")
+          PY
+            then
+              echo "::warning::NBA forecasts were not published because the pregame window closed."
+              exit 0
+            fi
             if git push origin HEAD:main; then exit 0; fi
           done
           exit 1
