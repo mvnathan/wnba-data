@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T19:00:59.952202+00:00",
+  "generated_at_utc": "2026-12-09T05:00:30.795037+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 1,
-    "games_changed_by_availability": 0,
-    "games_changed_by_combined": 0,
-    "availability_x_signals_available": 24,
+    "games_changed_by_availability": 1,
+    "games_changed_by_combined": 1,
+    "availability_x_signals_available": 11,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -41,27 +41,41 @@
         "predicted_winner": "Seattle Seahawks"
       },
       "availability_shadow": {
-        "predicted_home_points": 25.2,
+        "predicted_home_points": 24.79,
         "predicted_away_points": 24.2,
-        "predicted_margin": 1.0,
-        "predicted_total": 49.4,
-        "home_win_probability": 0.534,
-        "away_win_probability": 0.466,
+        "predicted_margin": 0.59,
+        "predicted_total": 48.99,
+        "home_win_probability": 0.5202,
+        "away_win_probability": 0.4798,
         "predicted_winner": "Seattle Seahawks",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -0.41,
+        "availability_total_delta": -0.41,
+        "signals_applied": [
+          {
+            "team": "SEA",
+            "player": "Joe Mixon",
+            "position": "RB",
+            "status": "out",
+            "confidence": 0.4143,
+            "base_points": 1.0,
+            "point_impact": 0.414,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-08T21:29:21.000Z",
+            "url": "https://x.com/AdamSchefter/status/2130414452495499461",
+            "text": "Veteran free-agent RB Joe Mixon worked out for the Seattle Seahawks, per source. https://t.co/9arNpRWVaA"
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 25.2,
+        "predicted_home_points": 24.79,
         "predicted_away_points": 24.2,
-        "predicted_margin": 1.0,
-        "predicted_total": 49.4,
-        "home_win_probability": 0.534,
-        "away_win_probability": 0.466,
+        "predicted_margin": 0.59,
+        "predicted_total": 48.99,
+        "home_win_probability": 0.5202,
+        "away_win_probability": 0.4798,
         "predicted_winner": "Seattle Seahawks",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -0.41,
+        "combined_total_delta_vs_production": -0.41,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
