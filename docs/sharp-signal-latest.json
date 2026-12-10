@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-10T03:24:41.980094+00:00",
+  "generated_at_utc": "2026-12-10T23:13:42.472844+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 3,
+  "new_posts_seen": 0,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2130482513143631993",
+  "since_id_used": "2130849982630760562",
   "newest_id": "2130849982630760562",
   "accounts": {
     "@RufusPeabody": {
@@ -60,29 +60,7 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [
-    {
-      "post_id": "2130849982630760562",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-10T02:19:59.000Z",
-      "text": "We are not up 1 unit bragging about how our clients \"Enjoyed a winning season\"\n\nALL 3 of us are up around +30 units CFB.\n\nLet's keep rolling. https://t.co/QO5CWiHWFc",
-      "url": "https://x.com/FezzikSports/status/2130849982630760562"
-    },
-    {
-      "post_id": "2130713104246088122",
-      "source": "@capjack2000",
-      "published_at_utc": "2026-12-09T17:16:05.000Z",
-      "text": "@GDB541374297650 @MeltzVegas @casinosc0m Oh I know and I play nosebleed stakes - but only at decent odds. I'd play there and give them 6-figures of action each visit...but I can't get into the high-limit room to play. \ud83e\udd37\u200d\u2642\ufe0f",
-      "url": "https://x.com/capjack2000/status/2130713104246088122"
-    },
-    {
-      "post_id": "2130698910649762259",
-      "source": "@capjack2000",
-      "published_at_utc": "2026-12-09T16:19:41.000Z",
-      "text": "@MeltzVegas @casinosc0m One annoyance about Ocean is the only decent VP paytables are in high-limit. However, you can't get in high-limit without an upper tier players card. \n\nWhich makes it tough to put in the play to get established there.",
-      "url": "https://x.com/capjack2000/status/2130698910649762259"
-    }
-  ],
+  "candidate_posts": [],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
