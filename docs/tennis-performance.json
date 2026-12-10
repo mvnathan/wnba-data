@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-09T20:50:59.493822Z",
+  "generated_at_utc": "2026-12-10T14:26:41.230380Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1315,
-    "winner_accuracy": 0.6418250950570342,
-    "winner_auc": 0.6925245421652698,
-    "winner_log_loss": 0.640962214580251,
-    "winner_brier_score": 0.22327280685171105,
-    "spread_mae_games": 4.270722433460076,
-    "spread_bias_games": 0.01596958174904945,
-    "total_mae_games": 5.363574144486693,
-    "total_bias_games": -1.0901140684410646
+    "matches_evaluated": 1316,
+    "winner_accuracy": 0.64209726443769,
+    "winner_auc": 0.6928937708603665,
+    "winner_log_loss": 0.6407008901271235,
+    "winner_brier_score": 0.22315333587386021,
+    "spread_mae_games": 4.269072948328268,
+    "spread_bias_games": 0.0143617021276596,
+    "total_mae_games": 5.363525835866261,
+    "total_bias_games": -1.085258358662614
   },
   "by_tour": {
     "ATP": {
-      "matches_evaluated": 563,
-      "winner_accuracy": 0.6394316163410302,
-      "winner_auc": 0.6988002939089896,
-      "winner_log_loss": 0.6278677135965918,
-      "winner_brier_score": 0.21899868023090585,
-      "spread_mae_games": 3.8444049733570163,
-      "spread_bias_games": -0.20035523978685615,
-      "total_mae_games": 5.7063943161634105,
-      "total_bias_games": -0.42362344582593253
+      "matches_evaluated": 564,
+      "winner_accuracy": 0.6400709219858156,
+      "winner_auc": 0.699703282828283,
+      "winner_log_loss": 0.6272811737396198,
+      "winner_brier_score": 0.2187274928546099,
+      "spread_mae_games": 3.8413120567375887,
+      "spread_bias_games": -0.20372340425531915,
+      "total_mae_games": 5.705673758865248,
+      "total_bias_games": -0.41347517730496464
     },
     "WTA": {
       "matches_evaluated": 752,
@@ -1155,15 +1155,15 @@
     },
     {
       "date": "2026-12-09",
-      "matches_evaluated": 3,
-      "winner_accuracy": 0.6666666666666666,
+      "matches_evaluated": 4,
+      "winner_accuracy": 0.75,
       "winner_auc": 1.0,
-      "winner_log_loss": 0.7209216446726181,
-      "winner_brier_score": 0.2613908933333333,
-      "spread_mae_games": 6.6000000000000005,
-      "spread_bias_games": 6.6000000000000005,
-      "total_mae_games": 5.666666666666668,
-      "total_bias_games": -0.8000000000000007
+      "winner_log_loss": 0.6149560420705581,
+      "winner_brier_score": 0.21255542,
+      "spread_mae_games": 5.475,
+      "spread_bias_games": 4.425000000000001,
+      "total_mae_games": 5.575000000000001,
+      "total_bias_games": 0.7249999999999996
     }
   ],
   "matches": [
@@ -45876,6 +45876,40 @@
       "absolute_margin_error": 2.0,
       "total_error": -1.1000000000000014,
       "absolute_total_error": 1.1000000000000014
+    },
+    {
+      "match_id": "187752",
+      "target_date": "2026-12-09",
+      "start_time_utc": "2026-12-09T20:00Z",
+      "tour": "ATP",
+      "tournament": "Next Gen ATP Finals",
+      "round": "Group Stage",
+      "player_1": "Martin Landaluce",
+      "player_2": "Joel Josef Schwaerzler",
+      "player_1_rank": 67,
+      "player_2_rank": null,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-09T03:46:17.719441+00:00",
+      "prediction_commit": "44c68fc9",
+      "player_1_win_probability": 0.743,
+      "predicted_winner": "Martin Landaluce",
+      "predicted_game_margin_player_1": 4.9,
+      "predicted_total_games": 22.3,
+      "actual_player_1": "Martin Landaluce",
+      "actual_player_2": "Joel Josef Schwaerzler",
+      "actual_player_1_games": 12.0,
+      "actual_player_2_games": 5.0,
+      "actual_margin_player_1": 7.0,
+      "actual_total_games": 17.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.066049,
+      "log_loss": 0.2970592342643779,
+      "margin_error": -2.0999999999999996,
+      "absolute_margin_error": 2.0999999999999996,
+      "total_error": 5.300000000000001,
+      "absolute_total_error": 5.300000000000001
     }
   ]
 }
