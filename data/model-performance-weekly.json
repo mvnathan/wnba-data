@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T00:55:28.452231+00:00",
+  "generated_at_utc": "2026-12-11T03:31:25.967434+00:00",
   "season": 2026,
   "status": "ok",
   "models": [
@@ -415,13 +415,13 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 387,
+        "n": 393,
         "ml": {
-          "wins": 242,
-          "losses": 145,
+          "wins": 244,
+          "losses": 149,
           "pushes": 0,
-          "graded": 387,
-          "rate": 0.6253229974160207
+          "graded": 393,
+          "rate": 0.6208651399491094
         },
         "ats": {
           "wins": 31,
@@ -676,13 +676,13 @@
         {
           "week_start": "2026-12-07",
           "week_label": "Dec 7\u2013Dec 13",
-          "n": 5,
+          "n": 11,
           "ml": {
-            "wins": 3,
-            "losses": 2,
+            "wins": 5,
+            "losses": 6,
             "pushes": 0,
-            "graded": 5,
-            "rate": 0.6
+            "graded": 11,
+            "rate": 0.45454545454545453
           },
           "ats": {
             "wins": 1,
@@ -1176,13 +1176,13 @@
         "ou": "Historical sportsbook totals were not retained with issued forecasts."
       },
       "overall": {
-        "n": 563,
+        "n": 564,
         "ml": {
-          "wins": 360,
+          "wins": 361,
           "losses": 203,
           "pushes": 0,
-          "graded": 563,
-          "rate": 0.6394316163410302
+          "graded": 564,
+          "rate": 0.6400709219858156
         },
         "ats": {
           "wins": 0,
@@ -1489,13 +1489,13 @@
         {
           "week_start": "2026-12-07",
           "week_label": "Dec 7\u2013Dec 13",
-          "n": 3,
+          "n": 4,
           "ml": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
             "pushes": 0,
-            "graded": 3,
-            "rate": 0.6666666666666666
+            "graded": 4,
+            "rate": 0.75
           },
           "ats": {
             "wins": 0,
