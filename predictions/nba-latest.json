@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-11T06:07:22.162628+00:00",
+  "generated_at_utc": "2026-12-11T09:25:11.470700+00:00",
   "target_date": "2026-12-11",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -30,7 +30,7 @@
         "accuracy": 0.5822102425876011
       },
       "winner_extra_trees": {
-        "brier": 0.24124178393193205,
+        "brier": 0.2412417839319321,
         "accuracy": 0.5902964959568733
       },
       "margin_ridge": {
@@ -52,10 +52,10 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858192
+        "mae": 15.750307765858189
       },
       "total_extra_trees": {
-        "mae": 15.823980776889647
+        "mae": 15.823980776889643
       }
     },
     "test": {
