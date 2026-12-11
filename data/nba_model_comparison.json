@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T10:45:39.583401+00:00",
+  "generated_at_utc": "2026-12-11T06:07:22.162628+00:00",
   "feature_count": 37,
   "features": [
     "home_off",
@@ -59,7 +59,7 @@
       "accuracy": 0.5822102425876011
     },
     "winner_extra_trees": {
-      "brier": 0.2412417839319321,
+      "brier": 0.24124178393193205,
       "accuracy": 0.5902964959568733
     },
     "margin_ridge": {
@@ -84,7 +84,7 @@
       "mae": 15.750307765858192
     },
     "total_extra_trees": {
-      "mae": 15.823980776889643
+      "mae": 15.823980776889647
     }
   },
   "test": {
