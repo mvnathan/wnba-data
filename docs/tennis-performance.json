@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-12T05:52:02.834668Z",
+  "generated_at_utc": "2026-12-12T22:05:12.428714Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1321,
-    "winner_accuracy": 0.6419379258137774,
-    "winner_auc": 0.6914681173392094,
-    "winner_log_loss": 0.6416113628560723,
-    "winner_brier_score": 0.22356419205147615,
-    "spread_mae_games": 4.27668433005299,
-    "spread_bias_games": 0.026873580620741883,
-    "total_mae_games": 5.363512490537472,
-    "total_bias_games": -1.0666161998485995
+    "matches_evaluated": 1322,
+    "winner_accuracy": 0.6414523449319214,
+    "winner_auc": 0.6913379907218953,
+    "winner_log_loss": 0.6416602441399245,
+    "winner_brier_score": 0.22358913763237515,
+    "spread_mae_games": 4.277836611195159,
+    "spread_bias_games": 0.022465960665658105,
+    "total_mae_games": 5.359531013615734,
+    "total_bias_games": -1.0658850226928895
   },
   "by_tour": {
     "ATP": {
-      "matches_evaluated": 569,
-      "winner_accuracy": 0.6397188049209139,
-      "winner_auc": 0.6960525336706601,
-      "winner_log_loss": 0.629512866282465,
-      "winner_brier_score": 0.2197202349033392,
-      "spread_mae_games": 3.8627416520210898,
-      "spread_bias_games": -0.17275922671353247,
-      "total_mae_games": 5.702636203866432,
-      "total_bias_games": -0.37609841827768015
+      "matches_evaluated": 570,
+      "winner_accuracy": 0.6385964912280702,
+      "winner_auc": 0.6956959740917912,
+      "winner_log_loss": 0.6296474619909318,
+      "winner_brier_score": 0.2197848349298246,
+      "spread_mae_games": 3.8661403508771928,
+      "spread_bias_games": -0.18263157894736837,
+      "total_mae_games": 5.69280701754386,
+      "total_bias_games": -0.3756140350877193
     },
     "WTA": {
       "matches_evaluated": 752,
@@ -1188,6 +1188,18 @@
       "spread_bias_games": -0.34999999999999987,
       "total_mae_games": 5.6,
       "total_bias_games": 5.6
+    },
+    {
+      "date": "2026-12-12",
+      "matches_evaluated": 1,
+      "winner_accuracy": 0.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.7062324201086008,
+      "winner_brier_score": 0.25654224999999997,
+      "spread_mae_games": 5.8,
+      "spread_bias_games": -5.8,
+      "total_mae_games": 0.10000000000000142,
+      "total_bias_games": -0.10000000000000142
     }
   ],
   "matches": [
@@ -15387,7 +15399,7 @@
       "predicted_winner": "Rei Sakamoto",
       "predicted_game_margin_player_1": -4.0,
       "predicted_total_games": 21.7,
-      "actual_player_1": "SeongChan Hong",
+      "actual_player_1": "Seong-Chan Hong",
       "actual_player_2": "Rei Sakamoto",
       "actual_player_1_games": 8.0,
       "actual_player_2_games": 13.0,
@@ -46104,6 +46116,40 @@
       "absolute_margin_error": 4.1,
       "total_error": 5.5,
       "absolute_total_error": 5.5
+    },
+    {
+      "match_id": "187763",
+      "target_date": "2026-12-12",
+      "start_time_utc": "2026-12-12T18:00Z",
+      "tour": "ATP",
+      "tournament": "Next Gen ATP Finals",
+      "round": "Semifinal",
+      "player_1": "Martin Landaluce",
+      "player_2": "Rei Sakamoto",
+      "player_1_rank": 67,
+      "player_2_rank": 124,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-12T05:51:28.234309+00:00",
+      "prediction_commit": "2ef38e6c",
+      "player_1_win_probability": 0.4935,
+      "predicted_winner": "Rei Sakamoto",
+      "predicted_game_margin_player_1": 0.2,
+      "predicted_total_games": 23.9,
+      "actual_player_1": "Martin Landaluce",
+      "actual_player_2": "Rei Sakamoto",
+      "actual_player_1_games": 15.0,
+      "actual_player_2_games": 9.0,
+      "actual_margin_player_1": 6.0,
+      "actual_total_games": 24.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": false,
+      "brier_score": 0.25654224999999997,
+      "log_loss": 0.7062324201086008,
+      "margin_error": -5.8,
+      "absolute_margin_error": 5.8,
+      "total_error": -0.10000000000000142,
+      "absolute_total_error": 0.10000000000000142
     }
   ]
 }
