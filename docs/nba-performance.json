@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-12T03:24:00.012329+00:00",
+  "generated_at_utc": "2026-12-12T06:07:04.973224+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 400,
+    "n": 401,
     "ml": {
       "wins": 247,
-      "losses": 153,
+      "losses": 154,
       "pushes": 0,
-      "graded": 400,
-      "rate": 0.6175
+      "graded": 401,
+      "rate": 0.6159600997506235
     },
     "ats": {
       "wins": 31,
@@ -26,6 +26,29 @@
     }
   },
   "games": [
+    {
+      "game_id": "401909456",
+      "game_date_utc": "2026-12-12T01:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "BOS",
+      "away_abbr": "SA",
+      "prediction_issued_at": "2026-12-11T06:07:22.162628+00:00",
+      "prediction_commit": "5405a469",
+      "home_win_probability": 0.4293451247136973,
+      "predicted_margin": -1.7240502762142795,
+      "predicted_total": 218.63236704808278,
+      "actual_home_score": 94.0,
+      "actual_away_score": 84.0,
+      "actual_margin": 10.0,
+      "actual_total": 178.0,
+      "winner_correct": false,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
     {
       "game_id": "401937107",
       "game_date_utc": "2026-12-11T00:00Z",
