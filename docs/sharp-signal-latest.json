@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T15:28:24.842822+00:00",
+  "generated_at_utc": "2026-12-12T09:48:34.717156+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2130849982630760562",
-  "newest_id": "2130849982630760562",
+  "newest_id": "2131516477190930919",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,29 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2131516477190930919",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-11T22:28:24.000Z",
+      "text": "Today is the NBA Cup Championship and if you listened to the @ringer gambling show you're aware that we're already sitting on Spurs +210 to win the NBA Cup from before the Quarterfinals. With the Spurs coming into this one banged up, the Celtics ML +128 looks good to me! Grab",
+      "url": "https://x.com/iamrahstradamus/status/2131516477190930919"
+    },
+    {
+      "post_id": "2131516432932602097",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-11T22:28:13.000Z",
+      "text": "Today is the NBA Cup Championship and if you listened to the @ringer gambling show you're aware that we're already sitting on Spurs +210 to win the NBA Cup from before the Quarterfinals.\n\nWith the Spurs coming into this one banged up, the Celtics ML +128 looks good to me! Grab",
+      "url": "https://x.com/iamrahstradamus/status/2131516432932602097"
+    },
+    {
+      "post_id": "2131473454876741952",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-11T19:37:27.000Z",
+      "text": "I will take OVER 42%\nI will also take UNDER 47.5%\n\nSet up OV 42\nSet up UN 47.5\n\nGO! https://t.co/uwxERPiGBd",
+      "url": "https://x.com/FezzikSports/status/2131473454876741952"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
