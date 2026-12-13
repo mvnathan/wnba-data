@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-12T12:00:06.056328+00:00",
+  "generated_at_utc": "2026-12-13T02:02:20.784538+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 401,
+    "n": 402,
     "ml": {
-      "wins": 247,
+      "wins": 248,
       "losses": 154,
       "pushes": 0,
-      "graded": 401,
-      "rate": 0.6159600997506235
+      "graded": 402,
+      "rate": 0.6169154228855721
     },
     "ats": {
       "wins": 31,
@@ -26,6 +26,29 @@
     }
   },
   "games": [
+    {
+      "game_id": "401910090",
+      "game_date_utc": "2026-12-12T22:00Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "MEM",
+      "away_abbr": "MIL",
+      "prediction_issued_at": "2026-12-12T06:05:12.836817+00:00",
+      "prediction_commit": "1f02dad5",
+      "home_win_probability": 0.7133544126925202,
+      "predicted_margin": 7.481490102699905,
+      "predicted_total": 219.92622562582451,
+      "actual_home_score": 136.0,
+      "actual_away_score": 103.0,
+      "actual_margin": 33.0,
+      "actual_total": 239.0,
+      "winner_correct": true,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
     {
       "game_id": "401909456",
       "game_date_utc": "2026-12-12T01:00Z",
