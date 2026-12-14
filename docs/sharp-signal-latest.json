@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-13T21:59:47.250993+00:00",
+  "generated_at_utc": "2026-12-14T14:36:19.330867+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 7,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2131516477190930919",
-  "newest_id": "2132108344601289204",
+  "since_id_used": "2132108344601289204",
+  "newest_id": "2132339379985424835",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,53 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2132108344601289204",
+      "post_id": "2132339379985424835",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T04:58:19.000Z",
+      "text": "I think a big issue here is that the Packers simply don't have a great running game to shorten the game and run out the clock. \n\nTeams like the Bears and Chiefs will shorten a game. The Packers under Love and MLF have never been able to do that. https://t.co/i5GUxaxRIp",
+      "url": "https://x.com/iamrahstradamus/status/2132339379985424835"
+    },
+    {
+      "post_id": "2132336275395088571",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T04:45:59.000Z",
+      "text": "Bills -2.5 was a really bad play from me that cashed. Didn't deserve that one but I'll take it. After the season I've had where I've bet on teams that have blown 17 point leads seemingly every week, I deserved to have one go my way.",
+      "url": "https://x.com/iamrahstradamus/status/2132336275395088571"
+    },
+    {
+      "post_id": "2132336111687180779",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T04:45:20.000Z",
+      "text": "Bills -2.5 was a really bad play from me that cashed. Didn't deserve that one but I'll take it.",
+      "url": "https://x.com/iamrahstradamus/status/2132336111687180779"
+    },
+    {
+      "post_id": "2132308457969930384",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T02:55:27.000Z",
+      "text": "@SoKrypto Really bad pick from me. Honestly had a bad feeling about it when I woke up this morning. Wish I had picked the Bengals instead.",
+      "url": "https://x.com/iamrahstradamus/status/2132308457969930384"
+    },
+    {
+      "post_id": "2132289481827106988",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T01:40:03.000Z",
+      "text": "James Cook Anytime TD = Floyd Mayweather Jr ML",
+      "url": "https://x.com/iamrahstradamus/status/2132289481827106988"
+    },
+    {
+      "post_id": "2132289451867206095",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-14T01:39:56.000Z",
+      "text": "James Cook Anytime TD = Floyd Mayweather ML",
+      "url": "https://x.com/iamrahstradamus/status/2132289451867206095"
+    },
+    {
+      "post_id": "2132241453875097964",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-13T13:40:16.000Z",
-      "text": "@SBluemanTecmo I don\u2019t know anything about this \u2014 how do I play or buy?",
-      "url": "https://x.com/wheatonbrando/status/2132108344601289204"
+      "published_at_utc": "2026-12-13T22:29:12.000Z",
+      "text": "@Sakemate What I don\u2019t like right now is that we are on track for two straight MVPs where they played in an absolutely incredible situation with A+++ play calling and system, awesome blocking, good run game, great defense &amp; game script, and good pass catchers. Can only be so valuable IMO",
+      "url": "https://x.com/wheatonbrando/status/2132241453875097964"
     }
   ],
   "promotion_thresholds": {
