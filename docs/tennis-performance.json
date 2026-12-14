@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-13T13:22:59.295656Z",
+  "generated_at_utc": "2026-12-14T07:50:36.579569Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1322,
-    "winner_accuracy": 0.6414523449319214,
-    "winner_auc": 0.6913379907218953,
-    "winner_log_loss": 0.6416602441399245,
-    "winner_brier_score": 0.22358913763237515,
-    "spread_mae_games": 4.277836611195159,
-    "spread_bias_games": 0.022465960665658105,
-    "total_mae_games": 5.359531013615734,
-    "total_bias_games": -1.0658850226928895
+    "matches_evaluated": 1323,
+    "winner_accuracy": 0.6417233560090703,
+    "winner_auc": 0.69151950417914,
+    "winner_log_loss": 0.6415489818765381,
+    "winner_brier_score": 0.22353516096749812,
+    "spread_mae_games": 4.277928949357521,
+    "spread_bias_games": 0.01912320483749058,
+    "total_mae_games": 5.356311413454271,
+    "total_bias_games": -1.0642479213907785
   },
   "by_tour": {
     "ATP": {
-      "matches_evaluated": 570,
-      "winner_accuracy": 0.6385964912280702,
-      "winner_auc": 0.6956959740917912,
-      "winner_log_loss": 0.6296474619909318,
-      "winner_brier_score": 0.2197848349298246,
-      "spread_mae_games": 3.8661403508771928,
-      "spread_bias_games": -0.18263157894736837,
-      "total_mae_games": 5.69280701754386,
-      "total_bias_games": -0.3756140350877193
+      "matches_evaluated": 571,
+      "winner_accuracy": 0.6392294220665499,
+      "winner_auc": 0.6961302483737434,
+      "winner_log_loss": 0.6294107068380226,
+      "winner_brier_score": 0.21966643418563925,
+      "spread_mae_games": 3.8670753064798595,
+      "spread_bias_games": -0.1900175131348511,
+      "total_mae_games": 5.684763572679509,
+      "total_bias_games": -0.37302977232924694
     },
     "WTA": {
       "matches_evaluated": 752,
@@ -1200,6 +1200,18 @@
       "spread_bias_games": -5.8,
       "total_mae_games": 0.10000000000000142,
       "total_bias_games": -0.10000000000000142
+    },
+    {
+      "date": "2026-12-13",
+      "matches_evaluated": 1,
+      "winner_accuracy": 1.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.4944602696797264,
+      "winner_brier_score": 0.15217801,
+      "spread_mae_games": 4.4,
+      "spread_bias_games": -4.4,
+      "total_mae_games": 1.1000000000000014,
+      "total_bias_games": 1.1000000000000014
     }
   ],
   "matches": [
@@ -46150,6 +46162,40 @@
       "absolute_margin_error": 5.8,
       "total_error": -0.10000000000000142,
       "absolute_total_error": 0.10000000000000142
+    },
+    {
+      "match_id": "187768",
+      "target_date": "2026-12-13",
+      "start_time_utc": "2026-12-13T16:00Z",
+      "tour": "ATP",
+      "tournament": "Next Gen ATP Finals",
+      "round": "Final",
+      "player_1": "Martin Landaluce",
+      "player_2": "Darwin Blanch",
+      "player_1_rank": 67,
+      "player_2_rank": 245,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-13T13:22:38.491861+00:00",
+      "prediction_commit": "7af8df71",
+      "player_1_win_probability": 0.6099,
+      "predicted_winner": "Martin Landaluce",
+      "predicted_game_margin_player_1": 2.6,
+      "predicted_total_games": 24.1,
+      "actual_player_1": "Martin Landaluce",
+      "actual_player_2": "Darwin Blanch",
+      "actual_player_1_games": 15.0,
+      "actual_player_2_games": 8.0,
+      "actual_margin_player_1": 7.0,
+      "actual_total_games": 23.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.15217801,
+      "log_loss": 0.4944602696797264,
+      "margin_error": -4.4,
+      "absolute_margin_error": 4.4,
+      "total_error": 1.1000000000000014,
+      "absolute_total_error": 1.1000000000000014
     }
   ]
 }
