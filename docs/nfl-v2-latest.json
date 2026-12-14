@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-14T04:59:17.978202+00:00",
-  "target_date": "2026-12-13",
+  "generated_at_utc": "2026-12-14T07:41:54.417607+00:00",
+  "target_date": "2026-12-14",
   "season": 2026,
   "week": 14,
   "model_version": "nfl-v2",
@@ -80,11 +80,11 @@
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
       "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -290,
-      "market_away_moneyline": 237,
+      "market_home_moneyline": -280,
+      "market_away_moneyline": 229,
       "market_home_spread": -6.5,
       "market_total": 37.5,
-      "market_updated_at": "2026-12-14T04:59:17.945773+00:00",
+      "market_updated_at": "2026-12-14T07:41:54.385153+00:00",
       "model_market_spread_edge": -2.71,
       "model_market_total_edge": 6.01
     }
