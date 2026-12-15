@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-15T10:17:23.657046+00:00",
+  "generated_at_utc": "2026-12-15T14:23:13.810909+00:00",
   "target_date": "2026-12-15",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -52,10 +52,10 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858189
+        "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889643
+        "mae": 15.823980776889647
       }
     },
     "test": {
@@ -6065,12 +6065,12 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "San Antonio Spurs",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.416152734472425,
-      "away_win_probability": 0.583847265527575,
-      "predicted_margin": -3.1802663298922766,
-      "predicted_total": 227.20512633343193,
-      "predicted_home_points": 112.01243000176983,
-      "predicted_away_points": 115.1926963316621,
+      "home_win_probability": 0.4486,
+      "away_win_probability": 0.5514,
+      "predicted_margin": -1.61,
+      "predicted_total": 224.76,
+      "predicted_home_points": 111.57,
+      "predicted_away_points": 113.19,
       "predicted_winner": "San Antonio Spurs",
       "roster_context": {
         "home": {
@@ -6086,7 +6086,55 @@
           "roster_value": 13.09913667182242
         }
       },
-      "x_availability_adjustments": [],
+      "base_predicted_home_points": 112.01243000176983,
+      "base_predicted_away_points": 115.1926963316621,
+      "x_availability_adjustments": [
+        {
+          "team_side": "home",
+          "player": "Nae'Qwan Tomlin",
+          "status": "out",
+          "points": 0.44,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Nae'Qwan Tomlin F Jan 6 Out Dec 14: Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+        },
+        {
+          "team_side": "away",
+          "player": "De'Aaron Fox",
+          "status": "out",
+          "points": 0.59,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "De'Aaron Fox G Jan 6 Out Dec 14: Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+        },
+        {
+          "team_side": "away",
+          "player": "Keldon Johnson",
+          "status": "out",
+          "points": 0.54,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Keldon Johnson F Jan 1 Out Dec 10: Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+        },
+        {
+          "team_side": "away",
+          "player": "Luke Kornet",
+          "status": "out",
+          "points": 0.47,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Luke Kornet C Dec 16 Out Dec 14: Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+        },
+        {
+          "team_side": "away",
+          "player": "Jayden Quaintance",
+          "status": "out",
+          "points": 0.41,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Jayden Quaintance F Jan 1 Out Dec 14: Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+        }
+      ],
       "model_market_home_win_edge": null
     },
     {
@@ -6102,12 +6150,12 @@
       "home_team": "Portland Trail Blazers",
       "away_team": "Denver Nuggets",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.6195183911024265,
-      "away_win_probability": 0.38048160889757354,
-      "predicted_margin": 4.226465726103228,
-      "predicted_total": 227.8611788237597,
-      "predicted_home_points": 116.04382227493147,
-      "predicted_away_points": 111.81735654882823,
+      "home_win_probability": 0.5879,
+      "away_win_probability": 0.4121,
+      "predicted_margin": 2.77,
+      "predicted_total": 225.42,
+      "predicted_home_points": 114.09,
+      "predicted_away_points": 111.33,
       "predicted_winner": "Portland Trail Blazers",
       "roster_context": {
         "home": {
@@ -6123,7 +6171,55 @@
           "roster_value": 13.993160713942164
         }
       },
-      "x_availability_adjustments": [],
+      "base_predicted_home_points": 116.04382227493147,
+      "base_predicted_away_points": 111.81735654882823,
+      "x_availability_adjustments": [
+        {
+          "team_side": "home",
+          "player": "Jrue Holiday",
+          "status": "out",
+          "points": 0.53,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Jrue Holiday G Dec 17 Out Dec 14: Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets."
+        },
+        {
+          "team_side": "home",
+          "player": "Vit Krejci",
+          "status": "out",
+          "points": 0.5,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Vit Krejci G Jan 12 Out Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+        },
+        {
+          "team_side": "home",
+          "player": "Damian Lillard",
+          "status": "out",
+          "points": 0.41,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Damian Lillard G Dec 15 Out Dec 14: Lillard (calf) is listed as doubtful for Tuesday's game versus Denver."
+        },
+        {
+          "team_side": "home",
+          "player": "Shaedon Sharpe",
+          "status": "out",
+          "points": 0.51,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Shaedon Sharpe G Mar 2 Out Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+        },
+        {
+          "team_side": "away",
+          "player": "Spencer Jones",
+          "status": "out",
+          "points": 0.49,
+          "source": "ESPN NBA Injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "text": "Spencer Jones F Dec 17 Out Dec 2: Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
+        }
+      ],
       "model_market_home_win_edge": null
     }
   ],
