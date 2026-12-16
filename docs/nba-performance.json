@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-16T06:09:52.675090+00:00",
+  "generated_at_utc": "2026-12-16T08:52:44.943234+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 427,
+    "n": 428,
     "ml": {
       "wins": 262,
-      "losses": 165,
+      "losses": 166,
       "pushes": 0,
-      "graded": 427,
-      "rate": 0.6135831381733021
+      "graded": 428,
+      "rate": 0.6121495327102804
     },
     "ats": {
       "wins": 31,
@@ -43,6 +43,29 @@
       "actual_margin": -4.0,
       "actual_total": 230.0,
       "winner_correct": true,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
+    {
+      "game_id": "401910116",
+      "game_date_utc": "2026-12-16T04:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "POR",
+      "away_abbr": "DEN",
+      "prediction_issued_at": "2026-12-15T10:17:23.657046+00:00",
+      "prediction_commit": "e8e37307",
+      "home_win_probability": 0.6195183911024265,
+      "predicted_margin": 4.226465726103228,
+      "predicted_total": 227.8611788237597,
+      "actual_home_score": 111.0,
+      "actual_away_score": 120.0,
+      "actual_margin": -9.0,
+      "actual_total": 231.0,
+      "winner_correct": false,
       "market_home_spread": null,
       "market_total": null,
       "market_bookmaker": null,
