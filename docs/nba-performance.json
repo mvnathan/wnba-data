@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-15T16:15:17.413347+00:00",
+  "generated_at_utc": "2026-12-16T04:46:08.385548+00:00",
   "method": "Earliest committed pregame NBA forecast and market line joined to ESPN final score by game ID",
   "summary": {
-    "n": 426,
+    "n": 427,
     "ml": {
-      "wins": 261,
+      "wins": 262,
       "losses": 165,
       "pushes": 0,
-      "graded": 426,
-      "rate": 0.6126760563380281
+      "graded": 427,
+      "rate": 0.6135831381733021
     },
     "ats": {
       "wins": 31,
@@ -26,6 +26,29 @@
     }
   },
   "games": [
+    {
+      "game_id": "401910115",
+      "game_date_utc": "2026-12-16T01:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "CLE",
+      "away_abbr": "SA",
+      "prediction_issued_at": "2026-12-15T10:17:23.657046+00:00",
+      "prediction_commit": "e8e37307",
+      "home_win_probability": 0.416152734472425,
+      "predicted_margin": -3.1802663298922766,
+      "predicted_total": 227.20512633343193,
+      "actual_home_score": 113.0,
+      "actual_away_score": 117.0,
+      "actual_margin": -4.0,
+      "actual_total": 230.0,
+      "winner_correct": true,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_bookmaker": null,
+      "ats_result": null,
+      "ou_result": null
+    },
     {
       "game_id": "401910104",
       "game_date_utc": "2026-12-15T00:00Z",
