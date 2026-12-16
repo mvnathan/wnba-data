@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-15T14:13:57.298443+00:00",
+  "generated_at_utc": "2026-12-16T08:44:00.079136+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 4,
+  "new_posts_seen": 5,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2132339379985424835",
-  "newest_id": "2132637080903979355",
+  "since_id_used": "2132637080903979355",
+  "newest_id": "2133119231411749036",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,32 +62,39 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2132637080903979355",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-15T00:41:17.000Z",
-      "text": "SET UP\n\nSIC\n\nGO!!  Get the pick for $1 https://t.co/lj1iQf4aY2",
-      "url": "https://x.com/FezzikSports/status/2132637080903979355"
+      "post_id": "2133119231411749036",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-16T08:37:10.000Z",
+      "text": "@JimKarasBoxing Can't take the over for a big man because they're more capable of getting injured but without injuries yeah.",
+      "url": "https://x.com/iamrahstradamus/status/2133119231411749036"
     },
     {
-      "post_id": "2132570458877014279",
+      "post_id": "2133028048178172239",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-16T02:34:51.000Z",
+      "text": "Vassell over 12.5 points  \u2705\n\nGoing to be mad at myself for not escalating this. I still want to be more like @wheatonbrando when I grow up.",
+      "url": "https://x.com/iamrahstradamus/status/2133028048178172239"
+    },
+    {
+      "post_id": "2132995909827108911",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-16T00:27:08.000Z",
+      "text": "It's been a GREAT 2026 for me.\n\nI won 63 units 1st quarter 2026\n\nThen prepped for Football......... and won 47 units in Football, and +6 units in Basketball Dec 2026.\n\nLOCK IN my 2027 at a Super Discount! https://t.co/iV8q8RLaTH",
+      "url": "https://x.com/FezzikSports/status/2132995909827108911"
+    },
+    {
+      "post_id": "2132938369885929584",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-15T20:38:30.000Z",
+      "text": "Laughing out loud ty for the softball question\n\nI finished ninth in circa millions last year\n\nI won the Westgate second half contest last year\n\nI won the $20,000 Palms college football winner take all week zero contest\n\nI won the Ross Tucker 1000 buy inweekly contest twice at https://t.co/5G05QL54Bw",
+      "url": "https://x.com/FezzikSports/status/2132938369885929584"
+    },
+    {
+      "post_id": "2132897986107891986",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-14T20:16:33.000Z",
-      "text": "@JoamaMaj6b8 I\u2019m not \u201cassuming\u201d anything. I picked games and this is the bracket it spit out.\n\nThe Broncos play to the level of their opponent and are constantly at risk of losing against inferior opponents. Eventually they will do so.",
-      "url": "https://x.com/wheatonbrando/status/2132570458877014279"
-    },
-    {
-      "post_id": "2132569180763557966",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-14T20:11:28.000Z",
-      "text": "Re:   Bet Sizing.  You will NEVER go broke betting optimal Kelly Criterion if you are playing with an edge and betting properly.\n\nYou can lose 100+ \"units\", but because you are always resizing your bet size constantly, you will always have a bankroll.\n\nHowever, a long losing",
-      "url": "https://x.com/FezzikSports/status/2132569180763557966"
-    },
-    {
-      "post_id": "2132540489656320118",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-14T18:17:28.000Z",
-      "text": "$1 MONDAY!\n\nSIC has CRUSHED IT for almost a decade now.  \n\nThey are working in their war room RIGHT NOW to get you the very best bet they identify ON THIS GAME (looking at everything including props).   \n\nSIGN UP.   BUY for $1.    We are ALL Having monster great years at SIC. https://t.co/Qq82b1z4rR",
-      "url": "https://x.com/FezzikSports/status/2132540489656320118"
+      "published_at_utc": "2026-12-15T17:58:01.000Z",
+      "text": "@Krauserrific @SamHoppen Underrated head coach. \n\nOverrated offensive play caller.",
+      "url": "https://x.com/wheatonbrando/status/2132897986107891986"
     }
   ],
   "promotion_thresholds": {
