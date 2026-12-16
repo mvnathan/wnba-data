@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-16T08:44:00.079136+00:00",
+  "generated_at_utc": "2026-12-16T21:16:22.560211+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 5,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2132637080903979355",
-  "newest_id": "2133119231411749036",
+  "since_id_used": "2133119231411749036",
+  "newest_id": "2133250915889033630",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,39 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2133119231411749036",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-16T08:37:10.000Z",
-      "text": "@JimKarasBoxing Can't take the over for a big man because they're more capable of getting injured but without injuries yeah.",
-      "url": "https://x.com/iamrahstradamus/status/2133119231411749036"
-    },
-    {
-      "post_id": "2133028048178172239",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-16T02:34:51.000Z",
-      "text": "Vassell over 12.5 points  \u2705\n\nGoing to be mad at myself for not escalating this. I still want to be more like @wheatonbrando when I grow up.",
-      "url": "https://x.com/iamrahstradamus/status/2133028048178172239"
-    },
-    {
-      "post_id": "2132995909827108911",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-16T00:27:08.000Z",
-      "text": "It's been a GREAT 2026 for me.\n\nI won 63 units 1st quarter 2026\n\nThen prepped for Football......... and won 47 units in Football, and +6 units in Basketball Dec 2026.\n\nLOCK IN my 2027 at a Super Discount! https://t.co/iV8q8RLaTH",
-      "url": "https://x.com/FezzikSports/status/2132995909827108911"
-    },
-    {
-      "post_id": "2132938369885929584",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-15T20:38:30.000Z",
-      "text": "Laughing out loud ty for the softball question\n\nI finished ninth in circa millions last year\n\nI won the Westgate second half contest last year\n\nI won the $20,000 Palms college football winner take all week zero contest\n\nI won the Ross Tucker 1000 buy inweekly contest twice at https://t.co/5G05QL54Bw",
-      "url": "https://x.com/FezzikSports/status/2132938369885929584"
-    },
-    {
-      "post_id": "2132897986107891986",
+      "post_id": "2133250915889033630",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-15T17:58:01.000Z",
-      "text": "@Krauserrific @SamHoppen Underrated head coach. \n\nOverrated offensive play caller.",
-      "url": "https://x.com/wheatonbrando/status/2132897986107891986"
+      "published_at_utc": "2026-12-16T17:20:26.000Z",
+      "text": "The top 10 futures markets you need to be watching and betting over the holidays! \ud83c\udf84\n\nAwards, divisions, and playoff bets + some JSN props and a win total mineshaft at @ActionNetworkHQ!\n\nhttps://t.co/ZV7Sb6I8pq",
+      "url": "https://x.com/wheatonbrando/status/2133250915889033630"
+    },
+    {
+      "post_id": "2133224319509528799",
+      "source": "@capjack2000",
+      "published_at_utc": "2026-12-16T15:34:45.000Z",
+      "text": "@InfiniteEdgeKim @LinkedIn Or use the legal definition:  Gambling  contains all three of these: Chance. Consideration. Reward.\n\nOf course, under that definition, many more things are technically gambling.\n\nThe states need to start regulating the stock market and companies like EBay need to apply for state",
+      "url": "https://x.com/capjack2000/status/2133224319509528799"
     }
   ],
   "promotion_thresholds": {
