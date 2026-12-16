@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T03:55:15.850380+00:00",
+  "generated_at_utc": "2026-12-16T15:37:00.329373+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 16,
-    "games_changed_by_availability": 0,
-    "games_changed_by_combined": 0,
-    "availability_x_signals_available": 0,
+    "games_changed_by_availability": 1,
+    "games_changed_by_combined": 1,
+    "availability_x_signals_available": 2,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -174,26 +174,40 @@
       },
       "availability_shadow": {
         "predicted_home_points": 24.8,
-        "predicted_away_points": 25.9,
-        "predicted_margin": -1.0,
-        "predicted_total": 50.7,
-        "home_win_probability": 0.4664,
-        "away_win_probability": 0.5336,
+        "predicted_away_points": 26.02,
+        "predicted_margin": -1.22,
+        "predicted_total": 50.82,
+        "home_win_probability": 0.4581,
+        "away_win_probability": 0.5419,
         "predicted_winner": "Cincinnati Bengals",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -0.22,
+        "availability_total_delta": 0.12,
+        "signals_applied": [
+          {
+            "team": "CAR",
+            "player": "Devin Lloyd",
+            "position": "LB",
+            "status": "out",
+            "confidence": 0.2247,
+            "base_points": 0.7,
+            "point_impact": 0.157,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-15T15:35:36.000Z",
+            "url": "https://x.com/RapSheet/status/2132862145192772081",
+            "text": "#Panthers star LB Devin Lloyd is out about two weeks with a grade 2 adductor strain, meaning he\u2019ll return before the end of the season and for the playoffs, sources say. Coach Dave Canales had said Monday that Lloyd is out this week and tests revealed a short-term injury. https://t.co/8odlPnfGh0"
+          }
+        ]
       },
       "combined_shadow": {
         "predicted_home_points": 24.8,
-        "predicted_away_points": 25.9,
-        "predicted_margin": -1.0,
-        "predicted_total": 50.7,
-        "home_win_probability": 0.4664,
-        "away_win_probability": 0.5336,
+        "predicted_away_points": 26.02,
+        "predicted_margin": -1.22,
+        "predicted_total": 50.82,
+        "home_win_probability": 0.4581,
+        "away_win_probability": 0.5419,
         "predicted_winner": "Cincinnati Bengals",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -0.22,
+        "combined_total_delta_vs_production": 0.12,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
