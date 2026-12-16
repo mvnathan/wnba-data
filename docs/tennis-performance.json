@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-16T05:56:38.195278Z",
+  "generated_at_utc": "2026-12-16T17:11:13.219497Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1329,
-    "winner_accuracy": 0.6418359668924003,
-    "winner_auc": 0.6907355650130217,
-    "winner_log_loss": 0.6420731648531912,
-    "winner_brier_score": 0.22377434741911215,
-    "spread_mae_games": 4.282994732881866,
-    "spread_bias_games": -0.0021820917983446137,
-    "total_mae_games": 5.351015801354402,
-    "total_bias_games": -1.0689992475545522
+    "matches_evaluated": 1330,
+    "winner_accuracy": 0.6421052631578947,
+    "winner_auc": 0.6908624255563032,
+    "winner_log_loss": 0.6419990654860867,
+    "winner_brier_score": 0.22373828587218048,
+    "spread_mae_games": 4.281353383458646,
+    "spread_bias_games": -0.0037593984962406013,
+    "total_mae_games": 5.351353383458646,
+    "total_bias_games": -1.0725563909774436
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.37302977232924694
     },
     "WTA": {
-      "matches_evaluated": 758,
-      "winner_accuracy": 0.6437994722955145,
-      "winner_auc": 0.6866466982446364,
-      "winner_log_loss": 0.6516117710888921,
-      "winner_brier_score": 0.22686883087071238,
-      "spread_mae_games": 4.596306068601583,
-      "spread_bias_games": 0.13931398416886548,
-      "total_mae_games": 5.099604221635884,
-      "total_bias_games": -1.593271767810026
+      "matches_evaluated": 759,
+      "winner_accuracy": 0.6442687747035574,
+      "winner_auc": 0.6868616688668101,
+      "winner_log_loss": 0.6514693590144721,
+      "winner_brier_score": 0.22680156296442686,
+      "spread_mae_games": 4.593017127799737,
+      "spread_bias_games": 0.1363636363636364,
+      "total_mae_games": 5.100527009222661,
+      "total_bias_games": -1.598814229249012
     }
   },
   "by_day": [
@@ -1236,6 +1236,18 @@
       "spread_bias_games": -7.0,
       "total_mae_games": 4.233333333333333,
       "total_bias_games": -1.8999999999999997
+    },
+    {
+      "date": "2026-12-16",
+      "matches_evaluated": 1,
+      "winner_accuracy": 1.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.5435210066041328,
+      "winner_brier_score": 0.17581249000000002,
+      "spread_mae_games": 2.1,
+      "spread_bias_games": -2.1,
+      "total_mae_games": 5.800000000000001,
+      "total_bias_games": -5.800000000000001
     }
   ],
   "matches": [
@@ -46424,6 +46436,40 @@
       "absolute_margin_error": 13.2,
       "total_error": 3.5,
       "absolute_total_error": 3.5
+    },
+    {
+      "match_id": "187594",
+      "target_date": "2026-12-16",
+      "start_time_utc": "2026-12-16T12:00Z",
+      "tour": "WTA",
+      "tournament": "Open BLS de Limoges",
+      "round": "Round 1",
+      "player_1": "Sara Sorribes Tormo",
+      "player_2": "Elsa Jacquemot",
+      "player_1_rank": 167,
+      "player_2_rank": 132,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-16T05:55:50.633842+00:00",
+      "prediction_commit": "78bd2c9e",
+      "player_1_win_probability": 0.5807,
+      "predicted_winner": "Sara Sorribes Tormo",
+      "predicted_game_margin_player_1": 1.9,
+      "predicted_total_games": 20.2,
+      "actual_player_1": "Sara Sorribes Tormo",
+      "actual_player_2": "Elsa Jacquemot",
+      "actual_player_1_games": 15.0,
+      "actual_player_2_games": 11.0,
+      "actual_margin_player_1": 4.0,
+      "actual_total_games": 26.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.17581249000000002,
+      "log_loss": 0.5435210066041328,
+      "margin_error": -2.1,
+      "absolute_margin_error": 2.1,
+      "total_error": -5.800000000000001,
+      "absolute_total_error": 5.800000000000001
     }
   ]
 }
