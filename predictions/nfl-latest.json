@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-15T11:22:17.708145+00:00",
-  "target_date": "2026-12-15",
+  "generated_at_utc": "2026-12-17T18:58:15.905229+00:00",
+  "target_date": "2026-12-17",
   "season": 2026,
   "week": 15,
   "model_version": "nfl-v2",
   "model_status": "production",
   "market_used_in_prediction": false,
-  "market_event_count": 16,
+  "market_event_count": 0,
   "games": [
     {
       "game_id": "2026_15_SF_LAC",
@@ -79,14 +79,14 @@
         "score_adjustment_home_minus_away": -0.12,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 502,
-      "market_away_moneyline": -700,
-      "market_home_spread": 11.5,
-      "market_total": 49.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 4.99,
-      "model_market_total_edge": -2.54
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -159,14 +159,14 @@
         "score_adjustment_home_minus_away": -0.169,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 499,
-      "market_away_moneyline": -690,
-      "market_home_spread": 11.5,
-      "market_total": 39.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 6.71,
-      "model_market_total_edge": 4.08
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -239,14 +239,14 @@
         "score_adjustment_home_minus_away": -0.193,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -148,
-      "market_away_moneyline": 125,
-      "market_home_spread": -2.5,
-      "market_total": 56.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -0.9,
-      "model_market_total_edge": -7.16
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -319,14 +319,14 @@
         "score_adjustment_home_minus_away": 0.0,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 170,
-      "market_away_moneyline": -204,
-      "market_home_spread": 3.5,
-      "market_total": 55.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 2.48,
-      "model_market_total_edge": -4.82
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -399,14 +399,14 @@
         "score_adjustment_home_minus_away": 0.243,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -980,
-      "market_away_moneyline": 650,
-      "market_home_spread": -13.5,
-      "market_total": 43.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -7.58,
-      "model_market_total_edge": 1.25
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -479,14 +479,14 @@
         "score_adjustment_home_minus_away": -0.053,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -117,
-      "market_away_moneyline": -101,
-      "market_home_spread": -1.5,
-      "market_total": 45.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -3.44,
-      "model_market_total_edge": 0.3
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -559,14 +559,14 @@
         "score_adjustment_home_minus_away": 0.0,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -143,
-      "market_away_moneyline": 121,
-      "market_home_spread": -2.5,
-      "market_total": 39.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -1.66,
-      "model_market_total_edge": 4.27
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -639,14 +639,14 @@
         "score_adjustment_home_minus_away": 0.169,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -143,
-      "market_away_moneyline": 121,
-      "market_home_spread": -2.5,
-      "market_total": 38.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 0.92,
-      "model_market_total_edge": 6.28
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -719,14 +719,14 @@
         "score_adjustment_home_minus_away": 0.028,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -314,
-      "market_away_moneyline": 254,
-      "market_home_spread": -6.5,
-      "market_total": 42.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -2.72,
-      "model_market_total_edge": 4.36
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -799,14 +799,14 @@
         "score_adjustment_home_minus_away": -0.144,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -111,
-      "market_away_moneyline": -107,
-      "market_home_spread": -1.5,
-      "market_total": 47.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -1.77,
-      "model_market_total_edge": -0.27
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -879,14 +879,14 @@
         "score_adjustment_home_minus_away": 0.099,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -250,
-      "market_away_moneyline": 206,
-      "market_home_spread": -5.5,
-      "market_total": 41.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -1.91,
-      "model_market_total_edge": 3.45
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -959,14 +959,14 @@
         "score_adjustment_home_minus_away": 0.0,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 157,
-      "market_away_moneyline": -187,
-      "market_home_spread": 3.5,
-      "market_total": 43.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 1.99,
-      "model_market_total_edge": 2.79
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -1039,14 +1039,14 @@
         "score_adjustment_home_minus_away": 0.07,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -214,
-      "market_away_moneyline": 179,
-      "market_home_spread": -3.5,
-      "market_total": 51.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -1.0,
-      "model_market_total_edge": -1.83
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -1119,14 +1119,14 @@
         "score_adjustment_home_minus_away": -0.169,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": 249,
-      "market_away_moneyline": -306,
-      "market_home_spread": 6.5,
-      "market_total": 44.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": 4.45,
-      "model_market_total_edge": 3.59
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -1199,14 +1199,14 @@
         "score_adjustment_home_minus_away": 0.0,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -199,
-      "market_away_moneyline": 166,
-      "market_home_spread": -3.5,
-      "market_total": 45.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -3.46,
-      "model_market_total_edge": -1.38
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -1279,14 +1279,14 @@
         "score_adjustment_home_minus_away": 0.0,
         "actual_player_availability_required_for_star_rest_confirmation": true
       },
-      "market_bookmaker": "DraftKings",
-      "market_home_moneyline": -610,
-      "market_away_moneyline": 450,
-      "market_home_spread": -10.5,
-      "market_total": 38.5,
-      "market_updated_at": "2026-12-15T11:22:13.569126+00:00",
-      "model_market_spread_edge": -6.43,
-      "model_market_total_edge": 5.18
+      "market_bookmaker": null,
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": null,
+      "market_total": null,
+      "market_updated_at": null,
+      "model_market_spread_edge": null,
+      "model_market_total_edge": null
     }
   ],
   "validation_basis": "577-game leakage-safe backtest across 2024-2026; postseason-aware hybrid v2 improved winner accuracy to 63.26% vs 61.18% for v1 and also improved Brier, margin MAE, total MAE, and team-score MAE."
