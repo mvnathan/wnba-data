@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-17T12:57:44.846153Z",
+  "generated_at_utc": "2026-12-17T22:02:24.620580Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1332,
-    "winner_accuracy": 0.6418918918918919,
-    "winner_auc": 0.6907400923844912,
-    "winner_log_loss": 0.6420314177892564,
-    "winner_brier_score": 0.22375569650150148,
-    "spread_mae_games": 4.283633633633633,
-    "spread_bias_games": -0.012462462462462458,
-    "total_mae_games": 5.346546546546547,
-    "total_bias_games": -1.0686186186186186
+    "matches_evaluated": 1333,
+    "winner_accuracy": 0.6421605401350338,
+    "winner_auc": 0.69115285371443,
+    "winner_log_loss": 0.6417027774585226,
+    "winner_brier_score": 0.22361337433608403,
+    "spread_mae_games": 4.2810202550637655,
+    "spread_bias_games": -0.01305326331582895,
+    "total_mae_games": 5.3440360090022505,
+    "total_bias_games": -1.0693173293323333
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.37302977232924694
     },
     "WTA": {
-      "matches_evaluated": 761,
-      "winner_accuracy": 0.6438896189224704,
-      "winner_auc": 0.6866731181309187,
-      "winner_log_loss": 0.6515010970969496,
-      "winner_brier_score": 0.22682398662286465,
-      "spread_mae_games": 4.596189224704336,
-      "spread_bias_games": 0.12076215505913272,
-      "total_mae_games": 5.0927726675427065,
-      "total_bias_games": -1.5905387647831801
+      "matches_evaluated": 762,
+      "winner_accuracy": 0.6443569553805775,
+      "winner_auc": 0.6873827909542195,
+      "winner_log_loss": 0.6509137647607608,
+      "winner_brier_score": 0.22657098959317581,
+      "spread_mae_games": 4.5912073490813645,
+      "spread_bias_games": 0.11955380577427821,
+      "total_mae_games": 5.088713910761155,
+      "total_bias_games": -1.5910761154855644
     }
   },
   "by_day": [
@@ -1248,6 +1248,18 @@
       "spread_bias_games": -4.566666666666666,
       "total_mae_games": 3.366666666666667,
       "total_bias_games": -0.9000000000000009
+    },
+    {
+      "date": "2026-12-17",
+      "matches_evaluated": 1,
+      "winner_accuracy": 1.0,
+      "winner_auc": null,
+      "winner_log_loss": 0.2039538569210685,
+      "winner_brier_score": 0.03404025,
+      "spread_mae_games": 0.7999999999999998,
+      "spread_bias_games": -0.7999999999999998,
+      "total_mae_games": 2.0,
+      "total_bias_games": -2.0
     }
   ],
   "matches": [
@@ -46538,6 +46550,40 @@
       "absolute_margin_error": 6.2,
       "total_error": -0.6000000000000014,
       "absolute_total_error": 0.6000000000000014
+    },
+    {
+      "match_id": "187613",
+      "target_date": "2026-12-17",
+      "start_time_utc": "2026-12-17T14:30Z",
+      "tour": "WTA",
+      "tournament": "Open BLS de Limoges",
+      "round": "Round 2",
+      "player_1": "Ekaterina Alexandrova",
+      "player_2": "Mia Ristic",
+      "player_1_rank": 33,
+      "player_2_rank": null,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-17T00:01:16.452033+00:00",
+      "prediction_commit": "96cf5495",
+      "player_1_win_probability": 0.8155,
+      "predicted_winner": "Ekaterina Alexandrova",
+      "predicted_game_margin_player_1": 5.2,
+      "predicted_total_games": 18.0,
+      "actual_player_1": "Ekaterina Alexandrova",
+      "actual_player_2": "Mia Ristic",
+      "actual_player_1_games": 13.0,
+      "actual_player_2_games": 7.0,
+      "actual_margin_player_1": 6.0,
+      "actual_total_games": 20.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.03404025,
+      "log_loss": 0.2039538569210685,
+      "margin_error": -0.7999999999999998,
+      "absolute_margin_error": 0.7999999999999998,
+      "total_error": -2.0,
+      "absolute_total_error": 2.0
     }
   ]
 }
