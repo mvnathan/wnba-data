@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-17T22:19:01.694783+00:00",
+  "generated_at_utc": "2026-12-18T05:40:27.059678+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 4,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2133250915889033630",
-  "newest_id": "2133642602855711133",
+  "since_id_used": "2133642602855711133",
+  "newest_id": "2133785317811618125",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,32 +62,25 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2133642602855711133",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-17T19:16:52.000Z",
-      "text": "#ThrowbackThursday Back when I was a thespian. Back in college I starred in a play. August Wilson\u2019s \u201cSeven Guitars\u201d. I played the character Hedey. Acting is the one passion I never got a chance to pursue professionally but I\u2019ve literally done everything else\u2026..djing, beatmaking, https://t.co/hCuTKUnHnx",
-      "url": "https://x.com/iamrahstradamus/status/2133642602855711133"
-    },
-    {
-      "post_id": "2133615968362332605",
-      "source": "@capjack2000",
-      "published_at_utc": "2026-12-17T17:31:02.000Z",
-      "text": "@PlusEVAnalytics P2P skill games (the next scheme) are kind of fun, but in the age of AI they'll get solved too quickly.\n\nYou and I face each other in 10 hands of blackjack at different tables. We each start with $100, min bet $10, and play from identical decks but we can't see the other's hands.",
-      "url": "https://x.com/capjack2000/status/2133615968362332605"
-    },
-    {
-      "post_id": "2133589627311407271",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-17T15:46:21.000Z",
-      "text": "I know Haliburton isn't playing but I'm not sure Portland should be road favorites over anyone right now. WTF am I missing???",
-      "url": "https://x.com/iamrahstradamus/status/2133589627311407271"
-    },
-    {
-      "post_id": "2133562175683957132",
+      "post_id": "2133785317811618125",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-17T13:57:17.000Z",
-      "text": "Shout out to NBA GURU !\n\nCarl Sack has crushed it for well over a decade in the NBA.\n\nNBA Guru is here ONLY at KillerCappers for the 2026-27 season.\n\nHis NBA Best Bets were 1369-1142-39 (54.5%) for +232.15 Stars in 11 Seasons with Dr Bob Sports) 76-59-1 (56.3%) on 3-Star Best",
-      "url": "https://x.com/FezzikSports/status/2133562175683957132"
+      "published_at_utc": "2026-12-18T04:43:58.000Z",
+      "text": "How many touts are going to tout how they gave you the winner with \n\nLAC +10.5 and \nOVER 50.5\n\n!!",
+      "url": "https://x.com/FezzikSports/status/2133785317811618125"
+    },
+    {
+      "post_id": "2133781083275821139",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-18T04:27:08.000Z",
+      "text": "Best bets are going to split 1-1 however we go 3-1 overall with us sweeping our NFL Bets from the show.\n\n49ers 1H -6.5 \u2705\nKaelon Black Over 29.5 Rushing Yards \u2705\nPacers +2.5 \ud83e\udd2e\u274c\nHawks +4.5 \u2705\n\nGotta apologize for the lazy and unthoughtful handicap on the Pacers-Blazer game. The https://t.co/6SNxVK7GLZ",
+      "url": "https://x.com/iamrahstradamus/status/2133781083275821139"
+    },
+    {
+      "post_id": "2133727645217313107",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-18T00:54:48.000Z",
+      "text": "One of those times where I didn't think this through clearly. Two bad offenses with no Dame &amp; Hali should have led to an under play from me as opposed to going to war with there rest of the market. I got this one wrong. \n\nI'm only human. https://t.co/U71nc5JkNi",
+      "url": "https://x.com/iamrahstradamus/status/2133727645217313107"
     }
   ],
   "promotion_thresholds": {
