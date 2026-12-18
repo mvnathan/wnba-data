@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-18T12:39:03.632222Z",
+  "generated_at_utc": "2026-12-18T21:56:54.460293Z",
   "method": "Earliest committed pre-match forecast joined to ESPN final scores by match ID",
   "summary": {
-    "matches_evaluated": 1334,
-    "winner_accuracy": 0.6416791604197901,
-    "winner_auc": 0.6906978524844161,
-    "winner_log_loss": 0.6419450961439775,
-    "winner_brier_score": 0.22373297525487257,
-    "spread_mae_games": 4.28215892053973,
-    "spread_bias_games": -0.008695652173913038,
-    "total_mae_games": 5.3410794602698655,
-    "total_bias_games": -1.0695652173913044
+    "matches_evaluated": 1335,
+    "winner_accuracy": 0.6419475655430712,
+    "winner_auc": 0.691087643865559,
+    "winner_log_loss": 0.641657686130707,
+    "winner_brier_score": 0.22360418782771535,
+    "spread_mae_games": 4.279325842696629,
+    "spread_bias_games": -0.008314606741573029,
+    "total_mae_games": 5.337153558052434,
+    "total_bias_games": -1.068689138576779
   },
   "by_tour": {
     "ATP": {
@@ -25,15 +25,15 @@
       "total_bias_games": -0.37302977232924694
     },
     "WTA": {
-      "matches_evaluated": 763,
-      "winner_accuracy": 0.6435124508519003,
-      "winner_auc": 0.6866095494801694,
-      "winner_log_loss": 0.6513253534096398,
-      "winner_brier_score": 0.2267762189646134,
-      "spread_mae_games": 4.592791612057668,
-      "spread_bias_games": 0.1269986893840105,
-      "total_mae_games": 5.083879423328964,
-      "total_bias_games": -1.5908256880733944
+      "matches_evaluated": 764,
+      "winner_accuracy": 0.643979057591623,
+      "winner_auc": 0.6872560921243047,
+      "winner_log_loss": 0.6508108604450039,
+      "winner_brier_score": 0.22654719480366492,
+      "spread_mae_games": 4.5874345549738225,
+      "spread_bias_games": 0.12748691099476442,
+      "total_mae_games": 5.077356020942409,
+      "total_bias_games": -1.588612565445026
     }
   },
   "by_day": [
@@ -1263,15 +1263,15 @@
     },
     {
       "date": "2026-12-18",
-      "matches_evaluated": 1,
-      "winner_accuracy": 0.0,
-      "winner_auc": null,
-      "winner_log_loss": 0.9649559038554361,
-      "winner_brier_score": 0.383161,
-      "spread_mae_games": 5.8,
-      "spread_bias_games": 5.8,
-      "total_mae_games": 1.3999999999999986,
-      "total_bias_games": -1.3999999999999986
+      "matches_evaluated": 2,
+      "winner_accuracy": 0.5,
+      "winner_auc": 1.0,
+      "winner_log_loss": 0.6116043161416069,
+      "winner_brier_score": 0.21748138,
+      "spread_mae_games": 3.15,
+      "spread_bias_games": 3.15,
+      "total_mae_games": 0.75,
+      "total_bias_games": -0.6499999999999986
     }
   ],
   "matches": [
@@ -46630,6 +46630,40 @@
       "absolute_margin_error": 5.8,
       "total_error": -1.3999999999999986,
       "absolute_total_error": 1.3999999999999986
+    },
+    {
+      "match_id": "187612",
+      "target_date": "2026-12-18",
+      "start_time_utc": "2026-12-18T14:30Z",
+      "tour": "WTA",
+      "tournament": "Open BLS de Limoges",
+      "round": "Quarterfinal",
+      "player_1": "Ekaterina Alexandrova",
+      "player_2": "Alice Tubello",
+      "player_1_rank": 33,
+      "player_2_rank": 204,
+      "model_version": "tennis-v3-tournament-context",
+      "prediction_issued_at": "2026-12-18T05:15:36.717105+00:00",
+      "prediction_commit": "c535445a",
+      "player_1_win_probability": 0.7724,
+      "predicted_winner": "Ekaterina Alexandrova",
+      "predicted_game_margin_player_1": 6.5,
+      "predicted_total_games": 18.1,
+      "actual_player_1": "Ekaterina Alexandrova",
+      "actual_player_2": "Alice Tubello",
+      "actual_player_1_games": 12.0,
+      "actual_player_2_games": 6.0,
+      "actual_margin_player_1": 6.0,
+      "actual_total_games": 18.0,
+      "actual_winner_player_1": true,
+      "final_status": "Final",
+      "winner_correct": true,
+      "brier_score": 0.05180176000000001,
+      "log_loss": 0.2582527284277777,
+      "margin_error": 0.5,
+      "absolute_margin_error": 0.5,
+      "total_error": 0.10000000000000142,
+      "absolute_total_error": 0.10000000000000142
     }
   ]
 }
