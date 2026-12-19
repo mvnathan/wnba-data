@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T12:36:06.731499+00:00",
+  "generated_at_utc": "2026-12-19T21:31:13.476157+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2133976517482885256",
-  "newest_id": "2133976517482885256",
+  "newest_id": "2134391926321557943",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,22 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2134391926321557943",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-19T20:54:24.000Z",
+      "text": "I won 78+ Units 2025 CFB Season\nI won 33+ Units 2026 CFB Season\n\nIf I lose this game subtract -9.1 from the +120+ units.......\n\nI HAVE NOT GIVEN OUT A BIG CFB MLINE ALL YEAR LONG https://t.co/zz4Im7Eq3K",
+      "url": "https://x.com/FezzikSports/status/2134391926321557943"
+    },
+    {
+      "post_id": "2134383747277713453",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-19T20:21:54.000Z",
+      "text": "Blue horseshoe bet Texas Cfb moneyline https://t.co/TlSb3lu2zC",
+      "url": "https://x.com/FezzikSports/status/2134383747277713453"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
