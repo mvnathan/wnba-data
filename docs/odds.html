@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NBA Odds Compare | Sports Model Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#101523;--card:#1b2537;--edge:#465674;--text:#f4f6fc;--muted:#c1cce2;--link:#a7e8ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.5 system-ui,sans-serif}main,nav{width:min(69rem,100%);padding:1rem;margin:auto}nav a{color:var(--link);margin-right:1rem}h1,h2{line-height:1.2;margin:.3em 0}p{margin:.55rem 0}[hidden]{display:none!important}section,fieldset{border:1px solid var(--edge);background:var(--card);border-radius:.75rem;padding:1rem;min-width:0}section{margin:1rem 0}legend,.label{font-weight:700}label{display:block;margin:.6rem 0}input:not([type=checkbox]),select{display:block;width:100%;font:inherit;border:1px solid var(--edge);border-radius:.3rem;padding:.4rem;background:#111a2b;color:var(--text);min-height:44px}button{font:inherit;font-weight:700;min-height:44px;padding:.5rem 1rem;background:#b4edff;color:#091b29;border:0;border-radius:.35rem;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}.muted{color:var(--muted)}#result article{border-top:1px solid var(--edge);padding:.5rem 0}#result{overflow-wrap:anywhere}
+</style></head><body>
+<nav aria-label="Sports Model Hub"><a href="index.html">Sports Model Hub</a><a href="nba.html">NBA dashboard</a></nav>
+<main><h1>NBA Odds Compare</h1><p class="muted">Compare prices you see at your sportsbooks. No account connection, no automatic wager, and nothing you enter is saved or transmitted.</p>
+<section aria-labelledby="scope-title"><h2 id="scope-title">Choose the same market</h2>
+<p id="feed" class="muted" role="status">Loading the published NBA forecast…</p>
+<form id="form">
+<label>Game<select id="game" required></select></label>
+<p id="benchmark" class="muted"></p>
+<div class="grid">
+<label>Phase<select id="phase"><option value="pregame">Pregame</option><option value="live">Live</option></select></label>
+<label>Segment<select id="segment"><option value="full">Full game</option><option value="h1">1st half</option><option value="h2">2nd half</option><option value="q1">1st quarter</option><option value="q2">2nd quarter</option><option value="q3">3rd quarter</option><option value="q4">4th quarter</option></select></label>
+<label>Market<select id="market"><option value="ml">Moneyline</option><option value="spread">Spread</option><option value="total">Total</option></select></label><label>Outcome<select id="side"></select></label>
+</div>
+<label id="state-label" hidden>Score, quarter and clock when you saw the live prices<input id="state" maxlength="90" placeholder="Example: AWAY 54, HOME 52, Q2 00:00"></label>
+<div class="grid"><fieldset><legend>Book 1</legend><label>Sportsbook<input id="book1" required maxlength="40" autocomplete="off"></label><label data-line>Line<input id="line1" type="number" step="any" inputmode="decimal"></label><label>American price<input id="price1" required type="number" step="1" inputmode="text" placeholder="-110"></label></fieldset>
+<fieldset><legend>Book 2 (optional)</legend><label>Sportsbook<input id="book2" maxlength="40" autocomplete="off"></label><label data-line>Line<input id="line2" type="number" step="any" inputmode="decimal"></label><label>American price<input id="price2" type="number" step="1" inputmode="text" placeholder="+105"></label></fieldset></div>
+<label><input type="checkbox" id="confirm" required> I’m looking at open quotes for the exact same outcome, segment and settlement rules, including overtime and ties where applicable.</label>
+<button id="submit" type="submit" disabled>Compare quotes</button>
+</form><div id="result" aria-live="polite"></div></section>
+<p class="muted">Automated NBA quotes here are historical benchmarks. Their retrieval timestamp does not verify when a sportsbook changed a price. The model has no live, quarter or half forecast.</p></main>
+<script src="odds-compare.js"></script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), O=globalThis.SportsOdds, result=el("result"), games=new Map();
+const fmt=v=>v==null?"unavailable":v>0?"+"+v:String(v);
+const point=v=>Math.round(v*10)/10;
+const pct=p=>(p*100).toFixed(1)+"%";
+const tz=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",dateStyle:"medium",timeStyle:"short"});
+const tip=g=>Date.parse(g?.date||g?.game_date_utc||"");
+const game=()=>games.get(el("game").value);
+let source={}, submitted=null;
+function node(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n;}
+function setSides(){
+ const g=game(), old=el("side").value;
+ const opts=el("market").value==="total"?[["over","Over"],["under","Under"]]:[["away",g?.away_team||"Away"],["home",g?.home_team||"Home"]];
+ el("side").replaceChildren(...opts.map(([v,n])=>new Option(n,v)));
+ if(opts.some(([v])=>v===old))el("side").value=old;
+}
+function sync(){
+ const g=game();setSides();
+ const live=el("phase").value==="live";el("state-label").hidden=!live;el("state").required=live;
+ document.querySelectorAll("[data-line]").forEach(x=>{x.hidden=el("market").value==="ml";x.querySelector("input").disabled=x.hidden});
+ const t=Date.parse(g?.market_updated_at||"");
+ const validLine=O.num(g?.market_home_spread), validTotal=O.num(g?.market_total), home=O.price(g?.market_home_moneyline), away=O.price(g?.market_away_moneyline);
+ el("benchmark").textContent=g?.market_bookmaker
+  ? g.market_bookmaker+" full-game benchmark (not a current offer): home spread "+fmt(validLine)+", total "+(validTotal??"unavailable")+", away/home moneyline "+fmt(away)+" / "+fmt(home)+". "+(Number.isFinite(t)?"Feed timestamp "+tz.format(t)+" CT; ":"")+"sportsbook quote time unverified."
+  : "Automated sportsbook benchmark unavailable for this game.";
+}
+function render(){
+ const s=submitted, now=Date.now();if(!s)return;
+ result.replaceChildren();
+ const passed=tip(s.g)<=now;
+ if(s.scope.phase==="pregame"&&passed||s.scope.phase==="live"&&!passed){node("p","Pass: the selected phase does not match scheduled tip. Verify game state in the sportsbook.",result);return;}
+ const quotes=s.quotes.filter(q=>O.gradeQuote(q,s.scope,now)==="Manually observed");
+ if(quotes.length!==s.quotes.length){node("p","Pass: quote expired or unavailable. Confirm the current number and price in the book and compare again.",result);return;}
+ if(quotes.length===2)node("p",O.compare(...quotes),result);
+ for(const q of quotes){
+  const a=node("article","",result);
+  node("strong",q.book+": "+(q.market==="ml"?"":(q.market==="spread"?fmt(q.line):q.line)+" at ")+fmt(q.price),a);
+  node("p","User-entered at "+tz.format(q.observedAt)+" CT"+(q.phase==="live"?" · "+q.gameState:"")+" · Break-even "+pct(O.breakEven(q.price))+" on decisions (excludes pushes).",a);
+  const m=O.modelCheck(source,s.g,q,now);
+  if(m.p!=null)node("p","Raw model win probability "+pct(m.p)+" · Model fair price "+fmt(m.fair)+".",a);
+  if(m.line!=null)node("p","Model point projection "+(q.market==="spread"?fmt(point(m.line)):point(m.line))+".",a);
+  node("p",m.label,a);
+ }
+}
+el("form").addEventListener("input",e=>{submitted=null;result.replaceChildren();if(e.target.id!=="confirm")el("confirm").checked=false;if(["game","phase","market"].includes(e.target.id))sync();});
+el("form").addEventListener("submit",e=>{
+ e.preventDefault();const g=game();if(!g)return;
+ const scope={game:String(g.game_id),phase:el("phase").value,segment:el("segment").value,market:el("market").value,side:el("side").value,rules:"manually confirmed equivalent"};
+ const now=Date.now();
+ const q=i=>({...scope,book:el("book"+i).value.trim(),price:O.price(el("price"+i).value),line:O.num(el("line"+i).value),gameState:el("state").value.trim(),observedAt:now});
+ const quotes=[q(1)]; if(["book2","price2",...(scope.market==="ml"?[]:["line2"])].some(k=>el(k).value.trim()))quotes.push(q(2));
+ if(quotes.some(x=>O.gradeQuote(x,scope,now)!=="Manually observed")){result.replaceChildren();node("p","Pass: enter a sportsbook, valid American price (−100 or lower, or +100 or higher), and a line for each spread or total.",result);return;}
+ submitted={g,scope,quotes};render();
+});
+setInterval(()=>{if(submitted&&submitted.quotes.some(q=>O.gradeQuote(q,submitted.scope,Date.now())==="Stale")){render();submitted=null;}else if(submitted&&submitted.scope.phase==="pregame"&&tip(submitted.g)<=Date.now()){render();submitted=null;}},3000);
+(async()=>{try{
+ const r=await fetch("nba-latest.json",{cache:"no-store"});if(!r.ok)throw Error(r.status);
+ source=await r.json();
+ for(const g of (source.games||[]))if(g.game_id&&Number.isFinite(tip(g))&&tip(g)>Date.now()-6*3600000&&tip(g)<Date.now()+3*86400000)games.set(String(g.game_id),g);
+ for(const [id,g] of games)el("game").append(new Option(g.away_team+" at "+g.home_team+" · "+tz.format(tip(g))+" CT",id));
+ el("submit").disabled=!games.size;
+ el("feed").textContent=games.size?"Published NBA slate • "+(source.target_date||"date unavailable"):"No current games in the published NBA feed. No comparison available.";
+ sync();
+}catch{el("feed").textContent="NBA feed unavailable. No comparison available.";}})();
+</script></body></html>
