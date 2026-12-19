@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-18T22:14:12.884176+00:00",
+  "generated_at_utc": "2026-12-19T05:30:13.187277+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 4,
+  "new_posts_seen": 0,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2133785317811618125",
+  "since_id_used": "2133976517482885256",
   "newest_id": "2133976517482885256",
   "accounts": {
     "@RufusPeabody": {
@@ -60,36 +60,7 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [
-    {
-      "post_id": "2133976517482885256",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-18T17:23:43.000Z",
-      "text": "@ColeSmith78 @49ersPolitics I think that\u2019s definitely part of the reason, but a much bigger part is the terrible run blocking, mediocre running backs, and terrible scheming and coaching.\n\nUntil the recent stretch of rain games, no play in football was more successful than a Joe Burrow drop back.",
-      "url": "https://x.com/wheatonbrando/status/2133976517482885256"
-    },
-    {
-      "post_id": "2133968779206164826",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-18T16:52:58.000Z",
-      "text": "@49ersPolitics Every single game he plays is a no run game no blocking no defense no coaching no best TE no best receiving back no best FB no best play caller game, how\u2019s he done in those??\n\nPeople act like he\u2019s not valuable because he has 2 or 3 good teammates.",
-      "url": "https://x.com/wheatonbrando/status/2133968779206164826"
-    },
-    {
-      "post_id": "2133966040451490276",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-18T16:42:05.000Z",
-      "text": "@49ersPolitics Purdy lost to the horrible Falcons, his worst game of the year, and he wasn\u2019t part of SF\u2019s most important win of the season.\n\nHas he had a single memorable play or moment all year? Or game even?\n\nNot sure you even need to mention him in the story of the season really.",
-      "url": "https://x.com/wheatonbrando/status/2133966040451490276"
-    },
-    {
-      "post_id": "2133939300517703851",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-18T14:55:50.000Z",
-      "text": "SET UP OVER 254.5\n\nGO!   We are betting OVER 254.5\n\nThis IS a play. https://t.co/GjEscpywMW",
-      "url": "https://x.com/FezzikSports/status/2133939300517703851"
-    }
-  ],
+  "candidate_posts": [],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
