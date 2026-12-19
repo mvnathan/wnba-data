@@ -81,11 +81,22 @@ class ShadowAuditTest(unittest.TestCase):
                        {"key":"totals","outcomes":[{"name":"Over","point":221.5,"price":-111},{"name":"Under","point":221.5,"price":-109}]}]
         }]}]
         g=parse_market(payload,"Home","Away")
-        self.assertEqual((g["market_home_moneyline"],g["market_away_moneyline"]),(-130,120))
+        legacy= {"market_bookmaker":"Mockbook","market_updated_at":"2026-12-02T20:00:00+00:00",
+                 "market_home_moneyline":-130,"market_away_moneyline":120,
+                 "market_home_spread":-2.5,"market_away_spread":2.5,"market_total":221.5}
+        self.assertEqual({k:g[k] for k in legacy},legacy)
         self.assertEqual((g["market_home_spread_price"],g["market_away_spread_price"]),(-106,-114))
         self.assertEqual((g["market_over_total_price"],g["market_under_total_price"]),(-111,-109))
         self.assertEqual(g["market_observed_at"],g["market_updated_at"])
         self.assertEqual(g["market_observed_at_kind"],"feed_fetch")
+        self.assertNotIn("market_bookmaker_quote_at",g)
+        self.assertEqual(parse_market(payload,"Different","Away"),{})
+        del payload[0]["bookmakers"][0]["last_update"]
+        del payload[0]["bookmakers"][0]["markets"][2]["outcomes"][0]["price"]
+        incomplete=parse_market(payload,"Home","Away")
+        self.assertIsNone(incomplete["market_observed_at"])
+        self.assertIsNone(incomplete["market_observed_at_kind"])
+        self.assertIsNone(incomplete["market_over_total_price"])
 
 if __name__ == "__main__":
     unittest.main()
