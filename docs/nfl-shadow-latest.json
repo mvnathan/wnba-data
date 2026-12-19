@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T23:52:29.380137+00:00",
+  "generated_at_utc": "2026-12-19T05:41:47.447920+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 15,
-    "games_changed_by_availability": 1,
-    "games_changed_by_combined": 1,
-    "availability_x_signals_available": 3,
+    "games_changed_by_availability": 0,
+    "games_changed_by_combined": 0,
+    "availability_x_signals_available": 1,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -174,40 +174,26 @@
       },
       "availability_shadow": {
         "predicted_home_points": 25.3,
-        "predicted_away_points": 18.18,
-        "predicted_margin": 7.12,
-        "predicted_total": 43.48,
-        "home_win_probability": 0.7276,
-        "away_win_probability": 0.2724,
+        "predicted_away_points": 19.4,
+        "predicted_margin": 5.9,
+        "predicted_total": 44.7,
+        "home_win_probability": 0.6854,
+        "away_win_probability": 0.3146,
         "predicted_winner": "Green Bay Packers",
-        "availability_margin_delta": 1.22,
-        "availability_total_delta": -1.22,
-        "signals_applied": [
-          {
-            "team": "MIA",
-            "player": "Malik Willis",
-            "position": "QB",
-            "status": "questionable",
-            "confidence": 0.6046,
-            "base_points": 4.5,
-            "point_impact": 1.224,
-            "source": "@AdamSchefter",
-            "published_at_utc": "2026-12-18T21:59:43.000Z",
-            "url": "https://x.com/AdamSchefter/status/2134045973035000188",
-            "text": "Dolphins are listing QB Malik Willis (groin) as questionable for Sunday\u2019s game in Green Bay against his former Packers team. https://t.co/LrbLhCJirX"
-          }
-        ]
+        "availability_margin_delta": 0.0,
+        "availability_total_delta": 0.0,
+        "signals_applied": []
       },
       "combined_shadow": {
         "predicted_home_points": 25.3,
-        "predicted_away_points": 18.18,
-        "predicted_margin": 7.12,
-        "predicted_total": 43.48,
-        "home_win_probability": 0.7276,
-        "away_win_probability": 0.2724,
+        "predicted_away_points": 19.4,
+        "predicted_margin": 5.9,
+        "predicted_total": 44.7,
+        "home_win_probability": 0.6854,
+        "away_win_probability": 0.3146,
         "predicted_winner": "Green Bay Packers",
-        "combined_margin_delta_vs_production": 1.22,
-        "combined_total_delta_vs_production": -1.22,
+        "combined_margin_delta_vs_production": 0.0,
+        "combined_total_delta_vs_production": 0.0,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
