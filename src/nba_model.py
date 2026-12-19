@@ -341,7 +341,11 @@ def parse_market(events:list[dict[str,Any]],home:str,away:str)->dict[str,Any]:
     def norm(x):return "".join(c.lower() for c in str(x or "") if c.isalnum())
     for ev in events:
         if norm(ev.get("home_team"))!=norm(home) or norm(ev.get("away_team"))!=norm(away):continue
-        b=(ev.get("bookmakers") or [{}])[0];out={"market_bookmaker":b.get("title"),"market_updated_at":b.get("last_update")}
+        b=(ev.get("bookmakers") or [{}])[0]
+        # The adapters set last_update at retrieval; it is not a bookmaker timestamp.
+        observed=b.get("last_update")
+        out={"market_bookmaker":b.get("title"),"market_updated_at":observed,
+             "market_observed_at":observed,"market_observed_at_kind":"feed_fetch" if observed else None}
         for m in b.get("markets") or []:
             if m.get("key")=="h2h":
                 for x in m.get("outcomes") or []:
@@ -349,11 +353,21 @@ def parse_market(events:list[dict[str,Any]],home:str,away:str)->dict[str,Any]:
                     elif norm(x.get("name"))==norm(away):out["market_away_moneyline"]=x.get("price")
             elif m.get("key")=="spreads":
                 for x in m.get("outcomes") or []:
-                    if norm(x.get("name"))==norm(home):out["market_home_spread"]=x.get("point")
-                    elif norm(x.get("name"))==norm(away):out["market_away_spread"]=x.get("point")
+                    if norm(x.get("name"))==norm(home):
+                        out["market_home_spread"]=x.get("point")
+                        out["market_home_spread_price"]=x.get("price")
+                    elif norm(x.get("name"))==norm(away):
+                        out["market_away_spread"]=x.get("point")
+                        out["market_away_spread_price"]=x.get("price")
             elif m.get("key")=="totals":
                 for x in m.get("outcomes") or []:
-                    if str(x.get("name")).lower()=="over":out["market_total"]=x.get("point")
+                    side=str(x.get("name")).lower()
+                    if side=="over":
+                        out["market_total"]=x.get("point")
+                        out["market_over_total_price"]=x.get("price")
+                    elif side=="under":
+                        out["market_under_total"]=x.get("point")
+                        out["market_under_total_price"]=x.get("price")
         return out
     return {}
 
