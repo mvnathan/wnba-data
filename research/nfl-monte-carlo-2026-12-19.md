@@ -20,3 +20,17 @@ The one candidate draws paired margin and total residuals with replacement from 
 Paired week-block 95% intervals for simulation minus direct baseline: Brier [-.00360, +.00350]; log loss [-.00751, +.00747]. Nominal 80% margin and total intervals covered 78.5% and 76.1% respectively, with average widths 35.3 and 33.4 points. In the 2025 stability check, winner accuracy actually fell from 63.1% to 60.5%; Brier and log loss were practically unchanged. Early-season archived game rows provide actual QB names but cannot independently prove issue-time availability. A QB-hidden sensitivity (and weeks 5+ subgroup, where this input is unused) does not change the conclusion. There is no demonstrated improvement to justify forecast changes or market claims. Keep the approach in shadow and prioritize prospective logging of source/observed timestamps, frozen pre-kick model and exact both-sided quote, and schedule-aware data freshness, before retesting calibration.
 
 The older 577-game comparison report is a different evaluation window; it only includes 33 2026 games and does not describe season-to-date performance.
+
+## Stronger check: actual issued forecasts, separate matched cohort
+
+Using 67 immutable Git commits (through December 19 18:15 UTC), take the earliest available archived production v2 projection whose generation **and** publication both precede kickoff. Of 209 season-to-date finals, 172 had eligible archived forecasts from September 27 through December 17. The matched no-vig market and direct model each selected 116 of 171 non-ties correctly, but market Brier was .20474 vs model .21951. Market log loss .59508 vs .62985. These historical archive quotes do not have a verified source quote timestamp. Earliest archive is not proof of earliest-ever forecast.
+
+Run `PYTHONPATH=. python scripts/research_nfl_issued_replay.py`. To replay on actual published forecasts with an archive-only pool, first warm up to 30 earlier-week outcomes. A prior residual is eligible only if at least 24h after its archived kickoff and **before the focal issuance**; one cannot make a same-week residual eligible. This yields 141 matched finals October 8–December 17, 140 non-ties for win metrics. The forecast and the market are evaluated on the exact same matched games.
+
+| Method (matched actual issued forecasts) | Correct winners | Brier | Log loss | Margin MAE | Total MAE |
+|---|---:|---:|---:|---:|---:|
+| Direct archived forecast | 95/140 (67.9%) | .22245 | .63624 | 10.41 | 10.86 |
+| Same forecast + paired residual draws | 82/140 (58.6%) | .22869 | .64882 | 10.58 | 10.78 |
+| Historical archived no-vig market | 99/140 (70.7%) | .19864 | .58259 | 9.33 | 10.54 |
+
+Exact empirical probability gives 83/140 and Brier .22867. The paired week-block intervals for change versus direct are [-.00698,+.02104] (Brier) and [-.01550,+.04358] (log loss). Nominal 80% intervals cover just 68.8% of margins and 75.9% of totals; this short archive-only residual pool is not adequate for calibrated interval display. The actual issued replay does not confirm the small favorable differences in the broader reconstruction. Do not promote the candidate, and favor prospectively frozen roll-forward evaluation.
