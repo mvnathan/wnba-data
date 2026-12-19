@@ -75,6 +75,17 @@ class BenchmarkTests(TestCase):
         odds["moneyline"]["home"]["close"]["odds"]="-70"
         self.assertIsNone(read(x))
 
+    def test_malformed_nested_payloads_fail_closed(self):
+        for bad in [17, {"events":23}, {"events":[20,False]}, {"events":[{"id":"x","status":1}]}]:
+            self.assertIsNone(read(bad))
+        for k in ("competitors","odds"):
+            x=fixture()
+            x["events"][0]["competitions"][0][k]=17
+            self.assertIsNone(read(x))
+        x=fixture()
+        x["events"][0]["competitions"]=23
+        self.assertIsNone(read(x))
+    
     @patch.object(generator, "predict_hybrid_context_row")
     @patch.object(generator, "fetch_nfl_scoreboard")
     @patch.object(generator, "fetch_sbr_draftkings")
