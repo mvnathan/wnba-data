@@ -1,0 +1,43 @@
+/* Show every sports destination on a phone, without a swipe. */
+@media (max-width: 760px) {
+  .sports-hub-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 4px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow: visible;
+  }
+  .sports-hub-nav a {
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 44px;
+    padding: 4px 2px;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.15;
+  }
+  .sports-hub-nav a:focus-visible {
+    outline: 2px solid #89c1ff;
+    outline-offset: 1px;
+  }
+  .sports-hub-home {
+    margin-inline: 0;
+    padding-left: max(10px, env(safe-area-inset-left));
+    padding-right: max(10px, env(safe-area-inset-right));
+  }
+  .sports-hub-home .bar {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) max-content;
+    gap: 5px 8px;
+  }
+  .sports-hub-home .hub-brand-nav { display: contents; }
+  .sports-hub-home .hub-brand-nav > .brand { grid-area: 1 / 1; }
+  .sports-hub-home .sports-hub-nav { grid-area: 2 / 1 / 3 / -1; padding: 0; }
+  .sports-hub-home #dateChip { grid-area: 1 / 2; margin: 0; }
+}
