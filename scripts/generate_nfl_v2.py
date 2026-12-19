@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 from src.nfl_v2_core import predict_hybrid_context_row
+from src.nfl_espn_benchmark import fetch_nfl_scoreboard, find_scheduled_benchmark
 from src.sbr_market_odds import fetch_sbr_draftkings
 
 CHICAGO=ZoneInfo("America/Chicago")
@@ -88,12 +89,33 @@ def build():
         try: rows.extend(fetch_sbr_draftkings("nfl",ds,week=week))
         except Exception as exc: print("market",exc)
     markets=_market_lookup(rows)
+    scoreboard_cache={}
     games=[]
     for _,row in slate.iterrows():
         pred,strategy,competitive_context=predict_hybrid_context_row(df,row)
         ha,aa=str(row.home_team),str(row.away_team);hn,an=TEAM_NAMES.get(ha,ha),TEAM_NAMES.get(aa,aa)
         start=_dt(row).isoformat().replace("+00:00","Z")
         market=_extract(_closest(markets.get((hn.lower(),an.lower())),start))
+        # Supplemental read-only benchmark; does not populate market, edge or
+        # opportunity rankings. Only attempt when the primary source is absent.
+        fallback=None
+        kickoff=_dt(row)
+        day=kickoff.astimezone(CHICAGO).date()
+        if (not market["market_bookmaker"] and kickoff > now
+                and 0 <= (day-now.date()).days <= 3):
+            local_date=day.isoformat()
+            if local_date not in scoreboard_cache:
+                try:
+                    scoreboard_cache[local_date]=fetch_nfl_scoreboard(local_date)
+                except Exception as exc:
+                    print("Supplemental NFL market scoreboard unavailable",local_date,type(exc).__name__)
+                    scoreboard_cache[local_date]=None
+            if scoreboard_cache[local_date] is not None:
+                payload,retrieved=scoreboard_cache[local_date]
+                try:
+                    fallback=find_scheduled_benchmark(payload,retrieved,local_date,hn,an,start)
+                except (AttributeError, TypeError, ValueError) as exc:
+                    print("Supplemental NFL market benchmark malformed",local_date,type(exc).__name__)
         spread_edge=pred["margin"]+float(market["market_home_spread"]) if market.get("market_home_spread") is not None else None
         total_edge=pred["total"]-float(market["market_total"]) if market.get("market_total") is not None else None
         games.append({
@@ -110,10 +132,11 @@ def build():
             "v2_features":{"early_season_multi_season_form":True,"rest":"early_season_enhanced" in strategy,"qb_continuity":"early_season_enhanced" in strategy,"divisional_margin_shrink":"early_season_enhanced" in strategy,"neutral_site_hfa":True,"late_season_postseason_context":True},
             "competitive_context":competitive_context,
             **market,
+            **({"market_benchmark_fallback":fallback} if fallback else {}),
             "model_market_spread_edge":round(spread_edge,2) if spread_edge is not None else None,
             "model_market_total_edge":round(total_edge,2) if total_edge is not None else None,
         })
-    return {"generated_at_utc":datetime.now(timezone.utc).isoformat(),"target_date":now.date().isoformat(),"season":season,"week":week,"model_version":"nfl-v2-candidate","model_status":"candidate_not_promoted","market_used_in_prediction":False,"market_event_count":sum(1 for g in games if g["market_bookmaker"]),"games":games}
+    return {"generated_at_utc":datetime.now(timezone.utc).isoformat(),"target_date":now.date().isoformat(),"season":season,"week":week,"model_version":"nfl-v2-candidate","model_status":"candidate_not_promoted","market_used_in_prediction":False,"market_event_count":sum(1 for g in games if g["market_bookmaker"]),"market_benchmark_fallback_count":sum(1 for g in games if g.get("market_benchmark_fallback")),"games":games}
 
 
 def main():
