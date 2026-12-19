@@ -1,0 +1,576 @@
+{
+  "source": "https://raw.githubusercontent.com/nflverse/nfldata/8227b1b1b2becd8314cfa127b93849a9c2b76d00/data/games.csv",
+  "sha256": "b0f1435c8d6000c98a748e50632da854da3ab9441a53d87d4a6a61d362f9b969",
+  "seed": 20261219,
+  "draws": 20000,
+  "primary_2026": {
+    "n_score": 209,
+    "ties": 1,
+    "first_date": "2026-09-09",
+    "last_date": "2026-12-17",
+    "residual_pool": [
+      544,
+      752
+    ],
+    "legacy_v1": {
+      "n": 208,
+      "correct": 136,
+      "accuracy": 0.6538461538461539,
+      "brier": 0.23024226158269392,
+      "log_loss": 0.6521988347578704,
+      "m_mae": 10.194289111472363,
+      "t_mae": 11.625411647945802
+    },
+    "production": {
+      "direct": {
+        "n": 208,
+        "correct": 137,
+        "accuracy": 0.6586538461538461,
+        "brier": 0.22366940942112953,
+        "log_loss": 0.6384662844705621,
+        "m_mae": 9.96651103317224,
+        "t_mae": 11.33356589362363
+      },
+      "monte_carlo": {
+        "n": 208,
+        "correct": 139,
+        "accuracy": 0.6682692307692307,
+        "brier": 0.22320091810096157,
+        "log_loss": 0.6375462565475392,
+        "m_mae": 9.97810341568066,
+        "t_mae": 11.32973812482095
+      },
+      "exact_empirical_win": {
+        "n": 208,
+        "correct": 139,
+        "accuracy": 0.6682692307692307,
+        "brier": 0.22326904235070838,
+        "log_loss": 0.6376559023445427
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.0035950216393894332,
+          0.003495804965135277
+        ],
+        "log_loss_diff": [
+          -0.00751350851809047,
+          0.007466633005485882
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.00942971506105833,
+      "intervals": {
+        "m50": {
+          "coverage": 0.5311004784688995,
+          "average_width": 15.380476486984666
+        },
+        "m80": {
+          "coverage": 0.784688995215311,
+          "average_width": 35.31518650129095
+        },
+        "m95": {
+          "coverage": 0.9617224880382775,
+          "average_width": 52.162261510940375
+        },
+        "t50": {
+          "coverage": 0.46411483253588515,
+          "average_width": 17.813412011669964
+        },
+        "t80": {
+          "coverage": 0.7607655502392344,
+          "average_width": 33.398311319672935
+        },
+        "t95": {
+          "coverage": 0.9473684210526315,
+          "average_width": 53.422732424495614
+        }
+      }
+    },
+    "qb_hidden_sensitivity": {
+      "direct": {
+        "n": 208,
+        "correct": 138,
+        "accuracy": 0.6634615384615384,
+        "brier": 0.22450899204137173,
+        "log_loss": 0.6402616778727761,
+        "m_mae": 9.976160323647848,
+        "t_mae": 11.35197018742924
+      },
+      "monte_carlo": {
+        "n": 208,
+        "correct": 139,
+        "accuracy": 0.6682692307692307,
+        "brier": 0.22428394365384613,
+        "log_loss": 0.6398858404922243,
+        "m_mae": 9.978191128054172,
+        "t_mae": 11.347516617959062
+      },
+      "exact_empirical_win": {
+        "n": 208,
+        "correct": 140,
+        "accuracy": 0.6730769230769231,
+        "brier": 0.22434993221559046,
+        "log_loss": 0.6399916227505661
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.003330432021459525,
+          0.00359156876157574
+        ],
+        "log_loss_diff": [
+          -0.006972506933205055,
+          0.007765735580797893
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.00942971506105833,
+      "intervals": {
+        "m50": {
+          "coverage": 0.5263157894736842,
+          "average_width": 15.348353464008735
+        },
+        "m80": {
+          "coverage": 0.7894736842105263,
+          "average_width": 35.27977880610307
+        },
+        "m95": {
+          "coverage": 0.9617224880382775,
+          "average_width": 52.0241367459028
+        },
+        "t50": {
+          "coverage": 0.46411483253588515,
+          "average_width": 17.84225034873591
+        },
+        "t80": {
+          "coverage": 0.7607655502392344,
+          "average_width": 33.54538512945033
+        },
+        "t95": {
+          "coverage": 0.9473684210526315,
+          "average_width": 53.42236409715412
+        }
+      }
+    },
+    "market_matched": {
+      "n_score": 209,
+      "source": "Historical nflverse paired moneylines/lines: quote timestamp unavailable",
+      "no_vig_market": {
+        "n": 208,
+        "correct": 140,
+        "accuracy": 0.6730769230769231,
+        "brier": 0.20825027661138953,
+        "log_loss": 0.6038844461750391,
+        "m_mae": 9.373205741626794,
+        "t_mae": 10.576555023923445
+      },
+      "production": {
+        "n": 208,
+        "correct": 137,
+        "accuracy": 0.6586538461538461,
+        "brier": 0.22366940942112953,
+        "log_loss": 0.6384662844705621,
+        "m_mae": 9.96651103317224,
+        "t_mae": 11.33356589362363
+      },
+      "monte_carlo": {
+        "n": 208,
+        "correct": 139,
+        "accuracy": 0.6682692307692307,
+        "brier": 0.22320091810096157,
+        "log_loss": 0.6375462565475392,
+        "m_mae": 9.97810341568066,
+        "t_mae": 11.32973812482095
+      },
+      "production_ats": {
+        "win": 96,
+        "loss": 106,
+        "push": 7,
+        "no_edge": 0
+      },
+      "production_totals": {
+        "win": 97,
+        "loss": 112,
+        "push": 0,
+        "no_edge": 0
+      }
+    }
+  },
+  "prior_2025": {
+    "n_score": 272,
+    "ties": 1,
+    "first_date": "2025-09-04",
+    "last_date": "2026-01-04",
+    "residual_pool": [
+      272,
+      528
+    ],
+    "legacy_v1": {
+      "n": 271,
+      "correct": 160,
+      "accuracy": 0.5904059040590406,
+      "brier": 0.23294149697119887,
+      "log_loss": 0.6567760270161135,
+      "m_mae": 10.521079953094812,
+      "t_mae": 10.833665604905564
+    },
+    "production": {
+      "direct": {
+        "n": 271,
+        "correct": 171,
+        "accuracy": 0.6309963099630996,
+        "brier": 0.22598275987004043,
+        "log_loss": 0.6420663642037114,
+        "m_mae": 10.298710225721145,
+        "t_mae": 10.762683498042403
+      },
+      "monte_carlo": {
+        "n": 271,
+        "correct": 164,
+        "accuracy": 0.6051660516605166,
+        "brier": 0.22617794430811808,
+        "log_loss": 0.6422753290243236,
+        "m_mae": 10.319333276455389,
+        "t_mae": 10.811242268337637
+      },
+      "exact_empirical_win": {
+        "n": 271,
+        "correct": 163,
+        "accuracy": 0.6014760147601476,
+        "brier": 0.22599622279741052,
+        "log_loss": 0.6419036815408363
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.0009372732915167055,
+          0.0013711395892623756
+        ],
+        "log_loss_diff": [
+          -0.0022377964045512647,
+          0.002817461605564198
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.013040625000000028,
+      "intervals": {
+        "m50": {
+          "coverage": 0.47058823529411764,
+          "average_width": 15.357798706648229
+        },
+        "m80": {
+          "coverage": 0.7941176470588235,
+          "average_width": 34.64038926873994
+        },
+        "m95": {
+          "coverage": 0.9595588235294118,
+          "average_width": 54.33468215450109
+        },
+        "t50": {
+          "coverage": 0.4522058823529412,
+          "average_width": 16.99189991102931
+        },
+        "t80": {
+          "coverage": 0.7426470588235294,
+          "average_width": 31.79476033405311
+        },
+        "t95": {
+          "coverage": 0.9448529411764706,
+          "average_width": 53.832401919577265
+        }
+      }
+    },
+    "qb_hidden_sensitivity": {
+      "direct": {
+        "n": 271,
+        "correct": 171,
+        "accuracy": 0.6309963099630996,
+        "brier": 0.22590264568852672,
+        "log_loss": 0.6419673237896879,
+        "m_mae": 10.293177797684072,
+        "t_mae": 10.761490895780693
+      },
+      "monte_carlo": {
+        "n": 271,
+        "correct": 166,
+        "accuracy": 0.6125461254612546,
+        "brier": 0.22624874769372694,
+        "log_loss": 0.6425047538984295,
+        "m_mae": 10.318782501601744,
+        "t_mae": 10.80369112381705
+      },
+      "exact_empirical_win": {
+        "n": 271,
+        "correct": 165,
+        "accuracy": 0.6088560885608856,
+        "brier": 0.22601213489711283,
+        "log_loss": 0.642013579911682
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.0008818765069950895,
+          0.001613037681684606
+        ],
+        "log_loss_diff": [
+          -0.0021434533336772903,
+          0.0033686556357422587
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.012396874999999974,
+      "intervals": {
+        "m50": {
+          "coverage": 0.46691176470588236,
+          "average_width": 15.310257806750743
+        },
+        "m80": {
+          "coverage": 0.7904411764705882,
+          "average_width": 34.463686480819945
+        },
+        "m95": {
+          "coverage": 0.9595588235294118,
+          "average_width": 54.34637365634807
+        },
+        "t50": {
+          "coverage": 0.4522058823529412,
+          "average_width": 17.029711746319908
+        },
+        "t80": {
+          "coverage": 0.7389705882352942,
+          "average_width": 31.992573253205673
+        },
+        "t95": {
+          "coverage": 0.9448529411764706,
+          "average_width": 53.83926301792285
+        }
+      }
+    },
+    "market_matched": {
+      "n_score": 272,
+      "source": "Historical nflverse paired moneylines/lines: quote timestamp unavailable",
+      "no_vig_market": {
+        "n": 271,
+        "correct": 177,
+        "accuracy": 0.6531365313653137,
+        "brier": 0.21213896835079202,
+        "log_loss": 0.6093832198972614,
+        "m_mae": 9.722426470588236,
+        "t_mae": 10.393382352941176
+      },
+      "production": {
+        "n": 271,
+        "correct": 171,
+        "accuracy": 0.6309963099630996,
+        "brier": 0.22598275987004043,
+        "log_loss": 0.6420663642037114,
+        "m_mae": 10.298710225721145,
+        "t_mae": 10.762683498042403
+      },
+      "monte_carlo": {
+        "n": 271,
+        "correct": 164,
+        "accuracy": 0.6051660516605166,
+        "brier": 0.22617794430811808,
+        "log_loss": 0.6422753290243236,
+        "m_mae": 10.319333276455389,
+        "t_mae": 10.811242268337637
+      },
+      "production_ats": {
+        "win": 135,
+        "loss": 136,
+        "push": 1,
+        "no_edge": 0
+      },
+      "production_totals": {
+        "win": 132,
+        "loss": 140,
+        "push": 0,
+        "no_edge": 0
+      }
+    }
+  },
+  "weeks_5_plus_2026": {
+    "n_score": 145,
+    "ties": 1,
+    "first_date": "2026-10-08",
+    "last_date": "2026-12-17",
+    "residual_pool": [
+      608,
+      752
+    ],
+    "legacy_v1": {
+      "n": 144,
+      "correct": 100,
+      "accuracy": 0.6944444444444444,
+      "brier": 0.22424589550981278,
+      "log_loss": 0.6400028457975261,
+      "m_mae": 10.28345366434194,
+      "t_mae": 11.132124300294219
+    },
+    "production": {
+      "direct": {
+        "n": 144,
+        "correct": 97,
+        "accuracy": 0.6736111111111112,
+        "brier": 0.224203978571758,
+        "log_loss": 0.6399053737016368,
+        "m_mae": 10.26001376944711,
+        "t_mae": 11.132124300294219
+      },
+      "monte_carlo": {
+        "n": 144,
+        "correct": 99,
+        "accuracy": 0.6875,
+        "brier": 0.22399925326388892,
+        "log_loss": 0.6395311845518079,
+        "m_mae": 10.276626217821212,
+        "t_mae": 11.124241350843599
+      },
+      "exact_empirical_win": {
+        "n": 144,
+        "correct": 99,
+        "accuracy": 0.6875,
+        "brier": 0.22406058945549365,
+        "log_loss": 0.6396046337917581
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.004721072241068797,
+          0.005333888530587659
+        ],
+        "log_loss_diff": [
+          -0.009955141259419799,
+          0.01139155408368943
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.00942971506105833,
+      "intervals": {
+        "m50": {
+          "coverage": 0.5103448275862069,
+          "average_width": 15.117154912150705
+        },
+        "m80": {
+          "coverage": 0.7724137931034483,
+          "average_width": 35.26198592953126
+        },
+        "m95": {
+          "coverage": 0.9586206896551724,
+          "average_width": 52.10654649269495
+        },
+        "t50": {
+          "coverage": 0.4827586206896552,
+          "average_width": 18.046318712574013
+        },
+        "t80": {
+          "coverage": 0.7586206896551724,
+          "average_width": 33.40348440538366
+        },
+        "t95": {
+          "coverage": 0.9448275862068966,
+          "average_width": 53.03473860619602
+        }
+      }
+    },
+    "qb_hidden_sensitivity": {
+      "direct": {
+        "n": 144,
+        "correct": 97,
+        "accuracy": 0.6736111111111112,
+        "brier": 0.224203978571758,
+        "log_loss": 0.6399053737016368,
+        "m_mae": 10.26001376944711,
+        "t_mae": 11.132124300294219
+      },
+      "monte_carlo": {
+        "n": 144,
+        "correct": 98,
+        "accuracy": 0.6805555555555556,
+        "brier": 0.22416065859374998,
+        "log_loss": 0.6398776664232503,
+        "m_mae": 10.265156262463778,
+        "t_mae": 11.120753398656042
+      },
+      "exact_empirical_win": {
+        "n": 144,
+        "correct": 98,
+        "accuracy": 0.6805555555555556,
+        "brier": 0.2242488300439986,
+        "log_loss": 0.6400088155409556
+      },
+      "mc_paired_week_ci95": {
+        "brier_diff": [
+          -0.004515246881894733,
+          0.005411941055590692
+        ],
+        "log_loss_diff": [
+          -0.009555691535447287,
+          0.01157196561834038
+        ]
+      },
+      "max_absolute_mc_vs_exact_p": 0.00942971506105833,
+      "intervals": {
+        "m50": {
+          "coverage": 0.5103448275862069,
+          "average_width": 15.09952860964748
+        },
+        "m80": {
+          "coverage": 0.7724137931034483,
+          "average_width": 35.231816098017276
+        },
+        "m95": {
+          "coverage": 0.9586206896551724,
+          "average_width": 51.98952281658661
+        },
+        "t50": {
+          "coverage": 0.4827586206896552,
+          "average_width": 18.058124859038276
+        },
+        "t80": {
+          "coverage": 0.7586206896551724,
+          "average_width": 33.548186711745466
+        },
+        "t95": {
+          "coverage": 0.9448275862068966,
+          "average_width": 53.036282941171386
+        }
+      }
+    },
+    "market_matched": {
+      "n_score": 145,
+      "source": "Historical nflverse paired moneylines/lines: quote timestamp unavailable",
+      "no_vig_market": {
+        "n": 144,
+        "correct": 99,
+        "accuracy": 0.6875,
+        "brier": 0.1988557828492992,
+        "log_loss": 0.5829966755962906,
+        "m_mae": 9.258620689655173,
+        "t_mae": 10.506896551724138
+      },
+      "production": {
+        "n": 144,
+        "correct": 97,
+        "accuracy": 0.6736111111111112,
+        "brier": 0.224203978571758,
+        "log_loss": 0.6399053737016368,
+        "m_mae": 10.26001376944711,
+        "t_mae": 11.132124300294219
+      },
+      "monte_carlo": {
+        "n": 144,
+        "correct": 99,
+        "accuracy": 0.6875,
+        "brier": 0.22399925326388892,
+        "log_loss": 0.6395311845518079,
+        "m_mae": 10.276626217821212,
+        "t_mae": 11.124241350843599
+      },
+      "production_ats": {
+        "win": 61,
+        "loss": 82,
+        "push": 2,
+        "no_edge": 0
+      },
+      "production_totals": {
+        "win": 74,
+        "loss": 71,
+        "push": 0,
+        "no_edge": 0
+      }
+    }
+  }
+}
