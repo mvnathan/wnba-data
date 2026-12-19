@@ -16,7 +16,7 @@ import pandas as pd
 from scripts.backtest_nfl_models import v1_predict
 from src.nfl_v2_core import predict_hybrid_context_row
 
-DATA_URL = "https://raw.githubusercontent.com/nflverse/nfldata/fb2d272bcb0f73d9530dcc18b9c4cc3ff98fab30/data/games.csv"
+DATA_URL = "https://raw.githubusercontent.com/nflverse/nfldata/8227b1b1b2becd8314cfa127b93849a9c2b76d00/data/games.csv"
 DATA_HASH = "b0f1435c8d6000c98a748e50632da854da3ab9441a53d87d4a6a61d362f9b969"
 SEED = 20261219
 DRAWS = 20000
