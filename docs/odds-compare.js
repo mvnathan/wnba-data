@@ -32,7 +32,9 @@ function compare(a,b){
 function modelCheck(payload,g,q,now){
  const tip=epoch(g.date||g.game_date_utc), issued=epoch(payload.generated_at_utc);
  if(q.phase!=="pregame"||q.segment!=="full")return {label:"Pass on a model call: no matching live or period forecast."};
+ if(g.manual===true)return {label:"Manual matchup: prices only. No model forecast."};
  if(q.game!==String(g.game_id)||g.decision_eligible===false||String(g.status||"").toLowerCase()!=="scheduled"||!Number.isFinite(issued)||!Number.isFinite(tip)||tip<=now||issued>now||issued>=tip)return {label:"Pass: no eligible pre-tip forecast."};
+ if(now-issued>8*3600000)return {label:"Pass: forecast is more than 8 hours old."};
  if(q.market==="ml"){
   const p=prob(q.side==="home"?g.home_win_probability:g.away_win_probability), BE=breakEven(q.price);
   if(p===null||BE===null)return {label:"Pass: win probability or price unavailable."};
