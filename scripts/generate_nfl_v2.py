@@ -112,7 +112,10 @@ def build():
                     scoreboard_cache[local_date]=None
             if scoreboard_cache[local_date] is not None:
                 payload,retrieved=scoreboard_cache[local_date]
-                fallback=find_scheduled_benchmark(payload,retrieved,local_date,hn,an,start)
+                try:
+                    fallback=find_scheduled_benchmark(payload,retrieved,local_date,hn,an,start)
+                except (AttributeError, TypeError, ValueError) as exc:
+                    print("Supplemental NFL market benchmark malformed",local_date,type(exc).__name__)
         spread_edge=pred["margin"]+float(market["market_home_spread"]) if market.get("market_home_spread") is not None else None
         total_edge=pred["total"]-float(market["market_total"]) if market.get("market_total") is not None else None
         games.append({
