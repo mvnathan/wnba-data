@@ -62,6 +62,10 @@ def _dict(value):
     return value if isinstance(value, dict) else {}
 
 
+def _list(value):
+    return value if isinstance(value, list) else []
+
+
 def _closed(odds, market, side):
     return _dict(_dict(_dict(odds.get(market)).get(side)).get("close"))
 
@@ -94,12 +98,12 @@ def _sportsbook_quotes(odds):
 def find_scheduled_benchmark(payload, retrieved_at, local_date, home, away, kickoff):
     """Require one exact scheduled home/away/date/kickoff match and explicit DK."""
     tip = _instant(kickoff)
-    if (tip is None or retrieved_at.tzinfo is None or not retrieved_at < tip
+    if (tip is None or not isinstance(retrieved_at, datetime) or retrieved_at.tzinfo is None or not retrieved_at < tip
             or tip.astimezone(CHICAGO).date().isoformat() != local_date):
         return None
 
     matches = []
-    for event in _dict(payload).get("events") or []:
+    for event in _list(_dict(payload).get("events")):
         event = _dict(event)
         state = _dict(_dict(event.get("status")).get("type"))
         if (
@@ -108,13 +112,13 @@ def find_scheduled_benchmark(payload, retrieved_at, local_date, home, away, kick
             or _instant(event.get("date")) != tip
         ):
             continue
-        for competition in event.get("competitions") or []:
+        for competition in _list(event.get("competitions")):
             comp = _dict(competition)
             if comp.get("date") and _instant(comp["date"]) != tip:
                 continue
             teams = {
                 r.get("homeAway"): _name(_dict(r.get("team")).get("displayName"))
-                for v in comp.get("competitors") or [] if (r := _dict(v))
+                for v in _list(comp.get("competitors")) if (r := _dict(v))
             }
             if (teams.get("home"), teams.get("away")) != (_name(home), _name(away)):
                 continue
@@ -123,7 +127,7 @@ def find_scheduled_benchmark(payload, retrieved_at, local_date, home, away, kick
         return None
     event, comp = matches[0]
     candidates = []
-    for odd in comp.get("odds") or []:
+    for odd in _list(comp.get("odds")):
         odd = _dict(odd)
         provider = _dict(odd.get("provider"))
         names = {_name(provider.get(key)) for key in ("name", "displayName")}
