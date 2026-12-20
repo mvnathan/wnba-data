@@ -1,6 +1,7 @@
 import liveApp from "./index.js";
 import { buildAlerts, enrichTennisMarkets } from "./alerts.js";
 import { createVapidKeys, sendWebPush } from "./push.js";
+import { nflMarketEligible, overlayNflMarkets, readNflMarketSnapshot } from "./nfl_markets.js";
 
 const STATIC_LATEST = "https://raw.githubusercontent.com/mvnathan/wnba-data/main/docs/latest.json";
 const TENNIS_LATEST = "https://raw.githubusercontent.com/mvnathan/wnba-data/main/docs/tennis-latest.json";
@@ -407,6 +408,14 @@ export class LiveSnapshotStore {
   async fetch(request) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/nfl-market-snapshot" && request.method === "GET") {
+      if (!this.nflMarketRefresh) {
+        this.nflMarketRefresh = readNflMarketSnapshot(this.state.storage, this.env.ODDS_API_KEY)
+          .finally(() => { this.nflMarketRefresh = null; });
+      }
+      return jsonResponse(await this.nflMarketRefresh);
+    }
+
     if (url.pathname === "/push/public-key" && request.method === "GET") {
       let keys = await this.state.storage.get("push-vapid-keys");
       if (!keys) { keys = await createVapidKeys(); await this.state.storage.put("push-vapid-keys", keys); }
@@ -554,23 +563,40 @@ export default {
     if (url.pathname === "/nfl/latest.json" || url.pathname === "/api/nfl") {
       try {
         const data = await fetchNFLLatest();
+        const wantMarkets = url.searchParams.get("pregame_odds") === "1";
+        const marketTask = wantMarkets && nflMarketEligible(data.games || [])
+          ? (async () => {
+            try {
+              const response = await snapshotStub(env).fetch("https://snapshot.internal/nfl-market-snapshot");
+              if (!response.ok) return {status:"unavailable"};
+              return await response.json();
+            } catch { return {status:"unavailable"}; }
+          })()
+          : Promise.resolve({status:wantMarkets ? "outside_window" : "not_requested"});
+        let result = {...data};
         try {
           const live = await fetchNFLLive(data.season, data.week);
-          return jsonResponse({
-            ...data,
+          result = {
+            ...result,
             games: mergeNFLScores(data.games, live),
             live_score_generated_at_utc: new Date().toISOString(),
-            live_score_source: "ESPN NFL scoreboard via Cloudflare",
+            live_score_source: "nflverse via Cloudflare",
             cloudflare_delivery: "nfl-live-overlay",
-          });
+          };
         } catch (liveError) {
-          return jsonResponse({
-            ...data,
+          result = {
+            ...result,
             live_score_error: String(liveError?.message || liveError),
             live_score_source: "prediction-feed-fallback",
             cloudflare_delivery: "nfl-static-proxy",
-          });
+          };
         }
+        if (wantMarkets) {
+          const market = await marketTask;
+          result.nfl_pregame_odds_status = market.status;
+          result.games = overlayNflMarkets(result.games || [], market.snapshot);
+        }
+        return jsonResponse(result);
       } catch (error) {
         return jsonResponse({ ok: false, service: "nfl-predictions", error: String(error?.message || error) }, 503);
       }
