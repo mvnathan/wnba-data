@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T17:18:48.846904Z",
+  "generated_at_utc": "2026-12-20T21:32:56.850680Z",
   "target_date": "2026-12-20",
   "model_version": "tennis-v3-tournament-context",
   "eligibility": "At least one player ranked in the top 150",
@@ -13,8 +13,8 @@
       "tournament": "Open BLS de Limoges",
       "round": "Final",
       "start_time_utc": "2026-12-20T15:00Z",
-      "status": "In Progress",
-      "status_state": "in",
+      "status": "Final",
+      "status_state": "post",
       "court": "Centre",
       "venue": "Limoges, France",
       "broadcast": "",
