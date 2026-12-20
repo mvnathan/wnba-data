@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-20T05:24:30.372343+00:00",
+  "generated_at_utc": "2026-12-20T12:41:52.919120+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 5,
+  "new_posts_seen": 0,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2134391926321557943",
+  "since_id_used": "2134488642932650151",
   "newest_id": "2134488642932650151",
   "accounts": {
     "@RufusPeabody": {
@@ -60,43 +60,7 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [
-    {
-      "post_id": "2134488642932650151",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-20T03:18:44.000Z",
-      "text": "This Bills-Bears game going under is nutty \n\nOpens 51 and gets bet to 56 lol \n\n\u201cNobody knows shit\u201d -(c) @SportsbkConsig (I miss Dave)",
-      "url": "https://x.com/iamrahstradamus/status/2134488642932650151"
-    },
-    {
-      "post_id": "2134476324899324391",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-20T02:29:47.000Z",
-      "text": "Unless the Denver Broncos one-score game their way to the championship, the Super Bowl is gonna be very high-scoring. The best teams in the NFL are offensive juggernauts. \n\nYou could give me a line on the 2H over in the Super Bowl right now and I'd bet it.",
-      "url": "https://x.com/iamrahstradamus/status/2134476324899324391"
-    },
-    {
-      "post_id": "2134459719729504712",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-20T01:23:48.000Z",
-      "text": "Hornets decided to play ethical basketball and not foul up 2 and the goofiest shit happened for a Camara game tying 3. Ridiculous.",
-      "url": "https://x.com/iamrahstradamus/status/2134459719729504712"
-    },
-    {
-      "post_id": "2134434473106440680",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-19T23:43:28.000Z",
-      "text": "RE:  Release numbers and releases\n\nPeople  criticize me I give out a number that only exists on some few select books and  exchanges saying I am too aggressive.\n\nPeople criticize me when I give out a really conservative number when  exchanges have a much better number.........",
-      "url": "https://x.com/FezzikSports/status/2134434473106440680"
-    },
-    {
-      "post_id": "2134411811684536710",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-19T22:13:26.000Z",
-      "text": "SET UP Min/Det Un45\n\nGO!!  We are betting SNF UNDER https://t.co/py9jQIaWul",
-      "url": "https://x.com/FezzikSports/status/2134411811684536710"
-    }
-  ],
+  "candidate_posts": [],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
