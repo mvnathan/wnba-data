@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-20T21:48:34.035536+00:00",
+  "generated_at_utc": "2026-12-21T05:57:24.807929+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2134488642932650151",
-  "newest_id": "2134707997557600365",
+  "since_id_used": "2134707997557600365",
+  "newest_id": "2134865918329336175",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,25 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2134707997557600365",
+      "post_id": "2134865918329336175",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-21T04:17:53.000Z",
+      "text": "6-6 NFL Week for me.......  UGH\n\n(One play at -122, the rest all -110.......-115)\n\nBAD WEEK\n\nWe move on.......",
+      "url": "https://x.com/FezzikSports/status/2134865918329336175"
+    },
+    {
+      "post_id": "2134811326799126693",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-21T00:40:57.000Z",
+      "text": "drat, one Bowers catch short of hitting the entire 5-part escalator \ud83d\udcb0 \n\nbetween this and CAR-CIN over escalator (also should\u2019ve hit the full), this is why or sometimes pays to be stubborn and go right back to the well \u2705 https://t.co/QUEOEO7V9K",
+      "url": "https://x.com/wheatonbrando/status/2134811326799126693"
+    },
+    {
+      "post_id": "2134769102413766993",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-20T17:50:22.000Z",
-      "text": "This comment is so strange that I\u2019m just going to block you because you have serious issues.\n\nFWIW, I gave out 2 MVP bets before the season. Wemby +210 and Luka +500. I did an entire deep dive on this. My bank account would actually appreciate Luka winning this over Wemby but https://t.co/M5Dixs4gld",
-      "url": "https://x.com/iamrahstradamus/status/2134707997557600365"
+      "published_at_utc": "2026-12-20T21:53:10.000Z",
+      "text": "@CodyModyMody44 Did you even read what I said? I said the Wolves are favorites over them.",
+      "url": "https://x.com/iamrahstradamus/status/2134769102413766993"
     }
   ],
   "promotion_thresholds": {
