@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T06:14:44.344113+00:00",
+  "generated_at_utc": "2026-12-21T16:08:11.051164+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 7,
-    "games_changed_by_availability": 2,
-    "games_changed_by_combined": 2,
-    "availability_x_signals_available": 12,
+    "games_changed_by_availability": 3,
+    "games_changed_by_combined": 3,
+    "availability_x_signals_available": 13,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -347,26 +347,40 @@
       },
       "availability_shadow": {
         "predicted_home_points": 23.9,
-        "predicted_away_points": 19.8,
-        "predicted_margin": 4.1,
-        "predicted_total": 43.7,
-        "home_win_probability": 0.6309,
-        "away_win_probability": 0.3691,
+        "predicted_away_points": 19.4,
+        "predicted_margin": 4.5,
+        "predicted_total": 43.3,
+        "home_win_probability": 0.6505,
+        "away_win_probability": 0.3495,
         "predicted_winner": "Kansas City Chiefs",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": 0.4,
+        "availability_total_delta": -0.4,
+        "signals_applied": [
+          {
+            "team": "NE",
+            "player": "Tommy DeVito",
+            "position": "QB",
+            "status": "probable",
+            "confidence": 0.5972,
+            "base_points": 4.5,
+            "point_impact": 0.403,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-21T13:32:07.000Z",
+            "url": "https://x.com/RapSheet/status/2135005397509407041",
+            "text": "From @gmfb: #Patriots QB Tommy DeVito (ribs) is expected to play tonight vs the #Chiefs, but not yet for TreVeyon Henderson. https://t.co/LVv0PnrPZi"
+          }
+        ]
       },
       "combined_shadow": {
         "predicted_home_points": 23.9,
-        "predicted_away_points": 19.8,
-        "predicted_margin": 4.1,
-        "predicted_total": 43.7,
-        "home_win_probability": 0.6309,
-        "away_win_probability": 0.3691,
+        "predicted_away_points": 19.4,
+        "predicted_margin": 4.5,
+        "predicted_total": 43.3,
+        "home_win_probability": 0.6505,
+        "away_win_probability": 0.3495,
         "predicted_winner": "Kansas City Chiefs",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": 0.4,
+        "combined_total_delta_vs_production": -0.4,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
