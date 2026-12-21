@@ -1,5 +1,5 @@
 {
-  "trained_at_utc": "2026-12-15T08:29:01.634400+00:00",
+  "trained_at_utc": "2026-12-21T20:17:03.506524+00:00",
   "trainer_version": 2,
   "validation": "walk_forward_time_series",
   "max_walk_forward_splits": 5,
@@ -37,7 +37,7 @@
   ],
   "selected_models": {
     "home_win": "catboost",
-    "home_score": "extra_trees",
+    "home_score": "catboost",
     "away_score": "extra_trees",
     "full_margin": "extra_trees",
     "full_total": "extra_trees",
@@ -45,14 +45,14 @@
     "away_first_half": "extra_trees",
     "first_half_margin": "extra_trees",
     "first_half_total": "extra_trees",
-    "home_second_half": "extra_trees",
+    "home_second_half": "catboost",
     "away_second_half": "extra_trees",
     "second_half_margin": "extra_trees",
-    "second_half_total": "catboost",
+    "second_half_total": "extra_trees",
     "home_q1": "extra_trees",
     "away_q1": "extra_trees",
     "q1_margin": "extra_trees",
-    "q1_total": "catboost",
+    "q1_total": "extra_trees",
     "home_q2": "extra_trees",
     "away_q2": "extra_trees",
     "q2_margin": "extra_trees",
@@ -68,152 +68,152 @@
   },
   "walk_forward_metrics": {
     "home_win": {
-      "accuracy": 0.665,
-      "balanced_accuracy": 0.658076704218481,
-      "brier_score": 0.21123352574044457,
-      "f1": 0.7041989977736585,
-      "log_loss": 0.6119964362716843,
-      "roc_auc": 0.7239316212187188,
+      "accuracy": 0.6612500000000001,
+      "balanced_accuracy": 0.6544519228555876,
+      "brier_score": 0.2146050069521884,
+      "f1": 0.7005180654375719,
+      "log_loss": 0.6196887223045338,
+      "roc_auc": 0.7156149314181891,
       "folds": 5.0
     },
     "home_score": {
-      "mae": 9.371,
-      "rmse": 11.821515649781047,
+      "mae": 9.369345181228487,
+      "rmse": 11.738941902721788,
       "folds": 5.0
     },
     "away_score": {
-      "mae": 9.1780125,
-      "rmse": 11.701231120721996,
+      "mae": 9.332762500000001,
+      "rmse": 11.917742818627477,
       "folds": 5.0
     },
     "full_margin": {
-      "mae": 10.6758375,
-      "rmse": 13.632806007265259,
+      "mae": 10.6509625,
+      "rmse": 13.571121560027354,
       "folds": 5.0
     },
     "full_total": {
-      "mae": 15.242631249999999,
-      "rmse": 19.12559878527156,
+      "mae": 15.14085,
+      "rmse": 19.054534040231427,
       "folds": 5.0
     },
     "home_first_half": {
-      "mae": 6.15368125,
-      "rmse": 7.755138866817566,
+      "mae": 6.19248125,
+      "rmse": 7.78703797744529,
       "folds": 5.0
     },
     "away_first_half": {
-      "mae": 6.0275875,
-      "rmse": 7.669343418814059,
+      "mae": 6.06964375,
+      "rmse": 7.720891928751574,
       "folds": 5.0
     },
     "first_half_margin": {
-      "mae": 8.276487499999998,
-      "rmse": 10.33320415247147,
+      "mae": 8.2945375,
+      "rmse": 10.35493471267506,
       "folds": 5.0
     },
     "first_half_total": {
-      "mae": 9.065143749999999,
-      "rmse": 11.501750484631014,
+      "mae": 9.025218749999999,
+      "rmse": 11.425436727553084,
       "folds": 5.0
     },
     "home_second_half": {
-      "mae": 6.403387500000001,
-      "rmse": 8.047864396606908,
+      "mae": 6.3811871545652785,
+      "rmse": 8.000331371889816,
       "folds": 5.0
     },
     "away_second_half": {
-      "mae": 6.5738,
-      "rmse": 8.107339549640084,
+      "mae": 6.556756249999999,
+      "rmse": 8.11605727655353,
       "folds": 5.0
     },
     "second_half_margin": {
-      "mae": 7.946362500000001,
-      "rmse": 9.885878369432048,
+      "mae": 7.981137500000001,
+      "rmse": 9.936101782769816,
       "folds": 5.0
     },
     "second_half_total": {
-      "mae": 10.014003308684622,
-      "rmse": 12.636634912081878,
+      "mae": 10.177800000000001,
+      "rmse": 12.713637443330319,
       "folds": 5.0
     },
     "home_q1": {
-      "mae": 4.43413125,
-      "rmse": 5.521905757627545,
+      "mae": 4.4303125,
+      "rmse": 5.515458840517312,
       "folds": 5.0
     },
     "away_q1": {
-      "mae": 4.436987499999999,
-      "rmse": 5.602671366532074,
+      "mae": 4.4435312499999995,
+      "rmse": 5.600256884355552,
       "folds": 5.0
     },
     "q1_margin": {
-      "mae": 6.052574999999999,
-      "rmse": 7.580089638389706,
+      "mae": 6.043818749999999,
+      "rmse": 7.569143141322312,
       "folds": 5.0
     },
     "q1_total": {
-      "mae": 6.368190131088527,
-      "rmse": 8.118662512675053,
+      "mae": 6.4122125,
+      "rmse": 8.18265479703129,
       "folds": 5.0
     },
     "home_q2": {
-      "mae": 4.5170875,
-      "rmse": 5.556473300633944,
+      "mae": 4.533775,
+      "rmse": 5.574867300023765,
       "folds": 5.0
     },
     "away_q2": {
-      "mae": 4.26401875,
-      "rmse": 5.244057213863689,
+      "mae": 4.27911875,
+      "rmse": 5.262918596361352,
       "folds": 5.0
     },
     "q2_margin": {
-      "mae": 6.114050000000001,
-      "rmse": 7.610287006954809,
+      "mae": 6.15411875,
+      "rmse": 7.644623621267286,
       "folds": 5.0
     },
     "q2_total": {
-      "mae": 6.182949999999999,
-      "rmse": 7.597945240812332,
+      "mae": 6.1623,
+      "rmse": 7.591443014329459,
       "folds": 5.0
     },
     "home_q3": {
-      "mae": 4.3136125,
-      "rmse": 5.384015902869845,
+      "mae": 4.327675000000001,
+      "rmse": 5.407868541586097,
       "folds": 5.0
     },
     "away_q3": {
-      "mae": 4.43356875,
-      "rmse": 5.593205797571541,
+      "mae": 4.4547875,
+      "rmse": 5.611513800413937,
       "folds": 5.0
     },
     "q3_margin": {
-      "mae": 5.9277750000000005,
-      "rmse": 7.390925573184182,
+      "mae": 5.97993125,
+      "rmse": 7.445401579391733,
       "folds": 5.0
     },
     "q3_total": {
-      "mae": 6.35515,
-      "rmse": 7.993981610344038,
+      "mae": 6.376675,
+      "rmse": 8.022314757160853,
       "folds": 5.0
     },
     "home_q4": {
-      "mae": 4.652299999999999,
-      "rmse": 5.703057384097768,
+      "mae": 4.64935,
+      "rmse": 5.691560121974817,
       "folds": 5.0
     },
     "away_q4": {
-      "mae": 4.6260125,
-      "rmse": 5.722133894526092,
+      "mae": 4.59290625,
+      "rmse": 5.6889387027908835,
       "folds": 5.0
     },
     "q4_margin": {
-      "mae": 5.990399999999999,
-      "rmse": 7.434869140974607,
+      "mae": 5.9772687499999995,
+      "rmse": 7.429598034494799,
       "folds": 5.0
     },
     "q4_total": {
-      "mae": 7.04645625,
-      "rmse": 8.75592506307352,
+      "mae": 7.028637499999999,
+      "rmse": 8.757432546009571,
       "folds": 5.0
     }
   },
