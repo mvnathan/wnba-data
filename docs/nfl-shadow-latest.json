@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T23:48:56.185488+00:00",
+  "generated_at_utc": "2026-12-21T06:14:44.344113+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -18,7 +18,7 @@
     "games": 7,
     "games_changed_by_availability": 2,
     "games_changed_by_combined": 2,
-    "availability_x_signals_available": 7,
+    "availability_x_signals_available": 12,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -276,14 +276,14 @@
       },
       "availability_shadow": {
         "predicted_home_points": 19.05,
-        "predicted_away_points": 22.0,
-        "predicted_margin": -2.95,
-        "predicted_total": 41.05,
-        "home_win_probability": 0.3995,
-        "away_win_probability": 0.6005,
+        "predicted_away_points": 21.17,
+        "predicted_margin": -2.13,
+        "predicted_total": 40.22,
+        "home_win_probability": 0.4272,
+        "away_win_probability": 0.5728,
         "predicted_winner": "Detroit Lions",
-        "availability_margin_delta": -2.95,
-        "availability_total_delta": -3.05,
+        "availability_margin_delta": -2.13,
+        "availability_total_delta": -3.88,
         "signals_applied": [
           {
             "team": "MIN",
@@ -297,19 +297,32 @@
             "published_at_utc": "2026-12-20T21:59:02.000Z",
             "url": "https://x.com/RapSheet/status/2134770577907028147",
             "text": "#Vikings QB Carson Wentz (back spasms) has been ruled out for tonight\u2019s game."
+          },
+          {
+            "team": "DET",
+            "player": "Amon-Ra St. Brown",
+            "position": "WR",
+            "status": "out",
+            "confidence": 0.6366,
+            "base_points": 1.3,
+            "point_impact": 0.828,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-21T03:20:51.000Z",
+            "url": "https://x.com/RapSheet/status/2134851566905758086",
+            "text": "And now, #Lions WR Amon-Ra St. Brown has been downgraded to out because of the injury to his ribs."
           }
         ]
       },
       "combined_shadow": {
         "predicted_home_points": 19.05,
-        "predicted_away_points": 22.0,
-        "predicted_margin": -2.95,
-        "predicted_total": 41.05,
-        "home_win_probability": 0.3995,
-        "away_win_probability": 0.6005,
+        "predicted_away_points": 21.17,
+        "predicted_margin": -2.13,
+        "predicted_total": 40.22,
+        "home_win_probability": 0.4272,
+        "away_win_probability": 0.5728,
         "predicted_winner": "Detroit Lions",
-        "combined_margin_delta_vs_production": -2.95,
-        "combined_total_delta_vs_production": -3.05,
+        "combined_margin_delta_vs_production": -2.13,
+        "combined_total_delta_vs_production": -3.88,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
