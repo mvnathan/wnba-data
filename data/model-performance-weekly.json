@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T15:42:14.547519+00:00",
+  "generated_at_utc": "2026-12-21T19:50:48.464968+00:00",
   "season": 2026,
   "status": "ok",
   "models": [
@@ -14,27 +14,27 @@
         "ou": "Model total side vs nflverse historical closing total."
       },
       "overall": {
-        "n": 211,
+        "n": 223,
         "ml": {
-          "wins": 140,
-          "losses": 71,
+          "wins": 146,
+          "losses": 77,
           "pushes": 0,
-          "graded": 211,
-          "rate": 0.6635071090047393
+          "graded": 223,
+          "rate": 0.6547085201793722
         },
         "ats": {
-          "wins": 89,
-          "losses": 99,
+          "wins": 95,
+          "losses": 105,
           "pushes": 7,
-          "graded": 188,
-          "rate": 0.4734042553191489
+          "graded": 200,
+          "rate": 0.475
         },
         "ou": {
-          "wins": 89,
-          "losses": 102,
+          "wins": 93,
+          "losses": 109,
           "pushes": 0,
-          "graded": 191,
-          "rate": 0.46596858638743455
+          "graded": 202,
+          "rate": 0.4603960396039604
         }
       },
       "weekly": [
@@ -405,27 +405,27 @@
         {
           "week_start": "2026-12-14",
           "week_label": "Dec 14\u2013Dec 20",
-          "n": 4,
+          "n": 16,
           "ml": {
-            "wins": 4,
-            "losses": 0,
+            "wins": 10,
+            "losses": 6,
             "pushes": 0,
-            "graded": 4,
-            "rate": 1.0
+            "graded": 16,
+            "rate": 0.625
           },
           "ats": {
-            "wins": 1,
-            "losses": 3,
+            "wins": 7,
+            "losses": 9,
             "pushes": 0,
-            "graded": 4,
-            "rate": 0.25
+            "graded": 16,
+            "rate": 0.4375
           },
           "ou": {
-            "wins": 1,
-            "losses": 3,
+            "wins": 5,
+            "losses": 10,
             "pushes": 0,
-            "graded": 4,
-            "rate": 0.25
+            "graded": 15,
+            "rate": 0.3333333333333333
           }
         }
       ]
@@ -441,13 +441,13 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 460,
+        "n": 470,
         "ml": {
-          "wins": 280,
-          "losses": 180,
+          "wins": 288,
+          "losses": 182,
           "pushes": 0,
-          "graded": 460,
-          "rate": 0.6086956521739131
+          "graded": 470,
+          "rate": 0.6127659574468085
         },
         "ats": {
           "wins": 31,
@@ -728,13 +728,39 @@
         {
           "week_start": "2026-12-14",
           "week_label": "Dec 14\u2013Dec 20",
-          "n": 47,
+          "n": 52,
           "ml": {
-            "wins": 27,
-            "losses": 20,
+            "wins": 30,
+            "losses": 22,
             "pushes": 0,
-            "graded": 47,
-            "rate": 0.574468085106383
+            "graded": 52,
+            "rate": 0.5769230769230769
+          },
+          "ats": {
+            "wins": 0,
+            "losses": 0,
+            "pushes": 0,
+            "graded": 0,
+            "rate": null
+          },
+          "ou": {
+            "wins": 0,
+            "losses": 0,
+            "pushes": 0,
+            "graded": 0,
+            "rate": null
+          }
+        },
+        {
+          "week_start": "2026-12-21",
+          "week_label": "Dec 21\u2013Dec 27",
+          "n": 5,
+          "ml": {
+            "wins": 5,
+            "losses": 0,
+            "pushes": 0,
+            "graded": 5,
+            "rate": 1.0
           },
           "ats": {
             "wins": 0,
@@ -1577,13 +1603,13 @@
         "ou": "Historical sportsbook totals were not retained with issued forecasts."
       },
       "overall": {
-        "n": 765,
+        "n": 766,
         "ml": {
-          "wins": 493,
+          "wins": 494,
           "losses": 272,
           "pushes": 0,
-          "graded": 765,
-          "rate": 0.6444444444444445
+          "graded": 766,
+          "rate": 0.6449086161879896
         },
         "ats": {
           "wins": 0,
@@ -1968,13 +1994,13 @@
         {
           "week_start": "2026-12-14",
           "week_label": "Dec 14\u2013Dec 20",
-          "n": 13,
+          "n": 14,
           "ml": {
-            "wins": 9,
+            "wins": 10,
             "losses": 4,
             "pushes": 0,
-            "graded": 13,
-            "rate": 0.6923076923076923
+            "graded": 14,
+            "rate": 0.7142857142857143
           },
           "ats": {
             "wins": 0,
