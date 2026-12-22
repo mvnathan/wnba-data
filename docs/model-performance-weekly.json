@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T19:50:48.464968+00:00",
+  "generated_at_utc": "2026-12-22T17:34:40.722527+00:00",
   "season": 2026,
   "status": "ok",
   "models": [
@@ -14,27 +14,27 @@
         "ou": "Model total side vs nflverse historical closing total."
       },
       "overall": {
-        "n": 223,
+        "n": 224,
         "ml": {
           "wins": 146,
-          "losses": 77,
+          "losses": 78,
           "pushes": 0,
-          "graded": 223,
-          "rate": 0.6547085201793722
+          "graded": 224,
+          "rate": 0.6517857142857143
         },
         "ats": {
-          "wins": 95,
+          "wins": 96,
           "losses": 105,
           "pushes": 7,
-          "graded": 200,
-          "rate": 0.475
+          "graded": 201,
+          "rate": 0.47761194029850745
         },
         "ou": {
-          "wins": 93,
+          "wins": 94,
           "losses": 109,
           "pushes": 0,
-          "graded": 202,
-          "rate": 0.4603960396039604
+          "graded": 203,
+          "rate": 0.4630541871921182
         }
       },
       "weekly": [
@@ -427,6 +427,32 @@
             "graded": 15,
             "rate": 0.3333333333333333
           }
+        },
+        {
+          "week_start": "2026-12-21",
+          "week_label": "Dec 21\u2013Dec 27",
+          "n": 1,
+          "ml": {
+            "wins": 0,
+            "losses": 1,
+            "pushes": 0,
+            "graded": 1,
+            "rate": 0.0
+          },
+          "ats": {
+            "wins": 1,
+            "losses": 0,
+            "pushes": 0,
+            "graded": 1,
+            "rate": 1.0
+          },
+          "ou": {
+            "wins": 1,
+            "losses": 0,
+            "pushes": 0,
+            "graded": 1,
+            "rate": 1.0
+          }
         }
       ]
     },
@@ -441,27 +467,27 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 470,
+        "n": 480,
         "ml": {
-          "wins": 288,
-          "losses": 182,
+          "wins": 294,
+          "losses": 186,
           "pushes": 0,
-          "graded": 470,
-          "rate": 0.6127659574468085
+          "graded": 480,
+          "rate": 0.6125
         },
         "ats": {
-          "wins": 31,
-          "losses": 45,
+          "wins": 37,
+          "losses": 48,
           "pushes": 0,
-          "graded": 76,
-          "rate": 0.40789473684210525
+          "graded": 85,
+          "rate": 0.43529411764705883
         },
         "ou": {
-          "wins": 35,
-          "losses": 43,
+          "wins": 42,
+          "losses": 45,
           "pushes": 0,
-          "graded": 78,
-          "rate": 0.44871794871794873
+          "graded": 87,
+          "rate": 0.4827586206896552
         }
       },
       "weekly": [
@@ -754,27 +780,27 @@
         {
           "week_start": "2026-12-21",
           "week_label": "Dec 21\u2013Dec 27",
-          "n": 5,
+          "n": 15,
           "ml": {
-            "wins": 5,
-            "losses": 0,
+            "wins": 11,
+            "losses": 4,
             "pushes": 0,
-            "graded": 5,
-            "rate": 1.0
+            "graded": 15,
+            "rate": 0.7333333333333333
           },
           "ats": {
-            "wins": 0,
-            "losses": 0,
+            "wins": 6,
+            "losses": 3,
             "pushes": 0,
-            "graded": 0,
-            "rate": null
+            "graded": 9,
+            "rate": 0.6666666666666666
           },
           "ou": {
-            "wins": 0,
-            "losses": 0,
+            "wins": 7,
+            "losses": 2,
             "pushes": 0,
-            "graded": 0,
-            "rate": null
+            "graded": 9,
+            "rate": 0.7777777777777778
           }
         }
       ]
