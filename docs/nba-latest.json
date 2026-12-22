@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-22T19:36:12.454526+00:00",
+  "generated_at_utc": "2026-12-22T23:30:38.428589+00:00",
   "target_date": "2026-12-22",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -52,10 +52,10 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858189
+        "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889643
+        "mae": 15.823980776889648
       }
     },
     "test": {
@@ -6087,23 +6087,23 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-22T19:38:30.586983+00:00",
-      "market_observed_at": "2026-12-22T19:38:30.586983+00:00",
+      "market_updated_at": "2026-12-22T23:32:16.418003+00:00",
+      "market_observed_at": "2026-12-22T23:32:16.418003+00:00",
       "market_observed_at_kind": "feed_fetch",
-      "market_home_moneyline": -117,
-      "market_away_moneyline": -101,
-      "market_home_spread": -1.5,
-      "market_home_spread_price": -107,
-      "market_away_spread": 1.5,
-      "market_away_spread_price": -113,
+      "market_home_moneyline": 102,
+      "market_away_moneyline": -121,
+      "market_home_spread": 1.5,
+      "market_home_spread_price": -111,
+      "market_away_spread": -1.5,
+      "market_away_spread_price": -109,
       "market_total": 221.5,
-      "market_over_total_price": -107,
+      "market_over_total_price": -110,
       "market_under_total": 221.5,
-      "market_under_total_price": -113,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": -6.05,
+      "model_market_spread_edge": -3.05,
       "model_market_total_edge": -1.53,
-      "model_market_home_win_edge": -0.1685
+      "model_market_home_win_edge": -0.1257
     },
     {
       "game_id": "401910170",
@@ -6140,8 +6140,8 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-22T19:38:30.586983+00:00",
-      "market_observed_at": "2026-12-22T19:38:30.586983+00:00",
+      "market_updated_at": "2026-12-22T23:32:16.418003+00:00",
+      "market_observed_at": "2026-12-22T23:32:16.418003+00:00",
       "market_observed_at_kind": "feed_fetch",
       "market_home_moneyline": -118,
       "market_away_moneyline": 100,
@@ -6149,13 +6149,13 @@
       "market_home_spread_price": -107,
       "market_away_spread": 1.5,
       "market_away_spread_price": -113,
-      "market_total": 218.5,
-      "market_over_total_price": -110,
-      "market_under_total": 218.5,
-      "market_under_total_price": -109,
+      "market_total": 217.5,
+      "market_over_total_price": -113,
+      "market_under_total": 217.5,
+      "market_under_total_price": -107,
       "x_availability_adjustments": [],
       "model_market_spread_edge": 3.43,
-      "model_market_total_edge": 3.53,
+      "model_market_total_edge": 4.53,
       "model_market_home_win_edge": 0.1076
     },
     {
@@ -6193,23 +6193,23 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-22T19:38:30.586983+00:00",
-      "market_observed_at": "2026-12-22T19:38:30.586983+00:00",
+      "market_updated_at": "2026-12-22T23:32:16.418003+00:00",
+      "market_observed_at": "2026-12-22T23:32:16.418003+00:00",
       "market_observed_at_kind": "feed_fetch",
-      "market_home_moneyline": -148,
-      "market_away_moneyline": 124,
-      "market_home_spread": -3.5,
-      "market_home_spread_price": -103,
-      "market_away_spread": 3.5,
-      "market_away_spread_price": -117,
-      "market_total": 227.5,
-      "market_over_total_price": -105,
-      "market_under_total": 227.5,
-      "market_under_total_price": -115,
+      "market_home_moneyline": 129,
+      "market_away_moneyline": -153,
+      "market_home_spread": 3.5,
+      "market_home_spread_price": -118,
+      "market_away_spread": -3.5,
+      "market_away_spread_price": -102,
+      "market_total": 221.5,
+      "market_over_total_price": -112,
+      "market_under_total": 221.5,
+      "market_under_total_price": -108,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": -5.72,
-      "model_market_total_edge": -2.24,
-      "model_market_home_win_edge": -0.1309
+      "model_market_spread_edge": 1.28,
+      "model_market_total_edge": 3.76,
+      "model_market_home_win_edge": 0.0219
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
