@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T11:29:30.529262+00:00",
+  "generated_at_utc": "2026-12-23T18:59:49.258315+00:00",
   "status": "ok",
   "direct_model_adjustment_enabled": false,
   "integration_stage": "context_and_edge_reliability_only",
@@ -60,9 +60,9 @@
   },
   "x_source_diagnostics": {
     "status": "ok",
-    "posts": 0,
-    "posts_general": 0,
-    "posts_nba": 0,
+    "posts": 5,
+    "posts_general": 4,
+    "posts_nba": 1,
     "accounts": [
       "AdamSchefter",
       "RapSheet",
@@ -73,19 +73,45 @@
     ],
     "since_id_used_general": "2135498092656935103",
     "since_id_used_nba": "2135508255627436167",
-    "newest_id": "2135498092656935103",
-    "newest_id_general": "2135498092656935103",
-    "newest_id_nba": "2135508255627436167",
+    "newest_id": "2135795986991894708",
+    "newest_id_general": "2135795986991894708",
+    "newest_id_nba": "2135793231195705580",
     "query_general": "(from:AdamSchefter OR from:RapSheet OR from:JeffPassan OR from:alexaphilippou) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\") -is:retweet lang:en",
     "query_nba": "(from:ShamsCharania OR from:ChrisBHaynes) (out OR inactive OR doubtful OR questionable OR injury OR injured OR rest OR resting OR \"expected to play\" OR \"will start\" OR \"minutes restriction\" OR \"snap count\" OR \"pitch count\" OR \"will miss\" OR sidelined OR available OR cleared OR starting OR surgery OR sprain OR signed OR waived OR trade OR traded) -is:retweet lang:en"
   },
   "signals": [
     {
+      "sport": "NBA",
+      "source": "@ChrisBHaynes",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-23T17:42:42.000Z",
+      "fetched_at_utc": "2026-12-23T18:59:49.257469+00:00",
+      "status_signal": "out",
+      "tactical_flags": [],
+      "confidence": 0.6978,
+      "text": "New Orleans Pelicans star Zion Williamson (personal reasons) is out tonight against Oklahoma City Thunder.",
+      "url": "https://x.com/ChrisBHaynes/status/2135793231195705580"
+    },
+    {
       "sport": "NFL",
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733499+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.688771+00:00",
+      "status_signal": "out",
+      "tactical_flags": [
+        "rest_candidate"
+      ],
+      "confidence": 0.65,
+      "text": "NFL news roundup: Joe Milton III out for rest of season; Trevor Lawrence to participate in practice",
+      "url": "https://www.nfl.com/injuries/"
+    },
+    {
+      "sport": "NFL",
+      "source": "NFL Official Injury Report",
+      "source_tier": "official",
+      "published_at_utc": null,
+      "fetched_at_utc": "2026-12-23T18:59:47.688997+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -97,7 +123,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733641+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689089+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -109,7 +135,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733750+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689169+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -121,7 +147,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733766+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689180+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -133,7 +159,7 @@
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:30.012807+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:48.139639+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -145,7 +171,7 @@
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:30.012944+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:48.139744+00:00",
       "status_signal": "out",
       "tactical_flags": [],
       "confidence": 0.65,
@@ -157,7 +183,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733548+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689033+00:00",
       "status_signal": "questionable",
       "tactical_flags": [],
       "confidence": 0.585,
@@ -169,7 +195,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733625+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689077+00:00",
       "status_signal": "questionable",
       "tactical_flags": [],
       "confidence": 0.585,
@@ -181,7 +207,7 @@
       "source": "NFL Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733662+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:47.689105+00:00",
       "status_signal": "questionable",
       "tactical_flags": [],
       "confidence": 0.585,
@@ -189,23 +215,11 @@
       "url": "https://www.nfl.com/injuries/"
     },
     {
-      "sport": "NFL",
-      "source": "NFL Official Injury Report",
-      "source_tier": "official",
-      "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:29.733787+00:00",
-      "status_signal": "questionable",
-      "tactical_flags": [],
-      "confidence": 0.585,
-      "text": "NFL news roundup: Lions' Jahmyr Gibbs questionable to play; Dolphins' Malik Willis questionable",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
       "sport": "MLB",
       "source": "MLB Official Injury Report",
       "source_tier": "official",
       "published_at_utc": null,
-      "fetched_at_utc": "2026-12-23T11:29:30.012724+00:00",
+      "fetched_at_utc": "2026-12-23T18:59:48.139571+00:00",
       "status_signal": null,
       "tactical_flags": [
         "rest_candidate"
@@ -213,6 +227,20 @@
       "confidence": 0.4875,
       "text": "Anthony not expected to need surgery: 'Rest is likely the best path to recovery'",
       "url": "https://www.mlb.com/injury-report"
+    },
+    {
+      "sport": "NFL",
+      "source": "@RapSheet",
+      "source_tier": "trusted_media",
+      "published_at_utc": "2026-12-23T16:21:48.000Z",
+      "fetched_at_utc": "2026-12-23T18:59:49.025837+00:00",
+      "status_signal": null,
+      "tactical_flags": [
+        "rest_candidate"
+      ],
+      "confidence": 0.4656,
+      "text": "#Eagles QB Joe Milton\u2019s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. No surgery and a relatively quick recovery, but not enough time to play again in 2026 \u2014 as was expected. It\u2019s Tanner McKee the rest of the way. https://t.co/9flKLYuQUX",
+      "url": "https://x.com/RapSheet/status/2135772874783023137"
     },
     {
       "sport": "NFL",
@@ -332,7 +360,7 @@
     }
   ],
   "structured": {
-    "generated_at_utc": "2026-12-23T11:29:30.529174+00:00",
+    "generated_at_utc": "2026-12-23T18:59:49.258264+00:00",
     "players": [],
     "teams": {},
     "policy": {
