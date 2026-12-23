@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-22T23:01:23.061790Z",
-  "target_date": "2026-12-22",
+  "generated_at_utc": "2026-12-23T05:56:32.809592Z",
+  "target_date": "2026-12-23",
   "model_version": "tennis-v3-tournament-context",
   "eligibility": "At least one player ranked in the top 150",
-  "training_window": "2024-12-22 through 2026-12-21",
+  "training_window": "2024-12-23 through 2026-12-22",
   "data_source": "TennisMyLife historical results; ESPN schedule",
   "matches": [],
   "model_performance": [
