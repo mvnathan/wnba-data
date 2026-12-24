@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-24T06:28:28.011356+00:00",
+  "generated_at_utc": "2026-12-24T19:00:47.696380+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2135834685607735381",
-  "newest_id": "2135881355292782873",
+  "since_id_used": "2135881355292782873",
+  "newest_id": "2136147253647839666",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2135881355292782873",
+      "post_id": "2136147253647839666",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-24T17:09:27.000Z",
+      "text": "@kA_Millli Everyone is entitled to their own views. I don't have control over any other people's opinions.  I can only speak for myself.",
+      "url": "https://x.com/iamrahstradamus/status/2136147253647839666"
+    },
+    {
+      "post_id": "2136132949045129411",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-23T23:32:52.000Z",
-      "text": "@achester99 Love Harrison but no way I\u2019m staring him over Fitz or megatron. \n\nGotta be Marino or elway too.",
-      "url": "https://x.com/wheatonbrando/status/2135881355292782873"
+      "published_at_utc": "2026-12-24T16:12:37.000Z",
+      "text": "Popping a bonus Christmas Eve pick into the @ActionApp for tonight\u2019s game! Not in the podcast or any articles, just a line that\u2019s too bad to ignore! \ud83c\udfc8 \ud83c\udf84\n\nCheck it out for free on the app:\nhttps://t.co/q6WQYD55Xk",
+      "url": "https://x.com/wheatonbrando/status/2136132949045129411"
     }
   ],
   "promotion_thresholds": {
