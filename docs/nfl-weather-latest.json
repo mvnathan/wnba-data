@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:28:16.291039+00:00",
+  "generated_at_utc": "2026-12-24T19:32:02.223872+00:00",
   "source_forecast_generated_at_utc": "2026-12-24T19:06:13.811686+00:00",
   "week": 16,
   "status": "shadow_only",
@@ -232,11 +232,20 @@
       "home_team": "Baltimore Ravens",
       "stadium": "M&T Bank Stadium",
       "roof": "outdoors",
-      "weather_status": "forecast_unavailable",
-      "weather": null,
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
+        "temp_f": 42.5,
+        "wind_mph": 9.3,
+        "gust_mph": 23.3,
+        "precipitation_probability_pct": 11.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
       "baseline_total": 44.1,
-      "shadow_total": 44.1,
-      "shadow_adjustment": 0.0
+      "shadow_total": 43.5,
+      "shadow_adjustment": -0.61
     },
     {
       "game_id": "2026_16_LAC_MIA",
