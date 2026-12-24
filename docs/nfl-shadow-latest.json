@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T19:16:30.248300+00:00",
+  "generated_at_utc": "2026-12-24T00:45:46.862251+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,8 +16,8 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 1,
-    "games_changed_by_availability": 1,
-    "games_changed_by_combined": 1,
+    "games_changed_by_availability": 0,
+    "games_changed_by_combined": 0,
     "availability_x_signals_available": 10,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
@@ -42,40 +42,26 @@
       },
       "availability_shadow": {
         "predicted_home_points": 23.9,
-        "predicted_away_points": 19.57,
-        "predicted_margin": 4.32,
-        "predicted_total": 43.47,
-        "home_win_probability": 0.6449,
-        "away_win_probability": 0.3551,
+        "predicted_away_points": 19.8,
+        "predicted_margin": 4.1,
+        "predicted_total": 43.7,
+        "home_win_probability": 0.6309,
+        "away_win_probability": 0.3691,
         "predicted_winner": "Kansas City Chiefs",
-        "availability_margin_delta": 0.22,
-        "availability_total_delta": -0.23,
-        "signals_applied": [
-          {
-            "team": "NE",
-            "player": "DeMario Douglas",
-            "position": "WR",
-            "status": "questionable",
-            "confidence": 0.384,
-            "base_points": 1.3,
-            "point_impact": 0.225,
-            "source": "@AdamSchefter",
-            "published_at_utc": "2026-12-21T23:46:44.000Z",
-            "url": "https://x.com/AdamSchefter/status/2135160069847240959",
-            "text": "Patriots WR DeMario Douglas, who was listed as questionable for tonight, is active. https://t.co/wevaARVRG5"
-          }
-        ]
+        "availability_margin_delta": 0.0,
+        "availability_total_delta": 0.0,
+        "signals_applied": []
       },
       "combined_shadow": {
         "predicted_home_points": 23.9,
-        "predicted_away_points": 19.57,
-        "predicted_margin": 4.32,
-        "predicted_total": 43.47,
-        "home_win_probability": 0.6449,
-        "away_win_probability": 0.3551,
+        "predicted_away_points": 19.8,
+        "predicted_margin": 4.1,
+        "predicted_total": 43.7,
+        "home_win_probability": 0.6309,
+        "away_win_probability": 0.3691,
         "predicted_winner": "Kansas City Chiefs",
-        "combined_margin_delta_vs_production": 0.22,
-        "combined_total_delta_vs_production": -0.23,
+        "combined_margin_delta_vs_production": 0.0,
+        "combined_total_delta_vs_production": 0.0,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
