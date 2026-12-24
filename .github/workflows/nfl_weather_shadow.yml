@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: pip install pandas numpy
+      - run: pip install pandas numpy requests
       - name: Test candidate isolation
         run: python -m unittest tests.test_nfl_weather_shadow -v
       - name: Build current shadow forecast
