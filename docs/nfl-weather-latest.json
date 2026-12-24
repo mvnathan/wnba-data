@@ -1,0 +1,382 @@
+{
+  "generated_at_utc": "2026-12-24T19:28:16.291039+00:00",
+  "source_forecast_generated_at_utc": "2026-12-24T19:06:13.811686+00:00",
+  "week": 16,
+  "status": "shadow_only",
+  "production_modified": false,
+  "source": "nflverse schedule + Open-Meteo forecasts; weather-only candidate",
+  "validation": {
+    "holdout_all": {
+      "n": 496,
+      "baseline_mae": 10.946879070361309,
+      "candidate_mae": 10.912767063166571,
+      "mae_delta": -0.03411200719473624,
+      "mae_delta_95ci": [
+        -0.14198292016228234,
+        0.0718098945518141
+      ],
+      "baseline_rmse": 13.806068929209246,
+      "candidate_rmse": 13.746651443444525
+    },
+    "holdout_weather_known": {
+      "n": 379,
+      "baseline_mae": 10.972253427999943,
+      "candidate_mae": 10.92761080116989,
+      "mae_delta": -0.044642626830050595,
+      "mae_delta_95ci": [
+        -0.19057473567217822,
+        0.09510500204612587
+      ],
+      "baseline_rmse": 13.846778845543986,
+      "candidate_rmse": 13.769196870790614
+    },
+    "holdout_outdoor_weather_known": {
+      "n": 220,
+      "baseline_mae": 11.312107776378637,
+      "candidate_mae": 11.20137924805615,
+      "mae_delta": -0.11072852832248838,
+      "mae_delta_95ci": [
+        -0.23164629345140095,
+        0.014967604142081798
+      ],
+      "baseline_rmse": 14.237306697831905,
+      "candidate_rmse": 14.182745484859236
+    },
+    "by_season": {
+      "2025": {
+        "all": {
+          "n": 272,
+          "baseline_mae": 10.762683498042403,
+          "candidate_mae": 10.752658991240557,
+          "mae_delta": -0.01002450680184549,
+          "mae_delta_95ci": [
+            -0.17988889643047037,
+            0.15452409989257265
+          ],
+          "baseline_rmse": 13.539014929078373,
+          "candidate_rmse": 13.473786021904024
+        },
+        "weather_known": {
+          "n": 268,
+          "baseline_mae": 10.73654743602955,
+          "candidate_mae": 10.726373309723199,
+          "mae_delta": -0.010174126306350647,
+          "mae_delta_95ci": [
+            -0.18309285926740196,
+            0.15771651932598613
+          ],
+          "baseline_rmse": 13.539188984740106,
+          "candidate_rmse": 13.472984975133155
+        }
+      },
+      "2026": {
+        "all": {
+          "n": 224,
+          "baseline_mae": 11.170545122462832,
+          "candidate_mae": 11.107184007648158,
+          "mae_delta": -0.063361114814675,
+          "mae_delta_95ci": [
+            -0.16716310430105025,
+            0.045480219829772864
+          ],
+          "baseline_rmse": 14.123561844292237,
+          "candidate_rmse": 14.070876044270774
+        },
+        "weather_known": {
+          "n": 111,
+          "baseline_mae": 11.541345372577103,
+          "candidate_mae": 11.413481501239378,
+          "mae_delta": -0.12786387133772253,
+          "mae_delta_95ci": [
+            -0.3880031019949342,
+            0.0899595435516166
+          ],
+          "baseline_rmse": 14.562673408449246,
+          "candidate_rmse": 14.459384460150103
+        }
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "game_date_utc": "2026-12-25T01:15:00Z",
+      "away_team": "Houston Texans",
+      "home_team": "Philadelphia Eagles",
+      "stadium": "Lincoln Financial Field",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-25T01:00:00+00:00",
+        "temp_f": 61.4,
+        "wind_mph": 9.4,
+        "gust_mph": 30.4,
+        "precipitation_probability_pct": 96.0,
+        "rain_mm_4h": 13.3,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 44.7,
+      "shadow_total": 44.1,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "game_date_utc": "2026-12-25T18:00:00Z",
+      "away_team": "Green Bay Packers",
+      "home_team": "Chicago Bears",
+      "stadium": "Soldier Field",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-25T18:00:00+00:00",
+        "temp_f": 26.4,
+        "wind_mph": 15.6,
+        "gust_mph": 29.8,
+        "precipitation_probability_pct": 1.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 47.5,
+      "shadow_total": 44.7,
+      "shadow_adjustment": -2.81
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "game_date_utc": "2026-12-25T21:30:00Z",
+      "away_team": "Buffalo Bills",
+      "home_team": "Denver Broncos",
+      "stadium": "Empower Field at Mile High",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-25T21:00:00+00:00",
+        "temp_f": 57.4,
+        "wind_mph": 6.7,
+        "gust_mph": 21.9,
+        "precipitation_probability_pct": 1.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 48.6,
+      "shadow_total": 48.0,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "game_date_utc": "2026-12-26T01:15:00Z",
+      "away_team": "Los Angeles Rams",
+      "home_team": "Seattle Seahawks",
+      "stadium": "Lumen Field",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-26T01:00:00+00:00",
+        "temp_f": 41.8,
+        "wind_mph": 5.2,
+        "gust_mph": 16.1,
+        "precipitation_probability_pct": 2.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 42.8,
+      "shadow_total": 42.2,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "game_date_utc": "2026-12-26T21:30:00Z",
+      "away_team": "Cincinnati Bengals",
+      "home_team": "Indianapolis Colts",
+      "stadium": "Lucas Oil Stadium",
+      "roof": "unknown",
+      "weather_status": "roof_unknown",
+      "weather": null,
+      "baseline_total": 47.1,
+      "shadow_total": 47.1,
+      "shadow_adjustment": 0.0
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "game_date_utc": "2026-12-27T01:00:00Z",
+      "away_team": "Washington Commanders",
+      "home_team": "Minnesota Vikings",
+      "stadium": "U.S. Bank Stadium",
+      "roof": "dome",
+      "weather_status": "indoor",
+      "weather": null,
+      "baseline_total": 41.9,
+      "shadow_total": 43.8,
+      "shadow_adjustment": 1.91
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_team": "Atlanta Falcons",
+      "stadium": "Mercedes-Benz Stadium",
+      "roof": "unknown",
+      "weather_status": "roof_unknown",
+      "weather": null,
+      "baseline_total": 44.9,
+      "shadow_total": 44.9,
+      "shadow_adjustment": 0.0
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "Cleveland Browns",
+      "home_team": "Baltimore Ravens",
+      "stadium": "M&T Bank Stadium",
+      "roof": "outdoors",
+      "weather_status": "forecast_unavailable",
+      "weather": null,
+      "baseline_total": 44.1,
+      "shadow_total": 44.1,
+      "shadow_adjustment": 0.0
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "Los Angeles Chargers",
+      "home_team": "Miami Dolphins",
+      "stadium": "Hard Rock Stadium",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
+        "temp_f": 76.8,
+        "wind_mph": 7.4,
+        "gust_mph": 8.1,
+        "precipitation_probability_pct": 40.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 43.1,
+      "shadow_total": 42.5,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "Arizona Cardinals",
+      "home_team": "New Orleans Saints",
+      "stadium": "Caesars Superdome",
+      "roof": "dome",
+      "weather_status": "indoor",
+      "weather": null,
+      "baseline_total": 48.2,
+      "shadow_total": 50.1,
+      "shadow_adjustment": 1.91
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "New England Patriots",
+      "home_team": "New York Jets",
+      "stadium": "MetLife Stadium",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
+        "temp_f": 47.0,
+        "wind_mph": 8.3,
+        "gust_mph": 18.3,
+        "precipitation_probability_pct": 9.0,
+        "rain_mm_4h": 0.1,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 44.9,
+      "shadow_total": 44.3,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "game_date_utc": "2026-12-27T18:00:00Z",
+      "away_team": "Carolina Panthers",
+      "home_team": "Pittsburgh Steelers",
+      "stadium": "Acrisure Stadium",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
+        "temp_f": 36.2,
+        "wind_mph": 3.2,
+        "gust_mph": 14.3,
+        "precipitation_probability_pct": 27.0,
+        "rain_mm_4h": 0.7,
+        "snow_cm_4h": 0.77,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 46.8,
+      "shadow_total": 46.0,
+      "shadow_adjustment": -0.79
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "game_date_utc": "2026-12-27T21:05:00Z",
+      "away_team": "Tennessee Titans",
+      "home_team": "Las Vegas Raiders",
+      "stadium": "Allegiant Stadium",
+      "roof": "dome",
+      "weather_status": "indoor",
+      "weather": null,
+      "baseline_total": 49.8,
+      "shadow_total": 51.7,
+      "shadow_adjustment": 1.91
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "game_date_utc": "2026-12-27T21:25:00Z",
+      "away_team": "San Francisco 49ers",
+      "home_team": "Kansas City Chiefs",
+      "stadium": "GEHA Field at Arrowhead Stadium",
+      "roof": "outdoors",
+      "weather_status": "forecast",
+      "weather": {
+        "forecast_hour_utc": "2026-12-27T21:00:00+00:00",
+        "temp_f": 47.8,
+        "wind_mph": 9.0,
+        "gust_mph": 22.8,
+        "precipitation_probability_pct": 0.0,
+        "rain_mm_4h": 0.0,
+        "snow_cm_4h": 0.0,
+        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
+      },
+      "baseline_total": 46.3,
+      "shadow_total": 45.7,
+      "shadow_adjustment": -0.61
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "game_date_utc": "2026-12-28T01:20:00Z",
+      "away_team": "Jacksonville Jaguars",
+      "home_team": "Dallas Cowboys",
+      "stadium": "AT&T Stadium",
+      "roof": "unknown",
+      "weather_status": "roof_unknown",
+      "weather": null,
+      "baseline_total": 50.4,
+      "shadow_total": 50.4,
+      "shadow_adjustment": 0.0
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "game_date_utc": "2026-12-29T01:15:00Z",
+      "away_team": "New York Giants",
+      "home_team": "Detroit Lions",
+      "stadium": "Ford Field",
+      "roof": "dome",
+      "weather_status": "indoor",
+      "weather": null,
+      "baseline_total": 48.3,
+      "shadow_total": 50.2,
+      "shadow_adjustment": 1.91
+    }
+  ]
+}

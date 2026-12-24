@@ -1,0 +1,192 @@
+{
+  "SEA00": {
+    "name": "Lumen Field",
+    "lat": 47.59515,
+    "lon": -122.33163
+  },
+  "MEL00": {
+    "name": "Melbourne Cricket Ground",
+    "lat": -37.81994,
+    "lon": 144.98345
+  },
+  "CAR00": {
+    "name": "Bank of America Stadium",
+    "lat": 35.22582,
+    "lon": -80.85284
+  },
+  "CIN00": {
+    "name": "Paycor Stadium",
+    "lat": 39.09543,
+    "lon": -84.51604
+  },
+  "DET00": {
+    "name": "Ford Field",
+    "lat": 42.34013,
+    "lon": -83.04568
+  },
+  "HOU00": {
+    "name": "Reliant Stadium",
+    "lat": 29.68492,
+    "lon": -95.41082
+  },
+  "IND00": {
+    "name": "Lucas Oil Stadium",
+    "lat": 39.7602,
+    "lon": -86.16381
+  },
+  "JAX00": {
+    "name": "EverBank Stadium",
+    "lat": 30.32392,
+    "lon": -81.63735
+  },
+  "PIT00": {
+    "name": "Acrisure Stadium",
+    "lat": 40.44679,
+    "lon": -80.01577
+  },
+  "NAS00": {
+    "name": "Nissan Stadium",
+    "lat": 36.16648,
+    "lon": -86.77129
+  },
+  "LAX01": {
+    "name": "SoFi Stadium",
+    "lat": 33.95349,
+    "lon": -118.33903
+  },
+  "VEG00": {
+    "name": "Allegiant Stadium",
+    "lat": 36.09085,
+    "lon": -115.18334
+  },
+  "MIN01": {
+    "name": "U.S. Bank Stadium",
+    "lat": 44.97363,
+    "lon": -93.25741
+  },
+  "PHI00": {
+    "name": "Lincoln Financial Field",
+    "lat": 39.90079,
+    "lon": -75.16746
+  },
+  "NYC01": {
+    "name": "MetLife Stadium",
+    "lat": 40.81351,
+    "lon": -74.07434
+  },
+  "KAN00": {
+    "name": "GEHA Field at Arrowhead Stadium",
+    "lat": 39.04893,
+    "lon": -94.484
+  },
+  "BUF00": {
+    "name": "Highmark Stadium",
+    "lat": 42.77375,
+    "lon": -78.78695
+  },
+  "ATL97": {
+    "name": "Mercedes-Benz Stadium",
+    "lat": 33.75551,
+    "lon": -84.40085
+  },
+  "BAL00": {
+    "name": "M&T Bank Stadium",
+    "lat": 39.27796,
+    "lon": -76.62272
+  },
+  "CHI98": {
+    "name": "Soldier Field",
+    "lat": 41.86246,
+    "lon": -87.61678
+  },
+  "BOS00": {
+    "name": "Gillette Stadium",
+    "lat": 42.09092,
+    "lon": -71.26433
+  },
+  "TAM00": {
+    "name": "Raymond James Stadium",
+    "lat": 27.97597,
+    "lon": -82.50336
+  },
+  "DEN00": {
+    "name": "Empower Field at Mile High",
+    "lat": 39.74394,
+    "lon": -105.02011
+  },
+  "PHO00": {
+    "name": "State Farm Stadium",
+    "lat": 33.52776,
+    "lon": -112.26259
+  },
+  "DAL00": {
+    "name": "AT&T Stadium",
+    "lat": 32.74797,
+    "lon": -97.09285
+  },
+  "SFO01": {
+    "name": "Levi's Stadium",
+    "lat": 37.40318,
+    "lon": -121.96981
+  },
+  "GNB00": {
+    "name": "Lambeau Field",
+    "lat": 44.50148,
+    "lon": -88.06216
+  },
+  "CLE00": {
+    "name": "Huntington Bank Field",
+    "lat": 41.50604,
+    "lon": -81.69959
+  },
+  "MIA00": {
+    "name": "Hard Rock Stadium",
+    "lat": 25.95796,
+    "lon": -80.23884
+  },
+  "WAS00": {
+    "name": "Northwest Stadium",
+    "lat": 38.9077,
+    "lon": -76.86451
+  },
+  "RIO00": {
+    "name": "Maracana Stadium",
+    "lat": -22.91222,
+    "lon": -43.23028
+  },
+  "NOR00": {
+    "name": "Caesars Superdome",
+    "lat": 29.95114,
+    "lon": -90.08108
+  },
+  "LON02": {
+    "name": "Tottenham Hotspur Stadium",
+    "lat": 51.60422,
+    "lon": -0.06622
+  },
+  "LON00": {
+    "name": "Wembley Stadium",
+    "lat": 51.55598,
+    "lon": -0.27959
+  },
+  "PAR00": {
+    "name": "Stade de France",
+    "lat": 48.92444,
+    "lon": 2.36
+  },
+  "MAD01": {
+    "name": "Bernabeu",
+    "lat": 40.45306,
+    "lon": -3.68835
+  },
+  "MUN01": {
+    "name": "FC Bayern Munich Stadium",
+    "lat": 48.21889,
+    "lon": 11.62472
+  },
+  "MEX00": {
+    "name": "Estadio Banorte",
+    "lat": 19.30297,
+    "lon": -99.15048
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "generated_at_utc": "2026-12-24T19:28:16.100547+00:00",
+  "status": "shadow_only",
+  "production_modified": false,
+  "method": "Frozen 2021\u201324 ridge fit on weather-only residuals from chronological NFL v2 forecasts; chronological 2025 and season-to-date 2026 holdout. Historical stadium-observed kickoff weather is not a fixed-lead archived forecast. Missing weather and unknown roof use zero adjustment. Total adjustment only, margins and win probabilities unchanged. Rain, snow and gusts displayed as forecast context, not fitted because nflverse schedule lacks matching historical fields.",
+  "training_seasons": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "holdout_seasons": [
+    2025,
+    2026
+  ],
+  "fit": {
+    "features": [
+      "indoor",
+      "wind_above_10mph_per_10",
+      "cold_below_40f_per_20",
+      "heat_above_85f_per_15"
+    ],
+    "center": [
+      0.3599574014909478,
+      0.0896698615548456,
+      0.048722044728434506,
+      0.00362087326943557
+    ],
+    "coefficients": [
+      2.5230754620398232,
+      -2.803585140122953,
+      -0.916460396690293,
+      0.1918610216274302
+    ],
+    "ridge": 40,
+    "cap_points": 6.0,
+    "training_n": 939
+  },
+  "holdout_all": {
+    "n": 496,
+    "baseline_mae": 10.946879070361309,
+    "candidate_mae": 10.912767063166571,
+    "mae_delta": -0.03411200719473624,
+    "mae_delta_95ci": [
+      -0.14198292016228234,
+      0.0718098945518141
+    ],
+    "baseline_rmse": 13.806068929209246,
+    "candidate_rmse": 13.746651443444525
+  },
+  "holdout_weather_known": {
+    "n": 379,
+    "baseline_mae": 10.972253427999943,
+    "candidate_mae": 10.92761080116989,
+    "mae_delta": -0.044642626830050595,
+    "mae_delta_95ci": [
+      -0.19057473567217822,
+      0.09510500204612587
+    ],
+    "baseline_rmse": 13.846778845543986,
+    "candidate_rmse": 13.769196870790614
+  },
+  "holdout_outdoor_weather_known": {
+    "n": 220,
+    "baseline_mae": 11.312107776378637,
+    "candidate_mae": 11.20137924805615,
+    "mae_delta": -0.11072852832248838,
+    "mae_delta_95ci": [
+      -0.23164629345140095,
+      0.014967604142081798
+    ],
+    "baseline_rmse": 14.237306697831905,
+    "candidate_rmse": 14.182745484859236
+  },
+  "by_season": {
+    "2025": {
+      "all": {
+        "n": 272,
+        "baseline_mae": 10.762683498042403,
+        "candidate_mae": 10.752658991240557,
+        "mae_delta": -0.01002450680184549,
+        "mae_delta_95ci": [
+          -0.17988889643047037,
+          0.15452409989257265
+        ],
+        "baseline_rmse": 13.539014929078373,
+        "candidate_rmse": 13.473786021904024
+      },
+      "weather_known": {
+        "n": 268,
+        "baseline_mae": 10.73654743602955,
+        "candidate_mae": 10.726373309723199,
+        "mae_delta": -0.010174126306350647,
+        "mae_delta_95ci": [
+          -0.18309285926740196,
+          0.15771651932598613
+        ],
+        "baseline_rmse": 13.539188984740106,
+        "candidate_rmse": 13.472984975133155
+      }
+    },
+    "2026": {
+      "all": {
+        "n": 224,
+        "baseline_mae": 11.170545122462832,
+        "candidate_mae": 11.107184007648158,
+        "mae_delta": -0.063361114814675,
+        "mae_delta_95ci": [
+          -0.16716310430105025,
+          0.045480219829772864
+        ],
+        "baseline_rmse": 14.123561844292237,
+        "candidate_rmse": 14.070876044270774
+      },
+      "weather_known": {
+        "n": 111,
+        "baseline_mae": 11.541345372577103,
+        "candidate_mae": 11.413481501239378,
+        "mae_delta": -0.12786387133772253,
+        "mae_delta_95ci": [
+          -0.3880031019949342,
+          0.0899595435516166
+        ],
+        "baseline_rmse": 14.562673408449246,
+        "candidate_rmse": 14.459384460150103
+      }
+    }
+  },
+  "training_weather_known": 939,
+  "training_total": 1087
+}
