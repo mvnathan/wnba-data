@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:07:12.200102+00:00",
+  "generated_at_utc": "2026-12-24T23:13:34.021767+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 16,
-    "games_changed_by_availability": 2,
-    "games_changed_by_combined": 2,
-    "availability_x_signals_available": 8,
+    "games_changed_by_availability": 3,
+    "games_changed_by_combined": 3,
+    "availability_x_signals_available": 11,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -85,27 +85,54 @@
         "predicted_winner": "Chicago Bears"
       },
       "availability_shadow": {
-        "predicted_home_points": 25.4,
+        "predicted_home_points": 25.01,
         "predicted_away_points": 22.2,
-        "predicted_margin": 3.2,
-        "predicted_total": 47.5,
-        "home_win_probability": 0.603,
-        "away_win_probability": 0.397,
+        "predicted_margin": 2.81,
+        "predicted_total": 47.21,
+        "home_win_probability": 0.5956,
+        "away_win_probability": 0.4044,
         "predicted_winner": "Chicago Bears",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": -0.39,
+        "availability_total_delta": -0.29,
+        "signals_applied": [
+          {
+            "team": "CHI",
+            "player": "Zavier Scott",
+            "position": "RB",
+            "status": "out",
+            "confidence": 0.6628,
+            "base_points": 1.0,
+            "point_impact": 0.663,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-24T21:03:18.000Z",
+            "url": "https://x.com/AdamSchefter/status/2136206101855002866",
+            "text": "Bears\u2019 roster moves: \ud83c\udfc8Placed DB Elijah Hicks on IR, and elevated DBs C.J. Gardner-Johnson and Elijah Jones from the practice squad for Friday's game against the Packers. \ud83c\udfc8Downgraded DB Coby Bryant (Knee) and RB Zavier Scott (Thumb) to out."
+          },
+          {
+            "team": "GB",
+            "player": "Warren Brinson",
+            "position": "DT",
+            "status": "out",
+            "confidence": 0.5553,
+            "base_points": 0.65,
+            "point_impact": 0.361,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-24T19:00:43.000Z",
+            "url": "https://x.com/RapSheet/status/2136175253239820413",
+            "text": "#Packers list DT Warren Brinson (groin) as questionable and rule out CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring), and edge Collin Oliver (calf). https://t.co/Eh7XzxtM4q"
+          }
+        ]
       },
       "combined_shadow": {
-        "predicted_home_points": 25.4,
+        "predicted_home_points": 25.01,
         "predicted_away_points": 22.2,
-        "predicted_margin": 3.2,
-        "predicted_total": 47.5,
-        "home_win_probability": 0.603,
-        "away_win_probability": 0.397,
+        "predicted_margin": 2.81,
+        "predicted_total": 47.21,
+        "home_win_probability": 0.5956,
+        "away_win_probability": 0.4044,
         "predicted_winner": "Chicago Bears",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": -0.39,
+        "combined_total_delta_vs_production": -0.29,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
@@ -173,15 +200,15 @@
         "predicted_winner": "Seattle Seahawks"
       },
       "availability_shadow": {
-        "predicted_home_points": 22.7,
+        "predicted_home_points": 22.04,
         "predicted_away_points": 19.09,
-        "predicted_margin": 3.61,
-        "predicted_total": 41.79,
-        "home_win_probability": 0.622,
-        "away_win_probability": 0.378,
+        "predicted_margin": 2.95,
+        "predicted_total": 41.13,
+        "home_win_probability": 0.6005,
+        "away_win_probability": 0.3995,
         "predicted_winner": "Seattle Seahawks",
-        "availability_margin_delta": 1.01,
-        "availability_total_delta": -1.01,
+        "availability_margin_delta": 0.35,
+        "availability_total_delta": -1.67,
         "signals_applied": [
           {
             "team": "LA",
@@ -195,19 +222,32 @@
             "published_at_utc": "2026-12-24T00:20:31.000Z",
             "url": "https://x.com/AdamSchefter/status/2135893346556190822",
             "text": "More about the Rams ruling out star WR Davante Adams for their Christmas night showdown vs. the Seahawks, via @sarahbarshop: https://t.co/UpO4zDFNgp"
+          },
+          {
+            "team": "SEA",
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "status": "out",
+            "confidence": 0.6562,
+            "base_points": 1.0,
+            "point_impact": 0.656,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-24T20:56:20.000Z",
+            "url": "https://x.com/AdamSchefter/status/2136204349588340904",
+            "text": "Seahawks ruled out RB Zach Charbonnet for Friday night\u2019s game vs. the Rams due to his concussion. https://t.co/kTdAKcJ6UN"
           }
         ]
       },
       "combined_shadow": {
-        "predicted_home_points": 22.7,
+        "predicted_home_points": 22.04,
         "predicted_away_points": 19.09,
-        "predicted_margin": 3.61,
-        "predicted_total": 41.79,
-        "home_win_probability": 0.622,
-        "away_win_probability": 0.378,
+        "predicted_margin": 2.95,
+        "predicted_total": 41.13,
+        "home_win_probability": 0.6005,
+        "away_win_probability": 0.3995,
         "predicted_winner": "Seattle Seahawks",
-        "combined_margin_delta_vs_production": 1.01,
-        "combined_total_delta_vs_production": -1.01,
+        "combined_margin_delta_vs_production": 0.35,
+        "combined_total_delta_vs_production": -1.67,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
