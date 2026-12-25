@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T19:32:02.223872+00:00",
-  "source_forecast_generated_at_utc": "2026-12-24T19:06:13.811686+00:00",
+  "generated_at_utc": "2026-12-25T00:39:20.953851+00:00",
+  "source_forecast_generated_at_utc": "2026-12-24T19:56:09.754989+00:00",
   "week": 16,
   "status": "shadow_only",
   "production_modified": false,
@@ -108,17 +108,17 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-25T01:00:00+00:00",
-        "temp_f": 61.4,
-        "wind_mph": 9.4,
-        "gust_mph": 30.4,
-        "precipitation_probability_pct": 96.0,
-        "rain_mm_4h": 13.3,
+        "temp_f": 63.7,
+        "wind_mph": 11.6,
+        "gust_mph": 30.2,
+        "precipitation_probability_pct": 100.0,
+        "rain_mm_4h": 4.7,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
       "baseline_total": 44.7,
-      "shadow_total": 44.1,
-      "shadow_adjustment": -0.61
+      "shadow_total": 43.6,
+      "shadow_adjustment": -1.06
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -130,17 +130,17 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-25T18:00:00+00:00",
-        "temp_f": 26.4,
-        "wind_mph": 15.6,
-        "gust_mph": 29.8,
+        "temp_f": 26.9,
+        "wind_mph": 14.6,
+        "gust_mph": 28.4,
         "precipitation_probability_pct": 1.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
       "baseline_total": 47.5,
-      "shadow_total": 44.7,
-      "shadow_adjustment": -2.81
+      "shadow_total": 45.0,
+      "shadow_adjustment": -2.5
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -152,9 +152,9 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-25T21:00:00+00:00",
-        "temp_f": 57.4,
-        "wind_mph": 6.7,
-        "gust_mph": 21.9,
+        "temp_f": 56.4,
+        "wind_mph": 2.3,
+        "gust_mph": 21.7,
         "precipitation_probability_pct": 1.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
@@ -174,10 +174,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-26T01:00:00+00:00",
-        "temp_f": 41.8,
-        "wind_mph": 5.2,
-        "gust_mph": 16.1,
-        "precipitation_probability_pct": 2.0,
+        "temp_f": 42.5,
+        "wind_mph": 8.8,
+        "gust_mph": 23.0,
+        "precipitation_probability_pct": 9.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -235,17 +235,17 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 42.5,
-        "wind_mph": 9.3,
-        "gust_mph": 23.3,
-        "precipitation_probability_pct": 11.0,
-        "rain_mm_4h": 0.0,
+        "temp_f": 45.1,
+        "wind_mph": 11.2,
+        "gust_mph": 29.1,
+        "precipitation_probability_pct": 21.0,
+        "rain_mm_4h": 1.4,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
       "baseline_total": 44.1,
-      "shadow_total": 43.5,
-      "shadow_adjustment": -0.61
+      "shadow_total": 43.2,
+      "shadow_adjustment": -0.95
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -257,10 +257,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 76.8,
-        "wind_mph": 7.4,
-        "gust_mph": 8.1,
-        "precipitation_probability_pct": 40.0,
+        "temp_f": 77.6,
+        "wind_mph": 7.6,
+        "gust_mph": 7.6,
+        "precipitation_probability_pct": 20.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -292,11 +292,11 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 47.0,
-        "wind_mph": 8.3,
-        "gust_mph": 18.3,
-        "precipitation_probability_pct": 9.0,
-        "rain_mm_4h": 0.1,
+        "temp_f": 45.8,
+        "wind_mph": 3.9,
+        "gust_mph": 7.8,
+        "precipitation_probability_pct": 10.0,
+        "rain_mm_4h": 1.2,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
@@ -314,17 +314,17 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 36.2,
-        "wind_mph": 3.2,
-        "gust_mph": 14.3,
-        "precipitation_probability_pct": 27.0,
-        "rain_mm_4h": 0.7,
-        "snow_cm_4h": 0.77,
+        "temp_f": 40.3,
+        "wind_mph": 4.1,
+        "gust_mph": 6.7,
+        "precipitation_probability_pct": 29.0,
+        "rain_mm_4h": 1.6,
+        "snow_cm_4h": 0.07,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
       "baseline_total": 46.8,
-      "shadow_total": 46.0,
-      "shadow_adjustment": -0.79
+      "shadow_total": 46.2,
+      "shadow_adjustment": -0.61
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -349,9 +349,9 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T21:00:00+00:00",
-        "temp_f": 47.8,
-        "wind_mph": 9.0,
-        "gust_mph": 22.8,
+        "temp_f": 47.9,
+        "wind_mph": 5.2,
+        "gust_mph": 13.4,
         "precipitation_probability_pct": 0.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
