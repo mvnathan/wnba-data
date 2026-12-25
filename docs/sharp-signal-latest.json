@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-25T06:35:47.729311+00:00",
+  "generated_at_utc": "2026-12-25T18:53:01.343476+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 6,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2136147253647839666",
-  "newest_id": "2136324552334758294",
+  "since_id_used": "2136324552334758294",
+  "newest_id": "2136507864965636204",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,46 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2136324552334758294",
+      "post_id": "2136507864965636204",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-25T04:53:58.000Z",
-      "text": "Merry Xmas to ALL!\n\nWe had a huge 4-0 night with the Hou/Phil game\n\nCONGRATS to all who SURVIVED with Hou tonight!  Hou had a 38% chance with 2:00 to play!",
-      "url": "https://x.com/FezzikSports/status/2136324552334758294"
+      "published_at_utc": "2026-12-25T17:02:24.000Z",
+      "text": "Fezzik's Top 5 Stocking Stuffers Tips:  Things you should almost NEVER DO!\n\n1.  Tease a CFB game with an NFL Game\n(you have to pay the very high NFL teaser vig........ if you have to tease a CFB team, of course look to find a 2nd CFB team to tease it with)\n\n2. Tease a 10 point",
+      "url": "https://x.com/FezzikSports/status/2136507864965636204"
     },
     {
-      "post_id": "2136232374652563487",
+      "post_id": "2136506955082711365",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-24T22:47:42.000Z",
-      "text": "You don\u2019t play boxing, you fight. \n\nIt\u2019s been a good run but this has to be the last time we see him. https://t.co/nooa8karjR",
-      "url": "https://x.com/iamrahstradamus/status/2136232374652563487"
+      "published_at_utc": "2026-12-25T16:58:47.000Z",
+      "text": "I don\u2019t have a Knicks bet. I bet the Spurs +1.5 but to my point, this line went down from Spurs -5.5 last night to Knicks +4.5 this morning which is exactly what I said. This line drifted too far. This is a market.\n\nRegardless, Merry Christmas and Happy Holidays to you and your https://t.co/pI9jcdktd6",
+      "url": "https://x.com/iamrahstradamus/status/2136506955082711365"
+    },
+    {
+      "post_id": "2136502926378209466",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-25T16:42:46.000Z",
+      "text": "@yellowjerseys Thursday 4 props\n\nNFL Player props TONIGHT!\n\n2* Hou QB Stroudt UN 216.5 pass yards -115 I almost 3*d this play! W\n\n1* PHi QB McKee UN 170.5 pass yards -115 W\n\n*********\n\n1* Houston Team total UN 22.5 -130 W\n\n(aok to play UN 21.5-120)\n\n1* Hou/PHIL largest lead UN 14.5 -155 W",
+      "url": "https://x.com/FezzikSports/status/2136502926378209466"
+    },
+    {
+      "post_id": "2136501725452505587",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-25T16:38:00.000Z",
+      "text": "Always wanted to get my picks?\n\nMERRY XMAS all...........  They are FREE today!\n\nI have SIX NFL premium prop plays\n\nI went 4-0 last night in the NFL +5 units *\n\nTGO (The Great One) @TWishnev doesn't like 2 unit plays..... he would like them all to be 1 unit only.   If you bet https://t.co/PfXEKS5UUT",
+      "url": "https://x.com/FezzikSports/status/2136501725452505587"
+    },
+    {
+      "post_id": "2136501583471120830",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-25T16:37:26.000Z",
+      "text": "Always wanted to get my picks.\n\nMERRY XMAS all...........  They are FREE today!\n\nI have SIX NFL premium prop plays\n\nI went 4-0 last night in the NFL +5 units *\n\nTGO (The Great One) @TWishnev doesn't like 2 unit plays..... he would like them all to be 1 unit only.   If you bet https://t.co/PfXEKS5UUT",
+      "url": "https://x.com/FezzikSports/status/2136501583471120830"
+    },
+    {
+      "post_id": "2136356412489859352",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-25T07:00:34.000Z",
+      "text": "I feel like teams have a range &amp; the Knicks have been playing at the absolute bottom of their range this season but in a one-game spot on Christmas Day we could see a return to form. You\u2019d be betting on the come so to speak but there\u2019s no way the Spurs should be -5.5 over the https://t.co/fBEMs7HE75",
+      "url": "https://x.com/iamrahstradamus/status/2136356412489859352"
     }
   ],
   "promotion_thresholds": {
