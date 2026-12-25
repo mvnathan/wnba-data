@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T17:17:43.843809+00:00",
+  "generated_at_utc": "2026-12-25T17:15:25.155967+00:00",
   "season": 2026,
   "status": "ok",
   "models": [
@@ -14,27 +14,27 @@
         "ou": "Model total side vs nflverse historical closing total."
       },
       "overall": {
-        "n": 224,
+        "n": 225,
         "ml": {
-          "wins": 146,
+          "wins": 147,
           "losses": 78,
           "pushes": 0,
-          "graded": 224,
-          "rate": 0.6517857142857143
+          "graded": 225,
+          "rate": 0.6533333333333333
         },
         "ats": {
-          "wins": 96,
+          "wins": 97,
           "losses": 105,
           "pushes": 7,
-          "graded": 201,
-          "rate": 0.47761194029850745
+          "graded": 202,
+          "rate": 0.4801980198019802
         },
         "ou": {
           "wins": 94,
-          "losses": 109,
+          "losses": 110,
           "pushes": 0,
-          "graded": 203,
-          "rate": 0.4630541871921182
+          "graded": 204,
+          "rate": 0.46078431372549017
         }
       },
       "weekly": [
@@ -431,27 +431,27 @@
         {
           "week_start": "2026-12-21",
           "week_label": "Dec 21\u2013Dec 27",
-          "n": 1,
+          "n": 2,
           "ml": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
             "pushes": 0,
-            "graded": 1,
-            "rate": 0.0
+            "graded": 2,
+            "rate": 0.5
           },
           "ats": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
             "pushes": 0,
-            "graded": 1,
+            "graded": 2,
             "rate": 1.0
           },
           "ou": {
             "wins": 1,
-            "losses": 0,
+            "losses": 1,
             "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
+            "graded": 2,
+            "rate": 0.5
           }
         }
       ]
