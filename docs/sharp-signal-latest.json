@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-24T19:00:47.696380+00:00",
+  "generated_at_utc": "2026-12-25T06:35:47.729311+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
   "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2135881355292782873",
-  "newest_id": "2136147253647839666",
+  "since_id_used": "2136147253647839666",
+  "newest_id": "2136324552334758294",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2136147253647839666",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-24T17:09:27.000Z",
-      "text": "@kA_Millli Everyone is entitled to their own views. I don't have control over any other people's opinions.  I can only speak for myself.",
-      "url": "https://x.com/iamrahstradamus/status/2136147253647839666"
+      "post_id": "2136324552334758294",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-25T04:53:58.000Z",
+      "text": "Merry Xmas to ALL!\n\nWe had a huge 4-0 night with the Hou/Phil game\n\nCONGRATS to all who SURVIVED with Hou tonight!  Hou had a 38% chance with 2:00 to play!",
+      "url": "https://x.com/FezzikSports/status/2136324552334758294"
     },
     {
-      "post_id": "2136132949045129411",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-24T16:12:37.000Z",
-      "text": "Popping a bonus Christmas Eve pick into the @ActionApp for tonight\u2019s game! Not in the podcast or any articles, just a line that\u2019s too bad to ignore! \ud83c\udfc8 \ud83c\udf84\n\nCheck it out for free on the app:\nhttps://t.co/q6WQYD55Xk",
-      "url": "https://x.com/wheatonbrando/status/2136132949045129411"
+      "post_id": "2136232374652563487",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-24T22:47:42.000Z",
+      "text": "You don\u2019t play boxing, you fight. \n\nIt\u2019s been a good run but this has to be the last time we see him. https://t.co/nooa8karjR",
+      "url": "https://x.com/iamrahstradamus/status/2136232374652563487"
     }
   ],
   "promotion_thresholds": {
