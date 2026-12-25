@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T15:57:08.184661+00:00",
+  "generated_at_utc": "2026-12-25T21:33:37.280070+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -15,7 +15,7 @@
   "evaluation_status": "prospective_shadow_only",
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
-    "games": 16,
+    "games": 15,
     "games_changed_by_availability": 3,
     "games_changed_by_combined": 3,
     "availability_x_signals_available": 14,
@@ -24,58 +24,14 @@
   },
   "games": [
     {
-      "game_id": "2026_16_HOU_PHI",
-      "game_date_utc": "2026-12-25T01:15:00Z",
-      "home_team": "Philadelphia Eagles",
-      "away_team": "Houston Texans",
-      "home_abbr": "PHI",
-      "away_abbr": "HOU",
-      "market_home_spread": null,
-      "market_total": null,
-      "production": {
-        "predicted_home_points": 21.0,
-        "predicted_away_points": 23.8,
-        "predicted_margin": -2.8,
-        "predicted_total": 44.7,
-        "home_win_probability": 0.4081,
-        "predicted_winner": "Houston Texans"
-      },
-      "availability_shadow": {
-        "predicted_home_points": 21.0,
-        "predicted_away_points": 23.8,
-        "predicted_margin": -2.8,
-        "predicted_total": 44.7,
-        "home_win_probability": 0.4081,
-        "away_win_probability": 0.5919,
-        "predicted_winner": "Houston Texans",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
-      },
-      "combined_shadow": {
-        "predicted_home_points": 21.0,
-        "predicted_away_points": 23.8,
-        "predicted_margin": -2.8,
-        "predicted_total": 44.7,
-        "home_win_probability": 0.4081,
-        "away_win_probability": 0.5919,
-        "predicted_winner": "Houston Texans",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
-        "sharp_margin_delta": 0.0,
-        "sharp_total_delta": 0.0,
-        "sharp_signals_applied": []
-      }
-    },
-    {
       "game_id": "2026_16_GB_CHI",
       "game_date_utc": "2026-12-25T18:00:00Z",
       "home_team": "Chicago Bears",
       "away_team": "Green Bay Packers",
       "home_abbr": "CHI",
       "away_abbr": "GB",
-      "market_home_spread": null,
-      "market_total": null,
+      "market_home_spread": -3.5,
+      "market_total": 47.5,
       "production": {
         "predicted_home_points": 25.4,
         "predicted_away_points": 22.2,
