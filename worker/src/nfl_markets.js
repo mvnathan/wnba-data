@@ -88,3 +88,82 @@ export async function readNflMarketSnapshot(storage, apiKey, {now = Date.now(), 
   await storage.put(objectKey, record);
   return {status:record.status, snapshot:record.snapshot};
 }
+
+
+// ESPN's pregame fields give a display benchmark; no bookmaker time is supplied.
+const ESPN_NFL = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard";
+const chicagoDay = new Intl.DateTimeFormat("en-CA", {timeZone:"America/Chicago", year:"numeric", month:"2-digit", day:"2-digit"});
+const rows = v => Array.isArray(v) ? v : [];
+const scalar = (value, prefix = "") => {
+  const clean = typeof value === "string" ? value.trim().replace("−","-").replace(prefix,"") : value;
+  return typeof clean === "number" || (typeof clean === "string" && /^[+-]?\d+(?:\.\d+)?$/.test(clean)) ? Number(clean) : NaN;
+};
+export function nflBenchmarkDays(games, now = Date.now()) {
+  return [...new Set(games.filter(g => pre(g, now) && kickoff(g.game_date_utc) <= now + 36 * 60 * MIN)
+    .map(g => chicagoDay.format(new Date(g.game_date_utc)).replaceAll("-", "")))].slice(0, 2);
+}
+export async function readEspnNflMarkets(storage, day, {now = Date.now(), fetcher = fetch} = {}) {
+  if (!/^\d{8}$/.test(day)) return null;
+  const key = "nfl-espn-market-current-v1";
+  const record = await storage.get(key) || {};
+  const previous = record[day];
+  if (previous?.checkedAt <= now && now - previous.checkedAt < 5 * MIN) return previous.snapshot;
+  let snapshot = previous?.snapshot || null;
+  try {
+    const response = await fetcher(ESPN_NFL + "?dates=" + day, {signal:AbortSignal.timeout(3500)});
+    if (response.ok) {
+      const payload = await response.json();
+      if (Array.isArray(payload?.events) && payload.events.length <= 50) snapshot = {fetchedAt:now, events:payload.events};
+    }
+  } catch { /* ESPN is optional; never block forecasts. */ }
+  const next = Object.fromEntries(Object.entries(record).filter(([, row]) => fresh(row?.checkedAt, now)));
+  next[day] = {checkedAt:now, snapshot};
+  await storage.put(key, next);
+  return snapshot;
+}
+function espnQuotes(odd) {
+  const quotes = {};
+  for (const [key,parent,sides,prefixes] of [
+    ["h2h","moneyline",["away","home"],["",""]],
+    ["spreads","pointSpread",["away","home"],["",""]],
+    ["totals","total",["over","under"],[/^o\s*/i,/^u\s*/i]],
+  ]) {
+    const [a,b] = sides.map(side => odd?.[parent]?.[side]?.close);
+    const [ap,bp] = [scalar(a?.odds),scalar(b?.odds)];
+    if (!price(ap) || !price(bp)) continue;
+    if (key === "h2h") quotes[key] = {away_price:ap,home_price:bp};
+    else {
+      const [al,bl] = [scalar(a?.line,prefixes[0]),scalar(b?.line,prefixes[1])];
+      if (!half(al) || !half(bl)) continue;
+      if (key === "spreads" && al === -bl && Math.abs(al) <= 75) quotes[key] = {away_price:ap,home_price:bp,away_point:al,home_point:bl};
+      if (key === "totals" && al === bl && al > 0 && al <= 200) quotes[key] = {over_price:ap,under_price:bp,point:al};
+    }
+  }
+  return quotes;
+}
+export function overlayNflEspnMarkets(games, snapshots, now = Date.now()) {
+  return games.map(g => {
+    if (!pre(g, now) || g.nfl_pregame_benchmark) return g;
+    const tip = kickoff(g.game_date_utc), day = chicagoDay.format(new Date(tip)).replaceAll("-", "");
+    const snapshot = snapshots?.[day];
+    if (!fresh(snapshot?.fetchedAt, now)) return g;
+    const matches = [];
+    for (const event of rows(snapshot.events)) {
+      const t = event?.status?.type;
+      if (t?.state !== "pre" || t?.name !== "STATUS_SCHEDULED" || t?.completed !== false || !event?.id || kickoff(event.date) !== tip) continue;
+      for (const c of rows(event.competitions)) {
+        if (c?.date && kickoff(c.date) !== tip) continue;
+        const [away, home] = ["away","home"].map(role => rows(c?.competitors).filter(x=>x?.homeAway === role));
+        if (away.length === 1 && home.length === 1 && name(away[0].team?.displayName) === name(g.away_team)
+          && name(home[0].team?.displayName) === name(g.home_team) && name(g.away_team) && name(g.home_team) && name(g.home_team) !== name(g.away_team)) matches.push(c);
+      }
+    }
+    if (matches.length !== 1) return g;
+    const odds = rows(matches[0].odds).filter(o=>String(o?.provider?.id) === "100" && [o.provider.name,o.provider.displayName].some(x=>name(x)==="draftkings"));
+    if (odds.length !== 1) return g;
+    const markets = espnQuotes(odds[0]);
+    if (!Object.keys(markets).length) return g;
+    return {...g,nfl_pregame_benchmark:{book:"DraftKings",source:"ESPN scoreboard",timestamp_kind:"feed_retrieval",
+      retrieved_at_utc:new Date(snapshot.fetchedAt).toISOString(),book_quote_time_verified:false,markets}};
+  });
+}

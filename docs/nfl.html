@@ -52,6 +52,13 @@ function nflQuote(g,now){
     }
     if(chips.length)return {chips,title:'DraftKings · pregame via The Odds API',stamp:Math.min(...stamps.map(Date.parse)),label:'Oldest shown market update'};
   }
+  if(b?.book==='DraftKings'&&b?.source==='ESPN scoreboard'&&b.timestamp_kind==='feed_retrieval'&&freshAt(b.retrieved_at_utc,now)&&m){
+    const ml=m.h2h,sp=m.spreads,tot=m.totals;
+    if(american(ml?.away_price)&&american(ml?.home_price))chips.push('ML '+away+' '+money(ml.away_price)+' / '+home+' '+money(ml.home_price));
+    if(amount(sp?.away_point)&&sp.home_point===-sp.away_point&&american(sp.away_price)&&american(sp.home_price))chips.push('Spread '+away+' '+line(sp.away_point)+' ('+money(sp.away_price)+') / '+home+' '+line(sp.home_point)+' ('+money(sp.home_price)+')');
+    if(amount(tot?.point)&&american(tot.over_price)&&american(tot.under_price))chips.push('Total '+N(tot.point)+' · Over '+money(tot.over_price)+' / Under '+money(tot.under_price));
+    if(chips.length)return {chips,title:'DraftKings · ESPN benchmark',stamp:Date.parse(b.retrieved_at_utc),label:'ESPN retrieved (book update unverified)'};
+  }
   if(g.market_bookmaker==='DraftKings'&&freshAt(g.market_updated_at,now)){
     if(E(g.market_home_moneyline)&&E(g.market_away_moneyline))chips.push('ML '+away+' '+money(g.market_away_moneyline)+' / '+home+' '+money(g.market_home_moneyline));
     if(E(g.market_home_spread))chips.push('Spread '+spread(g));
