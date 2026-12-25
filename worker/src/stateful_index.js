@@ -1,7 +1,7 @@
 import liveApp from "./index.js";
 import { buildAlerts, enrichTennisMarkets } from "./alerts.js";
 import { createVapidKeys, sendWebPush } from "./push.js";
-import { nflMarketEligible, overlayNflMarkets, readNflMarketSnapshot } from "./nfl_markets.js";
+import { nflMarketEligible, overlayNflMarkets, readNflMarketSnapshot, nflBenchmarkDays, readEspnNflMarkets, overlayNflEspnMarkets } from "./nfl_markets.js";
 
 const STATIC_LATEST = "https://raw.githubusercontent.com/mvnathan/wnba-data/main/docs/latest.json";
 const TENNIS_LATEST = "https://raw.githubusercontent.com/mvnathan/wnba-data/main/docs/tennis-latest.json";
@@ -408,6 +408,20 @@ export class LiveSnapshotStore {
   async fetch(request) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/nfl-espn-market-snapshot" && request.method === "GET") {
+      const day = url.searchParams.get("day") || "";
+      if (!/^\d{8}$/.test(day)) return jsonResponse(null, 400);
+      this.nflEspnRefresh ||= new Map();
+      if (!this.nflEspnRefresh.has(day)) {
+        const prior = this.nflEspnRefresh.get("queue") || Promise.resolve();
+        const job = prior.catch(()=>null).then(()=>readEspnNflMarkets(this.state.storage, day))
+          .finally(()=>this.nflEspnRefresh.delete(day));
+        this.nflEspnRefresh.set(day, job);
+        this.nflEspnRefresh.set("queue",job);
+      }
+      return jsonResponse(await this.nflEspnRefresh.get(day));
+    }
+
     if (url.pathname === "/nfl-market-snapshot" && request.method === "GET") {
       if (!this.nflMarketRefresh) {
         this.nflMarketRefresh = readNflMarketSnapshot(this.state.storage, this.env.ODDS_API_KEY)
@@ -595,6 +609,18 @@ export default {
           const market = await marketTask;
           result.nfl_pregame_odds_status = market.status;
           result.games = overlayNflMarkets(result.games || [], market.snapshot);
+          const missing = result.games.filter(g=>!g.nfl_pregame_benchmark);
+          const days = nflBenchmarkDays(missing);
+          if (days.length) {
+            const entries = await Promise.all(days.map(async day => {
+              try {
+                const response = await snapshotStub(env).fetch("https://snapshot.internal/nfl-espn-market-snapshot?day=" + day);
+                return [day, response.ok ? await response.json() : null];
+              } catch { return [day, null]; }
+            }));
+            result.games = overlayNflEspnMarkets(result.games, Object.fromEntries(entries));
+          }
+          result.nfl_pregame_benchmark_count = result.games.filter(g=>g.nfl_pregame_benchmark).length;
         }
         return jsonResponse(result);
       } catch (error) {
