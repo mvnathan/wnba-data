@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
-import { nflMarketEligible, overlayNflMarkets, readNflMarketSnapshot } from "../src/nfl_markets.js";
+import { nflMarketEligible, overlayNflMarkets, readNflMarketSnapshot, nflBenchmarkDays, readEspnNflMarkets, overlayNflEspnMarkets } from "../src/nfl_markets.js";
 
 const now=Date.parse("2026-12-20T02:10Z"), tip="2026-12-20T18:00:00Z", update="2026-12-20T02:05:00Z";
 const game={away_team:"Cincinnati Bengals",home_team:"Carolina Panthers",home_abbr:"CAR",away_abbr:"CIN",
@@ -83,4 +83,44 @@ test("board route still serves predictions when the odds feed fails",async t=>{
   assert.equal(b.cloudflare_delivery,"nfl-live-overlay");
   assert.equal(b.nfl_pregame_odds_status,"unavailable");
   assert.equal(b.games[0].predicted_total,41);
+});
+
+
+const espnFixture = () => ({fetchedAt:now,events:[{id:"123",date:tip,status:{type:{state:"pre",name:"STATUS_SCHEDULED",completed:false}},
+  competitions:[{date:tip,competitors:[
+    {homeAway:"home",team:{displayName:game.home_team}},{homeAway:"away",team:{displayName:game.away_team}}
+  ],odds:[{provider:{id:"100",name:"DraftKings"},
+    moneyline:{away:{close:{odds:"+125"}},home:{close:{odds:"-145"}}},
+    pointSpread:{away:{close:{line:"+2.5",odds:"-112"}},home:{close:{line:"-2.5",odds:"-108"}}},
+    total:{over:{close:{line:"o43.5",odds:"-110"}},under:{close:{line:"u43.5",odds:"-110"}}}
+  }]}]}]});
+test("ESPN fallback quotes require exact pregame match and never claim book time",()=>{
+  const snap=espnFixture(), fromEspn=overlayNflEspnMarkets([game],{"20261220":snap},now)[0];
+  assert.deepEqual(nflBenchmarkDays([game],now),["20261220"]);
+  const {nfl_pregame_benchmark:b,...original}=fromEspn;
+  assert.deepEqual(original,game);
+  assert.equal(b.markets.h2h.home_price,-145);
+  assert.equal(b.markets.spreads.away_point,2.5);
+  assert.equal(b.markets.totals.point,43.5);
+  assert.equal(b.timestamp_kind,"feed_retrieval");
+  assert.equal(b.book_quote_time_verified,false);
+  assert.equal(b.markets.h2h.updated_at_utc,undefined);
+  assert.deepEqual(overlayNflEspnMarkets([game],{"20261220":snap},now+31*60_000),[game]);
+  assert.deepEqual(overlayNflEspnMarkets([game],{"20261220":snap},Date.parse(tip)),[game]);
+  const primary={...game,nfl_pregame_benchmark:{source:"The Odds API"}};
+  assert.deepEqual(overlayNflEspnMarkets([primary],{"20261220":snap},now),[primary]);
+  snap.events.push(snap.events[0]);
+  assert.deepEqual(overlayNflEspnMarkets([game],{"20261220":snap},now),[game]);
+});
+test("ESPN day snapshots back off and retain only the true capture timestamp",async()=>{
+  const records=new Map(), storage={get:k=>records.get(k),put:(k,v)=>records.set(k,v)};
+  let count=0;
+  const fetcher=async()=>++count===1 ? Response.json({events:espnFixture().events}) : new Response("",{status:502});
+  const first=await readEspnNflMarkets(storage,"20261220",{now,fetcher});
+  const cached=await readEspnNflMarkets(storage,"20261220",{now:now+60_000,fetcher});
+  const failedRefresh=await readEspnNflMarkets(storage,"20261220",{now:now+6*60_000,fetcher});
+  assert.equal(count,2);
+  assert.equal(first.fetchedAt,now);
+  assert.deepEqual(cached,first);
+  assert.deepEqual(failedRefresh,first);
 });
