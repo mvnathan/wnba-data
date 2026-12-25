@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T06:55:05.262607+00:00",
+  "generated_at_utc": "2026-12-25T15:57:08.184661+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -18,7 +18,7 @@
     "games": 16,
     "games_changed_by_availability": 3,
     "games_changed_by_combined": 3,
-    "availability_x_signals_available": 13,
+    "availability_x_signals_available": 14,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -200,15 +200,15 @@
         "predicted_winner": "Seattle Seahawks"
       },
       "availability_shadow": {
-        "predicted_home_points": 22.04,
+        "predicted_home_points": 21.36,
         "predicted_away_points": 19.09,
-        "predicted_margin": 2.95,
-        "predicted_total": 41.13,
-        "home_win_probability": 0.6005,
-        "away_win_probability": 0.3995,
+        "predicted_margin": 2.27,
+        "predicted_total": 40.45,
+        "home_win_probability": 0.5778,
+        "away_win_probability": 0.4222,
         "predicted_winner": "Seattle Seahawks",
-        "availability_margin_delta": 0.35,
-        "availability_total_delta": -1.67,
+        "availability_margin_delta": -0.33,
+        "availability_total_delta": -2.35,
         "signals_applied": [
           {
             "team": "LA",
@@ -222,6 +222,19 @@
             "published_at_utc": "2026-12-24T00:20:31.000Z",
             "url": "https://x.com/AdamSchefter/status/2135893346556190822",
             "text": "More about the Rams ruling out star WR Davante Adams for their Christmas night showdown vs. the Seahawks, via @sarahbarshop: https://t.co/UpO4zDFNgp"
+          },
+          {
+            "team": "SEA",
+            "player": "Joe Mixon",
+            "position": "RB",
+            "status": "out",
+            "confidence": 0.6807,
+            "base_points": 1.0,
+            "point_impact": 0.681,
+            "source": "@RapSheet",
+            "published_at_utc": "2026-12-25T12:13:59.000Z",
+            "url": "https://x.com/RapSheet/status/2136435286351458677",
+            "text": "The #Seahawks are planning to elevate RB Joe Mixon from the practice squad for tonight\u2019s against the #Rams \u2014 his first game since the playoffs after the 2024 season. Emmanuel Wilson should be the lead back, with both Zach Charbonnet (concussion) and Jadarian Price (ACL) out. https://t.co/KOdcfLbLIk"
           },
           {
             "team": "SEA",
@@ -239,15 +252,15 @@
         ]
       },
       "combined_shadow": {
-        "predicted_home_points": 22.04,
+        "predicted_home_points": 21.36,
         "predicted_away_points": 19.09,
-        "predicted_margin": 2.95,
-        "predicted_total": 41.13,
-        "home_win_probability": 0.6005,
-        "away_win_probability": 0.3995,
+        "predicted_margin": 2.27,
+        "predicted_total": 40.45,
+        "home_win_probability": 0.5778,
+        "away_win_probability": 0.4222,
         "predicted_winner": "Seattle Seahawks",
-        "combined_margin_delta_vs_production": 0.35,
-        "combined_total_delta_vs_production": -1.67,
+        "combined_margin_delta_vs_production": -0.33,
+        "combined_total_delta_vs_production": -2.35,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
