@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-24T22:50:32.672934Z",
-  "target_date": "2026-12-24",
+  "generated_at_utc": "2026-12-25T05:56:00.942884Z",
+  "target_date": "2026-12-25",
   "model_version": "tennis-v3-tournament-context",
   "eligibility": "At least one player ranked in the top 150",
-  "training_window": "2024-12-24 through 2026-12-23",
+  "training_window": "2024-12-25 through 2026-12-24",
   "data_source": "TennisMyLife historical results; ESPN schedule",
   "matches": [],
   "model_performance": [
@@ -13,12 +13,12 @@
       "holdout_matches": 1033,
       "holdout_start": "2026-07-02",
       "holdout_end": "2026-11-29",
-      "winner_accuracy": 0.6554,
-      "winner_auc": 0.7214,
-      "winner_log_loss": 0.6139,
-      "winner_brier_score": 0.2131,
-      "spread_mae_games": 4.006,
-      "total_mae_games": 5.331
+      "winner_accuracy": 0.667,
+      "winner_auc": 0.7225,
+      "winner_log_loss": 0.6143,
+      "winner_brier_score": 0.2132,
+      "spread_mae_games": 3.986,
+      "total_mae_games": 5.316
     },
     {
       "tour": "WTA",
