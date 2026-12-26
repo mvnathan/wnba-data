@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T13:39:46.804031+00:00",
+  "generated_at_utc": "2026-12-26T19:04:06.187829+00:00",
   "source_forecast_generated_at_utc": "2026-12-25T19:45:36.209955+00:00",
   "week": 16,
   "status": "shadow_only",
@@ -147,10 +147,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 45.3,
-        "wind_mph": 4.1,
-        "gust_mph": 11.0,
-        "precipitation_probability_pct": 14.0,
+        "temp_f": 44.5,
+        "wind_mph": 3.5,
+        "gust_mph": 8.3,
+        "precipitation_probability_pct": 11.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -169,11 +169,11 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 77.1,
-        "wind_mph": 5.5,
-        "gust_mph": 9.4,
-        "precipitation_probability_pct": 24.0,
-        "rain_mm_4h": 2.9,
+        "temp_f": 77.2,
+        "wind_mph": 4.9,
+        "gust_mph": 11.9,
+        "precipitation_probability_pct": 18.0,
+        "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
@@ -204,10 +204,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 47.0,
+        "temp_f": 46.4,
         "wind_mph": 4.7,
-        "gust_mph": 11.0,
-        "precipitation_probability_pct": 4.0,
+        "gust_mph": 10.3,
+        "precipitation_probability_pct": 5.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -226,10 +226,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 47.8,
-        "wind_mph": 5.7,
-        "gust_mph": 16.6,
-        "precipitation_probability_pct": 9.0,
+        "temp_f": 46.0,
+        "wind_mph": 4.8,
+        "gust_mph": 16.1,
+        "precipitation_probability_pct": 27.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -261,9 +261,9 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T21:00:00+00:00",
-        "temp_f": 48.0,
-        "wind_mph": 2.2,
-        "gust_mph": 4.3,
+        "temp_f": 46.0,
+        "wind_mph": 3.0,
+        "gust_mph": 4.5,
         "precipitation_probability_pct": 0.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
