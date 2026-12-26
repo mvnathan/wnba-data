@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T12:57:28.380405Z",
+  "generated_at_utc": "2026-12-26T21:46:32.064550Z",
   "metrics": [
     {
       "tour": "ATP",
@@ -8,10 +8,10 @@
       "holdout_start": "2026-07-02",
       "holdout_end": "2026-12-13",
       "winner_accuracy": 0.6747,
-      "winner_auc": 0.7245,
-      "winner_log_loss": 0.6129,
-      "winner_brier_score": 0.2126,
-      "spread_mae_games": 3.985,
+      "winner_auc": 0.7247,
+      "winner_log_loss": 0.6128,
+      "winner_brier_score": 0.2125,
+      "spread_mae_games": 3.984,
       "total_mae_games": 5.284
     },
     {
