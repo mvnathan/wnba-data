@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-26T01:10:30.855563+00:00",
-  "target_date": "2026-12-25",
+  "generated_at_utc": "2026-12-26T17:40:04.323982+00:00",
+  "target_date": "2026-12-26",
   "sport": "MLB",
   "model_version": "mlb-runs-v2",
   "model_status": "production",
-  "pitcher_stats_as_of": "2026-12-24",
+  "pitcher_stats_as_of": "2026-12-25",
   "features": [
     "recent offense",
     "recent run prevention",
