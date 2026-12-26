@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-26T13:30:16.054288+00:00",
+  "generated_at_utc": "2026-12-26T22:10:00.160339+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 1,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2136646391766380683",
-  "newest_id": "2136646391766380683",
+  "newest_id": "2136919955211968577",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,15 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2136919955211968577",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-26T20:19:54.000Z",
+      "text": "NWU coaches have never seen a football end game before.\n\nHOW THE HELL do you not hold like crazy and take the safety?????\n\nHas America gotten that stupid that the most obvious play call ever is completely hidden from the entire NWU coaching staff, AND all the announcers?",
+      "url": "https://x.com/FezzikSports/status/2136919955211968577"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
