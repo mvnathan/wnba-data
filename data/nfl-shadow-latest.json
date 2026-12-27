@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T06:29:07.627146+00:00",
+  "generated_at_utc": "2026-12-27T13:55:49.106118+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,8 +16,8 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 15,
-    "games_changed_by_availability": 9,
-    "games_changed_by_combined": 9,
+    "games_changed_by_availability": 8,
+    "games_changed_by_combined": 8,
     "availability_x_signals_available": 20,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
@@ -129,41 +129,27 @@
         "predicted_winner": "Seattle Seahawks"
       },
       "availability_shadow": {
-        "predicted_home_points": 22.02,
+        "predicted_home_points": 22.7,
         "predicted_away_points": 20.1,
-        "predicted_margin": 1.92,
-        "predicted_total": 42.12,
-        "home_win_probability": 0.5658,
-        "away_win_probability": 0.4342,
+        "predicted_margin": 2.6,
+        "predicted_total": 42.8,
+        "home_win_probability": 0.5856,
+        "away_win_probability": 0.4144,
         "predicted_winner": "Seattle Seahawks",
-        "availability_margin_delta": -0.68,
-        "availability_total_delta": -0.68,
-        "signals_applied": [
-          {
-            "team": "SEA",
-            "player": "Joe Mixon",
-            "position": "RB",
-            "status": "out",
-            "confidence": 0.6807,
-            "base_points": 1.0,
-            "point_impact": 0.681,
-            "source": "@RapSheet",
-            "published_at_utc": "2026-12-25T12:13:59.000Z",
-            "url": "https://x.com/RapSheet/status/2136435286351458677",
-            "text": "The #Seahawks are planning to elevate RB Joe Mixon from the practice squad for tonight\u2019s against the #Rams \u2014 his first game since the playoffs after the 2024 season. Emmanuel Wilson should be the lead back, with both Zach Charbonnet (concussion) and Jadarian Price (ACL) out. https://t.co/KOdcfLbLIk"
-          }
-        ]
+        "availability_margin_delta": 0.0,
+        "availability_total_delta": 0.0,
+        "signals_applied": []
       },
       "combined_shadow": {
-        "predicted_home_points": 22.02,
+        "predicted_home_points": 22.7,
         "predicted_away_points": 20.1,
-        "predicted_margin": 1.92,
-        "predicted_total": 42.12,
-        "home_win_probability": 0.5658,
-        "away_win_probability": 0.4342,
+        "predicted_margin": 2.6,
+        "predicted_total": 42.8,
+        "home_win_probability": 0.5856,
+        "away_win_probability": 0.4144,
         "predicted_winner": "Seattle Seahawks",
-        "combined_margin_delta_vs_production": -0.68,
-        "combined_total_delta_vs_production": -0.68,
+        "combined_margin_delta_vs_production": 0.0,
+        "combined_total_delta_vs_production": 0.0,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
