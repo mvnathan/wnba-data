@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-27T14:36:09.630495+00:00",
+  "generated_at_utc": "2026-12-27T18:12:56.948969+00:00",
   "target_date": "2026-12-27",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -55,7 +55,7 @@
         "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889647
+        "mae": 15.823980776889648
       }
     },
     "test": {
@@ -6086,8 +6086,24 @@
           "roster_value": 12.868951361047579
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -1320,
+      "market_away_moneyline": 800,
+      "market_home_spread": -17.5,
+      "market_home_spread_price": -106,
+      "market_away_spread": 17.5,
+      "market_away_spread_price": -114,
+      "market_total": 218.5,
+      "market_over_total_price": -111,
+      "market_under_total": 218.5,
+      "market_under_total_price": -109,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -8.07,
+      "model_market_total_edge": 4.82,
+      "model_market_home_win_edge": -0.0997
     },
     {
       "game_id": "401910196",
@@ -6123,8 +6139,24 @@
           "roster_value": 10.526583602412547
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -397,
+      "market_away_moneyline": 313,
+      "market_home_spread": -9.5,
+      "market_home_spread_price": -114,
+      "market_away_spread": 9.5,
+      "market_away_spread_price": -106,
+      "market_total": 228.5,
+      "market_over_total_price": -108,
+      "market_under_total": 228.5,
+      "market_under_total_price": -112,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 0.92,
+      "model_market_total_edge": -4.1,
+      "model_market_home_win_edge": 0.0475
     },
     {
       "game_id": "401910197",
@@ -6160,7 +6192,23 @@
           "roster_value": 11.4132515372596
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": null,
+      "market_away_moneyline": null,
+      "market_home_spread": -9.5,
+      "market_home_spread_price": null,
+      "market_away_spread": 9.5,
+      "market_away_spread_price": null,
+      "market_total": 215.5,
+      "market_over_total_price": null,
+      "market_under_total": 215.5,
+      "market_under_total_price": null,
       "x_availability_adjustments": [],
+      "model_market_spread_edge": -8.93,
+      "model_market_total_edge": 9.03,
       "model_market_home_win_edge": null
     },
     {
@@ -6197,8 +6245,24 @@
           "roster_value": 10.644038379088817
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -441,
+      "market_away_moneyline": 343,
+      "market_home_spread": -10.5,
+      "market_home_spread_price": -114,
+      "market_away_spread": 10.5,
+      "market_away_spread_price": -106,
+      "market_total": 212.5,
+      "market_over_total_price": -110,
+      "market_under_total": 212.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -4.86,
+      "model_market_total_edge": 4.61,
+      "model_market_home_win_edge": -0.0774
     },
     {
       "game_id": "401910199",
@@ -6234,8 +6298,24 @@
           "roster_value": 10.994808531954375
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -339,
+      "market_away_moneyline": 272,
+      "market_home_spread": -9.5,
+      "market_home_spread_price": -104,
+      "market_away_spread": 9.5,
+      "market_away_spread_price": -116,
+      "market_total": 221.5,
+      "market_over_total_price": -110,
+      "market_under_total": 221.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 4.88,
+      "model_market_total_edge": -2.0,
+      "model_market_home_win_edge": 0.1062
     },
     {
       "game_id": "401910200",
@@ -6271,8 +6351,24 @@
           "roster_value": 11.447475280099988
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": 120,
+      "market_away_moneyline": -142,
+      "market_home_spread": 2.5,
+      "market_home_spread_price": -108,
+      "market_away_spread": -2.5,
+      "market_away_spread_price": -112,
+      "market_total": 235.5,
+      "market_over_total_price": -107,
+      "market_under_total": 235.5,
+      "market_under_total_price": -113,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 7.22,
+      "model_market_total_edge": -3.87,
+      "model_market_home_win_edge": 0.2276
     },
     {
       "game_id": "401910201",
@@ -6308,6 +6404,20 @@
           "roster_value": 11.811498858629996
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -134,
+      "market_away_moneyline": 113,
+      "market_home_spread": -2.5,
+      "market_home_spread_price": -108,
+      "market_away_spread": 2.5,
+      "market_away_spread_price": -112,
+      "market_total": 218.5,
+      "market_over_total_price": -109,
+      "market_under_total": 218.5,
+      "market_under_total_price": -111,
       "base_predicted_home_points": 113.31618194530121,
       "base_predicted_away_points": 110.16328934514475,
       "x_availability_adjustments": [
@@ -6321,7 +6431,9 @@
           "text": "Portland brings back Trent to provide a 39% 3-point shooter on the wings with star Damian Lillard out indefinitely in the NBA\u2019s fitness to play panel. Trent will earn approximately $17.3 million for the season between Milwaukee and Portland. The Bucks will pay Trent just for https://t.co/tWI0DnVfFg"
         }
       ],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 1.14,
+      "model_market_total_edge": 4.49,
+      "model_market_home_win_edge": 0.0651
     },
     {
       "game_id": "401910202",
@@ -6357,8 +6469,24 @@
           "roster_value": 12.906899534104463
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -191,
+      "market_away_moneyline": 160,
+      "market_home_spread": -4.5,
+      "market_home_spread_price": -114,
+      "market_away_spread": 4.5,
+      "market_away_spread_price": -106,
+      "market_total": 221.5,
+      "market_over_total_price": -110,
+      "market_under_total": 221.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 4.57,
+      "model_market_total_edge": -9.66,
+      "model_market_home_win_edge": 0.0999
     },
     {
       "game_id": "401910203",
@@ -6394,8 +6522,24 @@
           "roster_value": 11.041956985105221
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -440,
+      "market_away_moneyline": 342,
+      "market_home_spread": -10.5,
+      "market_home_spread_price": -115,
+      "market_away_spread": 10.5,
+      "market_away_spread_price": -106,
+      "market_total": 233.5,
+      "market_over_total_price": -110,
+      "market_under_total": 233.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -11.39,
+      "model_market_total_edge": -1.64,
+      "model_market_home_win_edge": -0.3242
     },
     {
       "game_id": "401910204",
@@ -6431,8 +6575,24 @@
           "roster_value": 12.899837952652078
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -103,
+      "market_away_moneyline": -115,
+      "market_home_spread": 1.5,
+      "market_home_spread_price": -111,
+      "market_away_spread": -1.5,
+      "market_away_spread_price": -108,
+      "market_total": 230.5,
+      "market_over_total_price": -106,
+      "market_under_total": 230.5,
+      "market_under_total_price": -114,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 4.45,
+      "model_market_total_edge": 0.95,
+      "model_market_home_win_edge": 0.1347
     },
     {
       "game_id": "401910205",
@@ -6468,8 +6628,24 @@
           "roster_value": 13.399601605200303
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": 311,
+      "market_away_moneyline": -394,
+      "market_home_spread": 9.5,
+      "market_home_spread_price": -113,
+      "market_away_spread": -9.5,
+      "market_away_spread_price": -107,
+      "market_total": 220.5,
+      "market_over_total_price": -110,
+      "market_under_total": 220.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 3.28,
+      "model_market_total_edge": 0.49,
+      "model_market_home_win_edge": 0.061
     },
     {
       "game_id": "401910206",
@@ -6505,8 +6681,24 @@
           "roster_value": 9.975678989877283
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at": "2026-12-27T18:14:30.756673+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -131,
+      "market_away_moneyline": 111,
+      "market_home_spread": -2.5,
+      "market_home_spread_price": -109,
+      "market_away_spread": 2.5,
+      "market_away_spread_price": -111,
+      "market_total": 221.5,
+      "market_over_total_price": -110,
+      "market_under_total": 221.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -2.5,
+      "model_market_total_edge": 2.42,
+      "model_market_home_win_edge": -0.0061
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
