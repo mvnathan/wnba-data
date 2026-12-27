@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-27T13:43:53.944480+00:00",
+  "generated_at_utc": "2026-12-27T22:31:33.840377+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2136919955211968577",
-  "newest_id": "2137074865668821016",
+  "since_id_used": "2137074865668821016",
+  "newest_id": "2137293675822821462",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2137074865668821016",
+      "post_id": "2137293675822821462",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-27T06:35:27.000Z",
-      "text": "Another chapter from the same book where 50 cent speaks about Floyd Mayweather gambling a million dollars on games and how 50 lost 20K betting on Broner vs Pacquiao, which was a very ridiculous bet if you've watched Broner's career post Maidana fight. \n\nThe night of the https://t.co/Qno6JxEfjE https://t.co/nbp3Scwacv",
-      "url": "https://x.com/iamrahstradamus/status/2137074865668821016"
+      "published_at_utc": "2026-12-27T21:04:55.000Z",
+      "text": "Jacoby Brissett takes so many sacks. There were times in this game where the Ravens were at or close to field goal range and he would just get sacked and kill the drive. I know the a ravens oline is rough but you can\u2019t win with his type of Qb play.",
+      "url": "https://x.com/iamrahstradamus/status/2137293675822821462"
+    },
+    {
+      "post_id": "2137237605268046291",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-27T17:22:07.000Z",
+      "text": "ICYMI over the holidays, here\u2019s what\u2019s left from our Week 16 Four Square Parlay from the games to come with @HPbasketball\u2026\n\nhttps://t.co/7AsaZrEtTn https://t.co/u9fFdzwbBf",
+      "url": "https://x.com/wheatonbrando/status/2137237605268046291"
     }
   ],
   "promotion_thresholds": {
