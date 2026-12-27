@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T23:58:26.728807+00:00",
+  "generated_at_utc": "2026-12-27T06:25:30.956847+00:00",
   "source_forecast_generated_at_utc": "2026-12-25T19:45:36.209955+00:00",
   "week": 16,
   "status": "shadow_only",
@@ -99,19 +99,6 @@
   },
   "games": [
     {
-      "game_id": "2026_16_WAS_MIN",
-      "game_date_utc": "2026-12-27T01:00:00Z",
-      "away_team": "Washington Commanders",
-      "home_team": "Minnesota Vikings",
-      "stadium": "U.S. Bank Stadium",
-      "roof": "dome",
-      "weather_status": "indoor",
-      "weather": null,
-      "baseline_total": 41.9,
-      "shadow_total": 43.8,
-      "shadow_adjustment": 1.91
-    },
-    {
       "game_id": "2026_16_TB_ATL",
       "game_date_utc": "2026-12-27T18:00:00Z",
       "away_team": "Tampa Bay Buccaneers",
@@ -134,11 +121,11 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 45.6,
-        "wind_mph": 3.5,
-        "gust_mph": 9.8,
+        "temp_f": 43.3,
+        "wind_mph": 0.9,
+        "gust_mph": 10.5,
         "precipitation_probability_pct": 11.0,
-        "rain_mm_4h": 0.0,
+        "rain_mm_4h": 0.4,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
       },
@@ -156,10 +143,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 79.6,
-        "wind_mph": 6.0,
-        "gust_mph": 11.2,
-        "precipitation_probability_pct": 14.0,
+        "temp_f": 80.7,
+        "wind_mph": 6.5,
+        "gust_mph": 11.0,
+        "precipitation_probability_pct": 9.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -191,10 +178,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 47.0,
-        "wind_mph": 4.7,
-        "gust_mph": 11.4,
-        "precipitation_probability_pct": 3.0,
+        "temp_f": 47.7,
+        "wind_mph": 1.6,
+        "gust_mph": 6.3,
+        "precipitation_probability_pct": 7.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -213,10 +200,10 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T18:00:00+00:00",
-        "temp_f": 48.3,
-        "wind_mph": 8.5,
-        "gust_mph": 15.2,
-        "precipitation_probability_pct": 11.0,
+        "temp_f": 46.7,
+        "wind_mph": 3.9,
+        "gust_mph": 10.3,
+        "precipitation_probability_pct": 13.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
         "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
@@ -248,9 +235,9 @@
       "weather_status": "forecast",
       "weather": {
         "forecast_hour_utc": "2026-12-27T21:00:00+00:00",
-        "temp_f": 46.9,
-        "wind_mph": 3.1,
-        "gust_mph": 4.9,
+        "temp_f": 46.8,
+        "wind_mph": 0.8,
+        "gust_mph": 6.0,
         "precipitation_probability_pct": 0.0,
         "rain_mm_4h": 0.0,
         "snow_cm_4h": 0.0,
