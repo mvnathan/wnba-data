@@ -1,37 +1,37 @@
 {
-  "generated_at_utc": "2026-12-27T22:12:44.675900Z",
-  "target_date": "2026-12-27",
+  "generated_at_utc": "2026-12-28T06:17:39.140695Z",
+  "target_date": "2026-12-28",
   "model_version": "tennis-v3-tournament-context",
   "eligibility": "At least one player ranked in the top 150",
-  "training_window": "2024-12-27 through 2026-12-26",
+  "training_window": "2024-12-28 through 2026-12-27",
   "data_source": "TennisMyLife historical results; ESPN schedule",
   "matches": [],
   "model_performance": [
     {
       "tour": "ATP",
-      "training_matches": 5178,
+      "training_matches": 5177,
       "holdout_matches": 1036,
       "holdout_start": "2026-07-02",
       "holdout_end": "2026-12-13",
-      "winner_accuracy": 0.6747,
-      "winner_auc": 0.7247,
-      "winner_log_loss": 0.6128,
-      "winner_brier_score": 0.2125,
-      "spread_mae_games": 3.984,
-      "total_mae_games": 5.284
+      "winner_accuracy": 0.6651,
+      "winner_auc": 0.7229,
+      "winner_log_loss": 0.6137,
+      "winner_brier_score": 0.213,
+      "spread_mae_games": 3.991,
+      "total_mae_games": 5.291
     },
     {
       "tour": "WTA",
-      "training_matches": 4784,
+      "training_matches": 4782,
       "holdout_matches": 957,
       "holdout_start": "2026-07-02",
       "holdout_end": "2026-11-22",
-      "winner_accuracy": 0.6646,
-      "winner_auc": 0.7384,
+      "winner_accuracy": 0.6625,
+      "winner_auc": 0.739,
       "winner_log_loss": 0.5988,
-      "winner_brier_score": 0.2067,
-      "spread_mae_games": 4.397,
-      "total_mae_games": 4.585
+      "winner_brier_score": 0.2066,
+      "spread_mae_games": 4.386,
+      "total_mae_games": 4.588
     }
   ]
 }
