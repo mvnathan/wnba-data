@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-28T17:50:48.895940+00:00",
+  "generated_at_utc": "2026-12-28T22:55:31.033305+00:00",
   "target_date": "2026-12-28",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -26,7 +26,7 @@
         "accuracy": 0.6091644204851752
       },
       "winner_rf": {
-        "brier": 0.2419912357988593,
+        "brier": 0.24199123579885937,
         "accuracy": 0.5822102425876011
       },
       "winner_extra_trees": {
@@ -55,7 +55,7 @@
         "mae": 15.750307765858192
       },
       "total_extra_trees": {
-        "mae": 15.823980776889647
+        "mae": 15.823980776889643
       }
     },
     "test": {
@@ -6087,23 +6087,23 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-28T17:54:19.015016+00:00",
-      "market_observed_at": "2026-12-28T17:54:19.015016+00:00",
+      "market_updated_at": "2026-12-28T22:58:55.881619+00:00",
+      "market_observed_at": "2026-12-28T22:58:55.881619+00:00",
       "market_observed_at_kind": "feed_fetch",
-      "market_home_moneyline": -173,
-      "market_away_moneyline": 145,
-      "market_home_spread": -3.5,
-      "market_home_spread_price": -117,
-      "market_away_spread": 3.5,
-      "market_away_spread_price": -104,
+      "market_home_moneyline": -179,
+      "market_away_moneyline": 150,
+      "market_home_spread": -4.5,
+      "market_home_spread_price": -104,
+      "market_away_spread": 4.5,
+      "market_away_spread_price": -116,
       "market_total": 222.5,
       "market_over_total_price": -113,
       "market_under_total": 222.5,
       "market_under_total_price": -107,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": 4.08,
+      "model_market_spread_edge": 3.08,
       "model_market_total_edge": -1.98,
-      "model_market_home_win_edge": 0.1107
+      "model_market_home_win_edge": 0.103
     },
     {
       "game_id": "401910208",
@@ -6140,21 +6140,21 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-28T17:54:19.015016+00:00",
-      "market_observed_at": "2026-12-28T17:54:19.015016+00:00",
+      "market_updated_at": "2026-12-28T22:58:55.881619+00:00",
+      "market_observed_at": "2026-12-28T22:58:55.881619+00:00",
       "market_observed_at_kind": "feed_fetch",
       "market_home_moneyline": -405,
       "market_away_moneyline": 319,
-      "market_home_spread": -10.5,
-      "market_home_spread_price": -108,
-      "market_away_spread": 10.5,
-      "market_away_spread_price": -112,
+      "market_home_spread": -9.5,
+      "market_home_spread_price": -114,
+      "market_away_spread": 9.5,
+      "market_away_spread_price": -106,
       "market_total": 221.5,
-      "market_over_total_price": -110,
+      "market_over_total_price": -115,
       "market_under_total": 221.5,
-      "market_under_total_price": -110,
+      "market_under_total_price": -105,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": -2.08,
+      "model_market_spread_edge": -1.08,
       "model_market_total_edge": 3.34,
       "model_market_home_win_edge": -0.045
     },
@@ -6193,8 +6193,8 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-28T17:54:19.015016+00:00",
-      "market_observed_at": "2026-12-28T17:54:19.015016+00:00",
+      "market_updated_at": "2026-12-28T22:58:55.881619+00:00",
+      "market_observed_at": "2026-12-28T22:58:55.881619+00:00",
       "market_observed_at_kind": "feed_fetch",
       "market_home_moneyline": -372,
       "market_away_moneyline": 296,
@@ -6224,19 +6224,19 @@
       "home_team": "Denver Nuggets",
       "away_team": "Minnesota Timberwolves",
       "model_version": "nba-v2-roster-four-factors",
-      "home_win_probability": 0.654303808072388,
-      "away_win_probability": 0.34569619192761203,
-      "predicted_margin": 4.772878755048936,
-      "predicted_total": 234.0401853556408,
-      "predicted_home_points": 119.40653205534487,
-      "predicted_away_points": 114.63365330029593,
+      "home_win_probability": 0.693816662111424,
+      "away_win_probability": 0.306183337888576,
+      "predicted_margin": 5.788894237822959,
+      "predicted_total": 233.88193334210962,
+      "predicted_home_points": 119.83541378996628,
+      "predicted_away_points": 114.04651955214334,
       "predicted_winner": "Denver Nuggets",
       "roster_context": {
         "home": {
-          "continuity": 0.4740770901194354,
-          "incoming_share": 0.5259229098805647,
-          "top3_share": 0.3327452044878755,
-          "roster_value": 13.040722714674724
+          "continuity": 0.532118011476159,
+          "incoming_share": 0.467881988523841,
+          "top3_share": 0.3643934392931498,
+          "roster_value": 13.048961300216833
         },
         "away": {
           "continuity": 0.6581920903954802,
@@ -6246,23 +6246,23 @@
         }
       },
       "market_bookmaker": "DraftKings",
-      "market_updated_at": "2026-12-28T17:54:19.015016+00:00",
-      "market_observed_at": "2026-12-28T17:54:19.015016+00:00",
+      "market_updated_at": "2026-12-28T22:58:55.881619+00:00",
+      "market_observed_at": "2026-12-28T22:58:55.881619+00:00",
       "market_observed_at_kind": "feed_fetch",
-      "market_home_moneyline": -216,
-      "market_away_moneyline": 180,
-      "market_home_spread": -5.5,
+      "market_home_moneyline": -228,
+      "market_away_moneyline": 189,
+      "market_home_spread": -6.5,
       "market_home_spread_price": -108,
-      "market_away_spread": 5.5,
+      "market_away_spread": 6.5,
       "market_away_spread_price": -112,
-      "market_total": 231.5,
-      "market_over_total_price": -110,
-      "market_under_total": 231.5,
-      "market_under_total_price": -110,
+      "market_total": 230.5,
+      "market_over_total_price": -105,
+      "market_under_total": 230.5,
+      "market_under_total_price": -115,
       "x_availability_adjustments": [],
-      "model_market_spread_edge": -0.73,
-      "model_market_total_edge": 2.54,
-      "model_market_home_win_edge": -0.0025
+      "model_market_spread_edge": -0.71,
+      "model_market_total_edge": 3.38,
+      "model_market_home_win_edge": 0.0262
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
