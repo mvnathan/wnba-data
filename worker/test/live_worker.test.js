@@ -7,7 +7,7 @@ import {
   predictionDateStamps,
   projectLiveGame,
 } from "../src/index.js";
-import { mergeTennisScores, normalizeTennisEvent, shouldPollLive } from "../src/stateful_index.js";
+import worker, { mergeTennisScores, normalizeTennisEvent, shouldPollLive } from "../src/stateful_index.js";
 import { buildAlerts } from "../src/alerts.js";
 import { createVapidKeys } from "../src/push.js";
 
@@ -67,4 +67,32 @@ test("VAPID keys are generated in browser push format", async () => {
   const keys = await createVapidKeys();
   assert.equal(keys.publicKey.length, 87);
   assert.equal(keys.privateJwk.crv, "P-256");
+});
+
+
+test("valid empty tennis predictions still display nonmodel singles, stale forecasts stay hidden", async t => {
+  const today=new Date().toISOString().slice(0,10), base={target_date:today,matches:[]};
+  const sc={Stages:[{Scd:"six-kings-slam",Snm:"Six Kings Slam",Cnm:"Exhibition",Events:[
+    {Eid:"123",Eps:"NS",T1:[{Nm:"Carlos Alcaraz"}],T2:[{Nm:"Lorenzo Musetti"}]},
+    {Eid:"124",Eps:"NS",T1:[{Nm:"A"},{Nm:"B"}],T2:[{Nm:"C"},{Nm:"D"}]}
+  ]}]};
+  const prior=globalThis.caches;
+  globalThis.caches={default:{match:async()=>null,put:async()=>{}}};
+  try {
+    t.mock.method(globalThis,"fetch",async u=>String(u?.url||u).includes("tennis-latest")?Response.json(base):Response.json(sc));
+    const request=()=>worker.fetch(new Request("https://example.test/api/tennis"),{},{}).then(r=>r.json());
+    let d=await request();
+    assert.equal(d.prediction_status,"available");
+    assert.equal(d.schedule_status,"available");
+    assert.equal(d.matches.length,0);
+    assert.equal(d.schedule_matches.length,1);
+    assert.equal(d.schedule_matches[0].competition,"Exhibition");
+    assert.equal(d.schedule_matches[0].schedule_only,true);
+    base.target_date="2020-01-01";
+    base.matches=[{match_id:"stale",player_1:"Carlos Alcaraz",player_2:"Lorenzo Musetti"}];
+    d=await request();
+    assert.equal(d.prediction_status,"stale_or_invalid");
+    assert.equal(d.matches.length,0);
+    assert.equal(d.schedule_matches.length,1);
+  } finally { globalThis.caches=prior; }
 });
