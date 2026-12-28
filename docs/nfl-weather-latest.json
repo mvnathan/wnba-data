@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-27T19:05:11.650025+00:00",
-  "source_forecast_generated_at_utc": "2026-12-27T18:50:06.590469+00:00",
+  "generated_at_utc": "2026-12-28T00:12:16.620280+00:00",
+  "source_forecast_generated_at_utc": "2026-12-27T22:06:16.207248+00:00",
   "week": 16,
   "status": "shadow_only",
   "production_modified": false,
@@ -98,41 +98,6 @@
     }
   },
   "games": [
-    {
-      "game_id": "2026_16_TEN_LV",
-      "game_date_utc": "2026-12-27T21:05:00Z",
-      "away_team": "Tennessee Titans",
-      "home_team": "Las Vegas Raiders",
-      "stadium": "Allegiant Stadium",
-      "roof": "dome",
-      "weather_status": "indoor",
-      "weather": null,
-      "baseline_total": 49.8,
-      "shadow_total": 51.7,
-      "shadow_adjustment": 1.91
-    },
-    {
-      "game_id": "2026_16_SF_KC",
-      "game_date_utc": "2026-12-27T21:25:00Z",
-      "away_team": "San Francisco 49ers",
-      "home_team": "Kansas City Chiefs",
-      "stadium": "GEHA Field at Arrowhead Stadium",
-      "roof": "outdoors",
-      "weather_status": "forecast",
-      "weather": {
-        "forecast_hour_utc": "2026-12-27T21:00:00+00:00",
-        "temp_f": 46.1,
-        "wind_mph": 2.8,
-        "gust_mph": 5.8,
-        "precipitation_probability_pct": 0.0,
-        "rain_mm_4h": 0.0,
-        "snow_cm_4h": 0.0,
-        "source": "Open-Meteo hourly grid forecast (10m wind; not in-stadium measurement)"
-      },
-      "baseline_total": 46.3,
-      "shadow_total": 45.7,
-      "shadow_adjustment": -0.61
-    },
     {
       "game_id": "2026_16_JAX_DAL",
       "game_date_utc": "2026-12-28T01:20:00Z",
