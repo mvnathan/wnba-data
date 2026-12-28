@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-27T22:31:33.840377+00:00",
+  "generated_at_utc": "2026-12-28T07:03:53.986130+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 5,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2137074865668821016",
-  "newest_id": "2137293675822821462",
+  "since_id_used": "2137293675822821462",
+  "newest_id": "2137414374784442675",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,39 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2137293675822821462",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-27T21:04:55.000Z",
-      "text": "Jacoby Brissett takes so many sacks. There were times in this game where the Ravens were at or close to field goal range and he would just get sacked and kill the drive. I know the a ravens oline is rough but you can\u2019t win with his type of Qb play.",
-      "url": "https://x.com/iamrahstradamus/status/2137293675822821462"
+      "post_id": "2137414374784442675",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-28T05:04:32.000Z",
+      "text": "welp. days don\u2019t get much worse or stupider than that.\n\n\u274c got 44 at the half and didn\u2019t even get o54.5 let alone the escalator when Lamb dropped a td that would\u2019ve hit the over and likely an escalator and his alt\n\u274c got Voodoo Steelers and didn\u2019t hit anyway\n\u274c got a Pittsburgh https://t.co/mL7UJmAz5N",
+      "url": "https://x.com/wheatonbrando/status/2137414374784442675"
     },
     {
-      "post_id": "2137237605268046291",
+      "post_id": "2137407204474937395",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-27T17:22:07.000Z",
-      "text": "ICYMI over the holidays, here\u2019s what\u2019s left from our Week 16 Four Square Parlay from the games to come with @HPbasketball\u2026\n\nhttps://t.co/7AsaZrEtTn https://t.co/u9fFdzwbBf",
-      "url": "https://x.com/wheatonbrando/status/2137237605268046291"
+      "published_at_utc": "2026-12-28T04:36:03.000Z",
+      "text": "Unreal under.\n\nWhat a day.",
+      "url": "https://x.com/wheatonbrando/status/2137407204474937395"
+    },
+    {
+      "post_id": "2137396657876803757",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-28T03:54:08.000Z",
+      "text": "Why does Dak always throw deep on 3rd and 4th and 1? Like ALWAYS? Like it feels like he never tries to make the basic play and move the chains. It drives me insane.",
+      "url": "https://x.com/iamrahstradamus/status/2137396657876803757"
+    },
+    {
+      "post_id": "2137387002027016405",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-28T03:15:46.000Z",
+      "text": "Super sharp Pros like @d_feustel can win playing non Wong 6 point teasers, 10 point and 13 point sweetheart teasers, and huge Mline favorite parlays.\n\nBy contrast, the average handicappers giving these out will routinely (in highly technical terms) get their clients teeth kicked",
+      "url": "https://x.com/FezzikSports/status/2137387002027016405"
+    },
+    {
+      "post_id": "2137364796752416942",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-28T01:47:32.000Z",
+      "text": "I'm no longer a fan of the Dallas Cowboys. \n\nI've completely renounced my fandom until someone competent takes over the front office.",
+      "url": "https://x.com/iamrahstradamus/status/2137364796752416942"
     }
   ],
   "promotion_thresholds": {
