@@ -10,7 +10,7 @@
 <body>
 <header><div class="head"><div class="topline"><a class="back" href="index.html">← Model hub</a><span class="sub">Independent forecast</span></div><h1>ATP + WTA Decision Dashboard</h1><div class="sub">Live scores · winner · game spread · total games · top-150 eligible matches</div></div><nav class="tabs"><button class="tab active" data-tab="today">Today</button><button class="tab" data-tab="performance">Performance</button><button class="tab" data-tab="method">Method</button></nav></header>
 <main>
-<section id="today" class="panel active"><div id="status" class="status">Loading today’s matches…</div><div class="edge-map"><div class="edge-map-head"><div><h2>Tennis Daily Edge Map</h2><div class="sub">ATP + WTA only · strongest model-vs-market disagreement shown for each match</div></div><div class="edge-legend">↑ favors Player 1 / over · ↓ favors Player 2 / under</div></div><div class="edge-map-scroll"><div class="edge-map-grid"><div class="edge-axis"><div></div><div>Morning</div><div>Midday</div><div>Afternoon</div><div>Evening</div><div>Late</div></div><div id="tennis-edge-rows"></div></div></div></div><div class="filterrow"><button class="chip active" data-tour="ALL">All</button><button class="chip" data-tour="LIVE">Live</button><button class="chip" data-tour="ATP">ATP</button><button class="chip" data-tour="WTA">WTA</button><button class="chip" id="refresh-now" type="button">Refresh data</button></div><div id="games"></div></section>
+<section id="today" class="panel active"><div id="status" class="status">Loading today’s matches…</div><div class="edge-map"><div class="edge-map-head"><div><h2>Tennis Daily Edge Map</h2><div class="sub">ATP + WTA only · strongest model-vs-market disagreement shown for each match</div></div><div class="edge-legend">↑ favors Player 1 / over · ↓ favors Player 2 / under</div></div><div class="edge-map-scroll"><div class="edge-map-grid"><div class="edge-axis"><div></div><div>Morning</div><div>Midday</div><div>Afternoon</div><div>Evening</div><div>Late</div></div><div id="tennis-edge-rows"></div></div></div></div><div class="filterrow"><button class="chip active" data-tour="ALL">All</button><button class="chip" data-tour="LIVE">Live</button><button class="chip" data-tour="ATP">ATP</button><button class="chip" data-tour="WTA">WTA</button><button class="chip" id="refresh-now" type="button">Refresh data</button></div><div id="games"></div><div class="section"><h2>Other singles · schedule and scores only</h2><div class="sub">LiveScore coverage is not exhaustive. Exhibitions, ITF, UTR and matches without an eligible forecast are not model recommendations. Broader calendars: <a href="https://www.itftennis.com/en/itf-tours/mens-world-tennis-tour/">ITF men</a> · <a href="https://www.itftennis.com/en/itf-tours/womens-world-tennis-tour/">ITF women</a> · <a href="https://www.unitedcup.com/">United Cup</a>.</div><div id="other-games"></div></div></section>
 <section id="performance" class="panel"><div class="section"><h2>ATP Performance</h2><div id="atp-market-performance"></div></div><div class="section"><h2>WTA Performance</h2><div id="wta-market-performance"></div></div><details class="section"><summary style="cursor:pointer;font-weight:900">Model diagnostics</summary><div id="tennis-performance-explorer"></div><div id="metrics" class="metrics" style="margin-top:12px"></div><div class="foot">Diagnostics preserve the issued-prediction and chronological holdout views.</div></details></section>
 <section id="method" class="panel"><div class="section"><h2>Model and score delivery</h2><div class="foot" style="font-size:.78rem">Separate ATP and WTA models use the most recent 730 days of eligible matches. LiveScore supplies the near-real-time scoring overlay through Cloudflare; pregame predictions remain available if that overlay is temporarily unavailable. The page refreshes every 15 seconds.</div><div class="foot">The spread is Player 1 games minus Player 2 games. Positive values favor Player 1; negative values favor Player 2. Predictions are estimates, not guarantees.</div></div></section>
 </main>
@@ -24,6 +24,20 @@ const P=v=>N(Number(v)*100,1)+'%';
 const R=v=>v?new Date(v).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'TBD';
 let data={matches:[]},filter='ALL',feedWarning='';
 function isLive(m){return m.live_state==='in'}
+const currentUtcDay=()=>new Date().toISOString().slice(0,10);
+const known=v=>v!==null&&v!==undefined&&v!==''&&Number.isFinite(Number(v));
+const escText=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderOther(){
+  const root=document.getElementById('other-games');
+  if(data.schedule_status!=='available'||data.schedule_date!==currentUtcDay()){
+    root.innerHTML='<div class="empty">Other match schedule is currently unavailable.</div>';return;
+  }
+  const rows=(data.schedule_matches||[]).filter(m=>filter==='ALL'||(filter==='LIVE'&&isLive(m))||(filter!=='LIVE'&&String(m.competition).toUpperCase().includes(filter)));
+  root.innerHTML=rows.length?rows.map(m=>{
+    const sets=(m.set_scores||[]).filter(s=>known(s.player_1)&&known(s.player_2)).map(s=>escText(s.player_1)+'–'+escText(s.player_2)).join(' · ');
+    return '<article class="card"><div class="gamehead"><div><div class="tour">'+escText(m.competition||'Other')+' · '+escText(m.tournament)+'</div><div class="match">'+escText(m.player_1)+' vs '+escText(m.player_2)+'</div><div class="meta">Schedule only · no model forecast'+(sets?' · Sets '+sets:'')+'</div></div><div class="badge">'+escText(m.live_status)+'</div></div></article>';
+  }).join(''):'<div class="empty">No other singles returned by LiveScore for this filter. See the broader calendars above.</div>';
+}
 function tennisTimeBucket(v){const h=Number(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'2-digit',hour12:false}).format(new Date(v)));if(h<10)return 0;if(h<14)return 1;if(h<18)return 2;if(h<22)return 3;return 4}
 function tennisEdge(m){
   const choices=[];
@@ -31,7 +45,7 @@ function tennisEdge(m){
     const v=Number(m.predicted_game_margin_player_1)-Number(m.market_margin_player_1);
     choices.push({kind:'Spread',v,label:(v>=0?'P1 ':'P2 ')+Math.abs(v).toFixed(1)+'g'});
   }
-  if(Number.isFinite(Number(m.market_total_games))&&Number.isFinite(Number(m.predicted_total_games))){
+  if(known(m.market_total_games)&&Number.isFinite(Number(m.predicted_total_games))){
     const v=Number(m.predicted_total_games)-Number(m.market_total_games);
     choices.push({kind:'Total',v,label:(v>=0?'OVER ':'UNDER ')+N(m.market_total_games)});
   }
@@ -50,7 +64,7 @@ function renderTennisEdgeMap(matches){
     const text=e?((e.v>=0?'↑ ':'↓ ')+e.label+' · '+(e.v>=0?'+':'')+N(e.v,e.kind==='Winner'?0:1)+(e.kind==='Winner'?'pp':'g')):('MODEL '+m.predicted_winner+' '+P(m.winner_confidence));
     const slots=Array.from({length:5},(_,i)=>'<div class="edge-slot">'+(i===bucket?'<div class="edge-signal '+dir+'">'+text+'</div>':'')+'</div>').join('');
     return '<div class="edge-row"><div class="edge-match"><b>'+m.player_1+' vs '+m.player_2+'</b><span>'+m.tour+' · '+(m.tournament||'')+(isLive(m)?' · LIVE':'')+'</span></div>'+slots+'</div>';
-  }).join(''):'<div class="empty">No tennis matches are available for the current slate.</div>';
+  }).join(''):'<div class="empty">No eligible model forecasts for the current slate.</div>';
 }
 function scoreBoard(m){
   if(!m.set_scores?.length)return '';
@@ -59,8 +73,8 @@ function scoreBoard(m){
   return `<div class="score-scroll" role="region" aria-label="Set-by-set score; swipe horizontally for all sets" tabindex="0"><div class="scoreboard"><div></div>${sets.map((_,i)=>`<div class="score-label">S${i+1}</div>`).join('')}<div class="score-label">Sets</div><div class="score-name ${m.serving_player===1?'server':''}">${m.player_1}${m.player_1_game_points!==null&&m.live_state==='in'?' · '+m.player_1_game_points:''}</div>${cells(1)}<div class="sets">${m.player_1_sets??'—'}</div><div class="score-name ${m.serving_player===2?'server':''}">${m.player_2}${m.player_2_game_points!==null&&m.live_state==='in'?' · '+m.player_2_game_points:''}</div>${cells(2)}<div class="sets">${m.player_2_sets??'—'}</div></div></div>`;
 }
 function marketPanel(m){
-  const spread=Number(m.predicted_game_margin_player_1)-Number(m.market_margin_player_1),total=Number(m.predicted_total_games)-Number(m.market_total_games),prob=Number(m.player_1_win_probability)-Number(m.market_player_1_probability);
-  if(!Number.isFinite(Number(m.market_margin_player_1))&&!Number.isFinite(Number(m.market_total_games))&&!Number.isFinite(Number(m.market_player_1_probability)))return '';
+  const gap=(a,b)=>known(a)&&known(b)?Number(a)-Number(b):NaN;const spread=gap(m.predicted_game_margin_player_1,m.market_margin_player_1),total=gap(m.predicted_total_games,m.market_total_games),prob=gap(m.player_1_win_probability,m.market_player_1_probability);
+  if(!Number.isFinite(Number(m.market_margin_player_1))&&!known(m.market_total_games)&&!Number.isFinite(Number(m.market_player_1_probability)))return '';
   const strong=(value,threshold)=>Number.isFinite(value)&&Math.abs(value)>=threshold?' style="border-color:rgba(241,204,114,.65)"':'';
   return `<div class="forecast" style="margin-bottom:8px"><div class="metric"${strong(spread,4)}><div class="k">Market spread · P1 view</div><div class="v">${N(m.market_margin_player_1)}</div><div class="note">Model gap ${Number.isFinite(spread)?(spread>0?'+':'')+N(spread):'—'} games</div></div><div class="metric"${strong(total,6)}><div class="k">Market total</div><div class="v">${N(m.market_total_games)}</div><div class="note">Model gap ${Number.isFinite(total)?(total>0?'+':'')+N(total):'—'} games</div></div><div class="metric"${strong(prob,.15)}><div class="k">Market win probability · P1</div><div class="v">${Number.isFinite(Number(m.market_player_1_probability))?P(m.market_player_1_probability):'—'}</div><div class="note">Model gap ${Number.isFinite(prob)?(prob>0?'+':'')+N(prob*100,0)+' pp':'—'}</div></div><div class="metric"><div class="k">Market coverage</div><div class="v">${m.market_book_count||'—'} books</div><div class="note">Balanced alerts: spread 4 · total 6 · winner 15 pp</div></div></div>`;
 }
@@ -70,11 +84,12 @@ function card(m){
 }
 function render(){
   const all=data.matches||[];
+  renderOther();
   const matches=all.filter(m=>filter==='ALL'||(filter==='LIVE'&&isLive(m))||m.tour===filter).sort((a,b)=>Number(isLive(b))-Number(isLive(a))||String(a.start_time_utc).localeCompare(String(b.start_time_utc)));
-  document.getElementById('games').innerHTML=matches.length?matches.map(m=>card(m).replace('<div class="forecast">',marketPanel(m)+'<div class="forecast">')).join(''):`<div class="empty">${filter==='ALL'?'No eligible matches are currently published. Tap Refresh data to check both feeds.':'No matches meet this filter.'}</div>`;
+  document.getElementById('games').innerHTML=matches.length?matches.map(m=>card(m).replace('<div class="forecast">',marketPanel(m)+'<div class="forecast">')).join(''):`<div class="empty">${filter==='ALL'?'No eligible model forecasts for this UTC date. Other match scores are shown separately below.':'No matches meet this filter.'}</div>`;
   renderTennisEdgeMap(all);
   const live=all.filter(isLive).length,age=data.live_score_generated_at_utc?Math.max(0,Math.floor((Date.now()-new Date(data.live_score_generated_at_utc))/1000)):null;
-  document.getElementById('status').innerHTML=`<b>${live?live+' live match'+(live===1?'':'es'):(data.target_date||'Latest slate')+' · '+all.length+' eligible matches'}</b><span class="note"> · ATP ${all.filter(m=>m.tour==='ATP').length} · WTA ${all.filter(m=>m.tour==='WTA').length}${age!==null?' · scores '+age+'s ago':''} · ${data.live_score_source||'GitHub prediction feed'}${feedWarning?' · <span class="warn">'+feedWarning+'</span>':''}</span>`;
+  document.getElementById('status').innerHTML=`<b>${live?live+' live match'+(live===1?'':'es'):(data.target_date||'Latest slate')+' · '+all.length+' eligible forecasts'}</b><span class="note"> · ATP ${all.filter(m=>m.tour==='ATP').length} · WTA ${all.filter(m=>m.tour==='WTA').length}${age!==null?' · scores '+age+'s ago':''} · ${data.live_score_source||'GitHub prediction feed'}${feedWarning?' · <span class="warn">'+feedWarning+'</span>':''}</span>`;
   document.getElementById('metrics').innerHTML=(data.model_performance||[]).map(m=>`<div class="metric"><div class="tour ${m.tour.toLowerCase()}">${m.tour} · ${m.holdout_matches} holdout matches</div><div class="k" style="margin-top:10px">Winner AUC / accuracy</div><div class="v">${N(m.winner_auc,3)} / ${P(m.winner_accuracy)}</div><div class="note">Spread MAE ${N(m.spread_mae_games)} games<br>Total MAE ${N(m.total_mae_games)} games</div></div>`).join('');
 }
 async function loadJson(url){const response=await fetch(url+(url.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error(response.status);const payload=await response.json();if(!payload||!Array.isArray(payload.matches))throw Error('invalid payload');return payload}
@@ -82,14 +97,13 @@ async function refresh(){
   const button=document.getElementById('refresh-now');button.disabled=true;button.textContent='Refreshing…';
   const [liveResult,staticResult]=await Promise.allSettled([loadJson(API),loadJson('tennis-latest.json')]);
   const livePayload=liveResult.status==='fulfilled'?liveResult.value:null,staticPayload=staticResult.status==='fulfilled'?staticResult.value:null;
-  const valid=[livePayload,staticPayload].filter(payload=>payload&&payload.matches.length);
-  if(valid.length){
-    const liveIsValid=livePayload&&livePayload.matches.length;
-    data=liveIsValid?livePayload:valid.sort((a,b)=>String(b.generated_at_utc||'').localeCompare(String(a.generated_at_utc||'')))[0];
-    feedWarning=liveIsValid?'':'live scores unavailable; showing saved predictions';
-  }else if(data.matches?.length){feedWarning='feeds temporarily unavailable; retaining last valid predictions'}
-  else{data=livePayload||staticPayload||{matches:[]};feedWarning='prediction feeds unavailable; retrying automatically'}
-  render();button.disabled=false;button.textContent='Refresh data';
+  const day=currentUtcDay();
+  const validLive=livePayload&&(livePayload.prediction_status==='available'||(!livePayload.prediction_status&&livePayload.target_date===day));
+  const validStatic=staticPayload&&staticPayload.target_date===day;
+  if(validLive){data=livePayload;feedWarning=data.schedule_status==='unavailable'?'other match schedule unavailable':'';}
+  else if(validStatic){data={...staticPayload,schedule_status:livePayload?.schedule_status,schedule_date:livePayload?.schedule_date,schedule_matches:livePayload?.schedule_matches};feedWarning='using saved forecast feed';}
+  else {data={...(livePayload||{}),matches:[]};feedWarning='current-date model feed unavailable; old predictions hidden';}
+  render();button.disabled=false;button.textContent='Refresh data';return;
 }
 document.querySelectorAll('.chip').forEach(button=>button.onclick=()=>{filter=button.dataset.tour;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===button));render()});
 document.getElementById('refresh-now').onclick=refresh;
