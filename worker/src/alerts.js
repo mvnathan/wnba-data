@@ -49,14 +49,15 @@ function tennisMarket(prediction, game) {
 }
 
 export async function enrichTennisMarkets(payload, apiKey) {
+  if (!(payload.matches || []).length) return {...payload, market_data_status:[],market_events:0};
   if (!apiKey) return { ...payload, market_data_status: [{ status: 503, error: "ODDS_API_KEY not configured" }] };
-  const sports = ["tennis_atp_us_open", "tennis_wta_us_open"];
+  const sports = ["ATP","WTA"].filter(tour=>(payload.matches||[]).some(m=>m.tour===tour&&/\bUS Open\b/i.test(m.tournament||""))).map(tour=>"tennis_"+tour.toLowerCase()+"_us_open");
   const diagnostics = [];
   const results = await Promise.all(sports.map(async (sport) => {
     const url = new URL(`${ODDS_ROOT}/${sport}/odds`);
     url.searchParams.set("apiKey", apiKey); url.searchParams.set("regions", "us");
     url.searchParams.set("markets", "h2h,spreads,totals"); url.searchParams.set("oddsFormat", "decimal");
-    const response = await fetch(url, { cf: { cacheTtl: 120, cacheEverything: true } });
+    let response; try { response = await fetch(url, { cf: { cacheTtl: 120, cacheEverything: true } }); } catch { diagnostics.push({sport,status:503}); return []; }
     diagnostics.push({ sport, status: response.status, remaining_requests: response.headers.get("x-requests-remaining") });
     return response.ok ? response.json() : [];
   }));
@@ -89,9 +90,9 @@ export function buildAlerts(wnba, tennis, nba = null) {
     const spreadEdge = Number(match.predicted_game_margin_player_1) - Number(match.market_margin_player_1);
     const totalEdge = Number(match.predicted_total_games) - Number(match.market_total_games);
     const probabilityEdge = Number(match.player_1_win_probability) - Number(match.market_player_1_probability);
-    if (Number.isFinite(spreadEdge) && Number.isFinite(Number(match.market_margin_player_1)) && Math.abs(spreadEdge) >= 4) alerts.push({ id: `tennis:${match.match_id}:spread`, sport: match.tour, score: Math.abs(spreadEdge), title: `${matchup}: spread disagreement`, body: `Model ${Number(match.predicted_game_margin_player_1).toFixed(1)} vs market ${Number(match.market_margin_player_1).toFixed(1)} (${Math.abs(spreadEdge).toFixed(1)}-game gap)`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
-    if (Number.isFinite(totalEdge) && Number.isFinite(Number(match.market_total_games)) && Math.abs(totalEdge) >= 6) alerts.push({ id: `tennis:${match.match_id}:total`, sport: match.tour, score: Math.abs(totalEdge), title: `${matchup}: ${totalEdge > 0 ? "Over" : "Under"} signal`, body: `Model ${Number(match.predicted_total_games).toFixed(1)} vs market ${Number(match.market_total_games).toFixed(1)} (${Math.abs(totalEdge).toFixed(1)}-game gap)`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
-    if (Number.isFinite(probabilityEdge) && Number.isFinite(Number(match.market_player_1_probability)) && Math.abs(probabilityEdge) >= .15) alerts.push({ id: `tennis:${match.match_id}:winner`, sport: match.tour, score: Math.abs(probabilityEdge) * 20, title: `${matchup}: winner disagreement`, body: `Model and market differ by ${(Math.abs(probabilityEdge) * 100).toFixed(0)} percentage points`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
+    if (Number.isFinite(spreadEdge) && match.market_margin_player_1!=null && Number.isFinite(Number(match.market_margin_player_1)) && Math.abs(spreadEdge) >= 4) alerts.push({ id: `tennis:${match.match_id}:spread`, sport: match.tour, score: Math.abs(spreadEdge), title: `${matchup}: spread disagreement`, body: `Model ${Number(match.predicted_game_margin_player_1).toFixed(1)} vs market ${Number(match.market_margin_player_1).toFixed(1)} (${Math.abs(spreadEdge).toFixed(1)}-game gap)`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
+    if (Number.isFinite(totalEdge) && match.market_total_games!=null && Number.isFinite(Number(match.market_total_games)) && Math.abs(totalEdge) >= 6) alerts.push({ id: `tennis:${match.match_id}:total`, sport: match.tour, score: Math.abs(totalEdge), title: `${matchup}: ${totalEdge > 0 ? "Over" : "Under"} signal`, body: `Model ${Number(match.predicted_total_games).toFixed(1)} vs market ${Number(match.market_total_games).toFixed(1)} (${Math.abs(totalEdge).toFixed(1)}-game gap)`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
+    if (Number.isFinite(probabilityEdge) && match.market_player_1_probability!=null && Number.isFinite(Number(match.market_player_1_probability)) && Math.abs(probabilityEdge) >= .15) alerts.push({ id: `tennis:${match.match_id}:winner`, sport: match.tour, score: Math.abs(probabilityEdge) * 20, title: `${matchup}: winner disagreement`, body: `Model and market differ by ${(Math.abs(probabilityEdge) * 100).toFixed(0)} percentage points`, url: "https://mvnathan.github.io/wnba-data/tennis.html" });
   }
   return alerts;
 }
