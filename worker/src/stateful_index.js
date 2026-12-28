@@ -261,7 +261,7 @@ function tennisStatus(event) {
   if (code === "Canc.") return { label: "Cancelled", state: "post" };
   if (code === "Postp.") return { label: "Postponed", state: "pre" };
   if (/^S\d+$/.test(code)) return { label: `Set ${code.slice(1)}`, state: "in" };
-  return { label: code || "Scheduled", state: "in" };
+  return { label: code || "Status unavailable", state: "unknown" };
 }
 
 function normalizeTennisEvent(event) {
@@ -313,11 +313,16 @@ async function fetchLiveScoreTennis(date) {
   }
   const payload = await response.json();
   const events = [];
-  for (const stage of payload?.Stages || []) {
-    if (!String(stage?.Scd || "").includes("singles")) continue;
-    for (const raw of stage?.Events || []) {
+  if (!Array.isArray(payload?.Stages)) throw new Error("LiveScore tennis schedule invalid");
+  const seen = new Set();
+  for (const stage of payload.Stages) {
+    if (!Array.isArray(stage?.Events)) continue;
+    for (const raw of stage.Events) {
+      if (!Array.isArray(raw?.T1)||!Array.isArray(raw?.T2)) continue;
       const event = normalizeTennisEvent(raw);
-      if (event) events.push(event);
+      if (!event || !event.live_event_id || seen.has(event.live_event_id)) continue;
+      seen.add(event.live_event_id);
+      events.push({...event, tournament:String(stage.Snm||""), competition:String(stage.Cnm||""), score_overlay_eligible:String(stage.Scd||"").includes("singles")&&!/exhibition|utr|itf/i.test(String(stage.Cnm||"")), schedule_only:true});
     }
   }
   return {
@@ -327,7 +332,7 @@ async function fetchLiveScoreTennis(date) {
 }
 
 function mergeTennisScores(predictions, live) {
-  const events = live?.events || [];
+  const events = (live?.events || []).filter(e=>e.score_overlay_eligible!==false);
   return (predictions || []).map((match) => {
     let event = events.find((candidate) => tennisNamesMatch(candidate.player_1, match.player_1) && tennisNamesMatch(candidate.player_2, match.player_2));
     let reversed = false;
@@ -336,7 +341,7 @@ function mergeTennisScores(predictions, live) {
       reversed = Boolean(event);
     }
     if (!event) return match;
-    if (!reversed) return { ...match, ...event };
+    if (!reversed) { const {tournament,competition,schedule_only,score_overlay_eligible,...score}=event; return { ...match, ...score }; }
     return {
       ...match,
       live_event_id: event.live_event_id,
@@ -630,12 +635,28 @@ export default {
 
     if (url.pathname === "/tennis/latest.json" || url.pathname === "/api/tennis") {
       try {
-        const data = await enrichTennisMarkets(await fetchTennisLatest(), env.ODDS_API_KEY);
+        const date = new Date().toISOString().slice(0,10);
+        let data;
         try {
-          const live = await fetchLiveScoreTennis(data.target_date);
+          const base = await fetchTennisLatest();
+          data = base.target_date===date && Array.isArray(base.matches)
+            ? await enrichTennisMarkets(base, env.ODDS_API_KEY)
+            : {...base,matches:[],prediction_status:"stale_or_invalid"};
+        } catch {
+          data = {matches:[],prediction_status:"unavailable"};
+        }
+        const predictionStatus = data.prediction_status || "available";
+        try {
+          const live = await fetchLiveScoreTennis(date);
+          const modeled = mergeTennisScores(data.matches, live);
+          const attached = new Set(modeled.map(g=>g.live_event_id).filter(Boolean));
           return jsonResponse({
             ...data,
-            matches: mergeTennisScores(data.matches, live),
+            prediction_status:predictionStatus,
+            schedule_date:date,
+            schedule_status:"available",
+            schedule_matches:live.events.filter(event=>!attached.has(event.live_event_id)),
+            matches:modeled.map(({schedule_only,...match})=>match),
             live_score_generated_at_utc: live.generated_at_utc,
             live_score_source: "LiveScore",
             cloudflare_delivery: "tennis-live-overlay",
@@ -643,6 +664,10 @@ export default {
         } catch (liveError) {
           return jsonResponse({
             ...data,
+            prediction_status:predictionStatus,
+            schedule_date:date,
+            schedule_status:"unavailable",
+            schedule_matches:[],
             live_score_error: String(liveError?.message || liveError),
             live_score_source: "prediction-feed-fallback",
             cloudflare_delivery: "tennis-static-proxy",
