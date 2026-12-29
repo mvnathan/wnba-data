@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T13:01:03.719383+00:00",
+  "generated_at_utc": "2026-12-29T21:30:30.095952+00:00",
   "status": "ok",
   "production_modified": false,
   "baseline_model_version": "nfl-v2",
@@ -16,9 +16,9 @@
   "note": "External signals were not available historically across the full 577-game backtest, so current deltas are prospective. Accuracy/Brier/MAE comparison begins as these shadow forecasts settle.",
   "summary": {
     "games": 1,
-    "games_changed_by_availability": 0,
-    "games_changed_by_combined": 0,
-    "availability_x_signals_available": 13,
+    "games_changed_by_availability": 1,
+    "games_changed_by_combined": 1,
+    "availability_x_signals_available": 12,
     "sharp_ledger_picks": 0,
     "sharp_production_weight": 0.0
   },
@@ -42,26 +42,40 @@
       },
       "availability_shadow": {
         "predicted_home_points": 26.2,
-        "predicted_away_points": 22.1,
-        "predicted_margin": 4.0,
-        "predicted_total": 48.3,
-        "home_win_probability": 0.6301,
-        "away_win_probability": 0.3699,
+        "predicted_away_points": 19.79,
+        "predicted_margin": 6.41,
+        "predicted_total": 45.99,
+        "home_win_probability": 0.7078,
+        "away_win_probability": 0.2922,
         "predicted_winner": "Detroit Lions",
-        "availability_margin_delta": 0.0,
-        "availability_total_delta": 0.0,
-        "signals_applied": []
+        "availability_margin_delta": 2.41,
+        "availability_total_delta": -2.31,
+        "signals_applied": [
+          {
+            "team": "NYG",
+            "player": "JJ McCarthy",
+            "position": "QB",
+            "status": "out",
+            "confidence": 0.514,
+            "base_points": 4.5,
+            "point_impact": 2.313,
+            "source": "@AdamSchefter",
+            "published_at_utc": "2026-12-29T16:24:37.000Z",
+            "url": "https://x.com/AdamSchefter/status/2137947910205829129",
+            "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. He is out Sunday and likely beyond. Medical evaluations are ongoing, but it will be Giants QB Jameis Winston against the Cowboys. https://t.co/BX93cYX3W5"
+          }
+        ]
       },
       "combined_shadow": {
         "predicted_home_points": 26.2,
-        "predicted_away_points": 22.1,
-        "predicted_margin": 4.0,
-        "predicted_total": 48.3,
-        "home_win_probability": 0.6301,
-        "away_win_probability": 0.3699,
+        "predicted_away_points": 19.79,
+        "predicted_margin": 6.41,
+        "predicted_total": 45.99,
+        "home_win_probability": 0.7078,
+        "away_win_probability": 0.2922,
         "predicted_winner": "Detroit Lions",
-        "combined_margin_delta_vs_production": 0.0,
-        "combined_total_delta_vs_production": 0.0,
+        "combined_margin_delta_vs_production": 2.41,
+        "combined_total_delta_vs_production": -2.31,
         "sharp_margin_delta": 0.0,
         "sharp_total_delta": 0.0,
         "sharp_signals_applied": []
