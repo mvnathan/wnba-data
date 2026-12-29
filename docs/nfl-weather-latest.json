@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T19:24:03.504609+00:00",
-  "source_forecast_generated_at_utc": "2026-12-27T22:06:16.207248+00:00",
+  "generated_at_utc": "2026-12-29T03:11:30.880869+00:00",
+  "source_forecast_generated_at_utc": "2026-12-28T23:46:13.003960+00:00",
   "week": 16,
   "status": "shadow_only",
   "production_modified": false,
@@ -97,19 +97,5 @@
       }
     }
   },
-  "games": [
-    {
-      "game_id": "2026_16_NYG_DET",
-      "game_date_utc": "2026-12-29T01:15:00Z",
-      "away_team": "New York Giants",
-      "home_team": "Detroit Lions",
-      "stadium": "Ford Field",
-      "roof": "dome",
-      "weather_status": "indoor",
-      "weather": null,
-      "baseline_total": 48.3,
-      "shadow_total": 50.2,
-      "shadow_adjustment": 1.91
-    }
-  ]
+  "games": []
 }
