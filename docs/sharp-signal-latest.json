@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-28T22:47:56.536215+00:00",
+  "generated_at_utc": "2026-12-29T07:28:39.182717+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 6,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2137414374784442675",
-  "newest_id": "2137659761390977371",
+  "since_id_used": "2137659761390977371",
+  "newest_id": "2137768308887957528",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,46 +62,25 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2137659761390977371",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-28T21:19:37.000Z",
-      "text": "I just don't think people are listening to me on my podcasts and my appearances\n\nI am critical  of people that play post steam  into market closing numbers\n\nHowever, I just can't understand how anyone can not realize that when you make a bet -3 on a game that closes -4\n\nYes, you https://t.co/n68J2BPbmo",
-      "url": "https://x.com/FezzikSports/status/2137659761390977371"
+      "post_id": "2137768308887957528",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-29T04:30:57.000Z",
+      "text": "Rough beat on that Suns-Warriors over. There were 218s in the market. 219 when I gave it out on the show. Ughhhh\u2026.",
+      "url": "https://x.com/iamrahstradamus/status/2137768308887957528"
     },
     {
-      "post_id": "2137659579249098884",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-28T21:18:54.000Z",
-      "text": "I just don't think people are listening to me on my podcasts and my appearances\n\nI am critical  of people that play post steam  into market closing numbers\n\nHowever, I just can't understand how anyone can not realize that when you make a bet -3 on a game that closes -4\n\nYes, you https://t.co/n68J2BPbmo",
-      "url": "https://x.com/FezzikSports/status/2137659579249098884"
-    },
-    {
-      "post_id": "2137658799012159535",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-28T21:15:48.000Z",
-      "text": "I just don't think people are listening to me on my podcasts and my appearances\n\nI am critical  of people that play post steam  into market closing numbers\n\nHowever, I just can't understand how anyone can not realize that when you make a bet -3 on a game that closes -4\n\nYes, you https://t.co/n68J2BPbmo",
-      "url": "https://x.com/FezzikSports/status/2137658799012159535"
-    },
-    {
-      "post_id": "2137651756465336352",
-      "source": "@FezzikSports",
-      "published_at_utc": "2026-12-28T20:47:49.000Z",
-      "text": "I just don't think people are listening to me on my podcasts and my appearances\n\nI am critical  of people that play post team into market closing numbers\n\nHowever, I just can't understand how anyone can not realize that when you make a bet -3 on a game that closes -4\n\nYes, you https://t.co/n68J2BPbmo",
-      "url": "https://x.com/FezzikSports/status/2137651756465336352"
-    },
-    {
-      "post_id": "2137581281831768447",
+      "post_id": "2137765436229923068",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-28T16:07:46.000Z",
-      "text": "@JackTheodoreIII The cakewalk San Francisco schedule also means no real chance left to help the narrative or play in meaningful spots. So if SF feels sputtering and like it lost its last game that mattered, they probably don\u2019t have a real way to change that.",
-      "url": "https://x.com/wheatonbrando/status/2137581281831768447"
+      "published_at_utc": "2026-12-29T04:19:32.000Z",
+      "text": "We really just need to let Jameis Winston play as all-time quarterback.\n\nAny day there\u2019s a football game, any team is allowed to use Jameis if they like their chances better with him than the alternative options.\n\nDone and done.",
+      "url": "https://x.com/wheatonbrando/status/2137765436229923068"
     },
     {
-      "post_id": "2137580350838845779",
+      "post_id": "2137706346523054315",
       "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-28T16:04:04.000Z",
-      "text": "@jakemarotz They haven\u2019t had a great offensive performance or dominant win in over a month and are no longer the clear best team in the league or even first in weighted DVOA",
-      "url": "https://x.com/wheatonbrando/status/2137580350838845779"
+      "published_at_utc": "2026-12-29T00:24:44.000Z",
+      "text": "First pick for Week 17 is already in the @ActionApp!\n\nIt involves one of the teams playing tonight\u2026\n\nhttps://t.co/q6WQYD5DMS",
+      "url": "https://x.com/wheatonbrando/status/2137706346523054315"
     }
   ],
   "promotion_thresholds": {
