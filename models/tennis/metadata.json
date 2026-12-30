@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-30T06:14:10.004295Z",
+  "generated_at_utc": "2026-12-30T14:16:13.205379Z",
   "metrics": [
     {
       "tour": "ATP",
-      "training_matches": 5166,
+      "training_matches": 5169,
       "holdout_matches": 1034,
-      "holdout_start": "2026-07-02",
+      "holdout_start": "2026-07-03",
       "holdout_end": "2026-12-13",
-      "winner_accuracy": 0.6799,
-      "winner_auc": 0.7254,
-      "winner_log_loss": 0.6126,
-      "winner_brier_score": 0.2124,
-      "spread_mae_games": 4.011,
-      "total_mae_games": 5.303
+      "winner_accuracy": 0.6702,
+      "winner_auc": 0.7201,
+      "winner_log_loss": 0.616,
+      "winner_brier_score": 0.214,
+      "spread_mae_games": 3.996,
+      "total_mae_games": 5.299
     },
     {
       "tour": "WTA",
