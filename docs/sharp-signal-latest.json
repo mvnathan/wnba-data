@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-29T20:14:04.294131+00:00",
+  "generated_at_utc": "2026-12-30T06:55:05.041008+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 1,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2137768308887957528",
-  "newest_id": "2138003224791842889",
+  "since_id_used": "2138003224791842889",
+  "newest_id": "2138052670283984967",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,11 +62,18 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2138003224791842889",
+      "post_id": "2138052670283984967",
       "source": "@FezzikSports",
-      "published_at_utc": "2026-12-29T20:04:25.000Z",
-      "text": "WE have crushed it on Even Money for a decade.\n\nI am UP 280 UNITS on my service 2020-2026.\nI am UP 120 UNITS on my service THIS year.\n\nI only sell my plays at https://t.co/E2xLaZxAcu\n\nSPECIAL OFFER !  Fez1399 gets you a FULL YEAR of every play from me........  AND a comped dinner https://t.co/Lh2Al1mxoj",
-      "url": "https://x.com/FezzikSports/status/2138003224791842889"
+      "published_at_utc": "2026-12-29T23:20:54.000Z",
+      "text": "I am UP 280 UNITS on my service 2020-2026. \n\nI am UP 120 UNITS on my service THIS year.\n\nI do not have a website.   I only sell my plays at https://t.co/E2xLaZxAcu\n\n SPECIAL OFFER !  Fez1399 gets you a FULL YEAR of every play from me........  AND a comped dinner with me in Vegas",
+      "url": "https://x.com/FezzikSports/status/2138052670283984967"
+    },
+    {
+      "post_id": "2138043239697645773",
+      "source": "@FezzikSports",
+      "published_at_utc": "2026-12-29T22:43:25.000Z",
+      "text": "I am UP 280 UNITS on my service 2020-2026. \n\nI am UP 120 UNITS on my service THIS year.\n\nI do not have a website.   I only sell my plays at https://t.co/E2xLaZxAcu\n\n SPECIAL OFFER !  Fez1399 gets you a FULL YEAR of every play from me........  AND a comped dinner with me in Vegas",
+      "url": "https://x.com/FezzikSports/status/2138043239697645773"
     }
   ],
   "promotion_thresholds": {
