@@ -1,6 +1,6 @@
 {
   "sport": "NBA",
-  "generated_at_utc": "2026-12-30T15:11:29.598541+00:00",
+  "generated_at_utc": "2026-12-30T19:52:28.374926+00:00",
   "target_date": "2026-12-30",
   "season": "2026-27",
   "model_version": "nba-v2-roster-four-factors",
@@ -52,10 +52,10 @@
         "mae": 16.052277339680376
       },
       "total_rf": {
-        "mae": 15.750307765858192
+        "mae": 15.750307765858189
       },
       "total_extra_trees": {
-        "mae": 15.823980776889643
+        "mae": 15.823980776889647
       }
     },
     "test": {
@@ -6086,8 +6086,24 @@
           "roster_value": 11.702619367753057
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -397,
+      "market_away_moneyline": 313,
+      "market_home_spread": -9.5,
+      "market_home_spread_price": -113,
+      "market_away_spread": 9.5,
+      "market_away_spread_price": -107,
+      "market_total": 217.5,
+      "market_over_total_price": -113,
+      "market_under_total": 217.5,
+      "market_under_total_price": -107,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -3.93,
+      "model_market_total_edge": 6.62,
+      "model_market_home_win_edge": -0.1105
     },
     {
       "game_id": "401910221",
@@ -6123,8 +6139,24 @@
           "roster_value": 10.468506504149296
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -327,
+      "market_away_moneyline": 263,
+      "market_home_spread": -8.5,
+      "market_home_spread_price": -110,
+      "market_away_spread": 8.5,
+      "market_away_spread_price": -110,
+      "market_total": 217.5,
+      "market_over_total_price": -115,
+      "market_under_total": 217.5,
+      "market_under_total_price": -105,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 1.23,
+      "model_market_total_edge": -0.77,
+      "model_market_home_win_edge": 0.0522
     },
     {
       "game_id": "401910222",
@@ -6160,8 +6192,24 @@
           "roster_value": 11.941139396958707
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": 445,
+      "market_away_moneyline": -600,
+      "market_home_spread": 12.5,
+      "market_home_spread_price": -114,
+      "market_away_spread": -12.5,
+      "market_away_spread_price": -106,
+      "market_total": 225.5,
+      "market_over_total_price": -110,
+      "market_under_total": 225.5,
+      "market_under_total_price": -110,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 7.45,
+      "model_market_total_edge": 2.64,
+      "model_market_home_win_edge": 0.1782
     },
     {
       "game_id": "401910223",
@@ -6197,8 +6245,24 @@
           "roster_value": 13.399601605200303
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": -148,
+      "market_away_moneyline": 125,
+      "market_home_spread": -3.5,
+      "market_home_spread_price": -105,
+      "market_away_spread": 3.5,
+      "market_away_spread_price": -116,
+      "market_total": 222.5,
+      "market_over_total_price": -108,
+      "market_under_total": 222.5,
+      "market_under_total_price": -112,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": -0.77,
+      "model_market_total_edge": -2.92,
+      "model_market_home_win_edge": -0.028
     },
     {
       "game_id": "401910224",
@@ -6234,8 +6298,24 @@
           "roster_value": 12.811838599658905
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": 169,
+      "market_away_moneyline": -203,
+      "market_home_spread": 5.5,
+      "market_home_spread_price": -118,
+      "market_away_spread": -5.5,
+      "market_away_spread_price": -103,
+      "market_total": 225.5,
+      "market_over_total_price": -107,
+      "market_under_total": 225.5,
+      "market_under_total_price": -114,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 1.11,
+      "model_market_total_edge": 6.26,
+      "model_market_home_win_edge": -0.0291
     },
     {
       "game_id": "401910225",
@@ -6271,8 +6351,24 @@
           "roster_value": 14.132103816168014
         }
       },
+      "market_bookmaker": "DraftKings",
+      "market_updated_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at": "2026-12-30T19:54:46.794919+00:00",
+      "market_observed_at_kind": "feed_fetch",
+      "market_home_moneyline": 250,
+      "market_away_moneyline": -308,
+      "market_home_spread": 8.5,
+      "market_home_spread_price": -115,
+      "market_away_spread": -8.5,
+      "market_away_spread_price": -106,
+      "market_total": 222.5,
+      "market_over_total_price": -113,
+      "market_under_total": 222.5,
+      "market_under_total_price": -107,
       "x_availability_adjustments": [],
-      "model_market_home_win_edge": null
+      "model_market_spread_edge": 5.96,
+      "model_market_total_edge": 2.62,
+      "model_market_home_win_edge": 0.14
     }
   ],
   "historical_data_source": "SportsDataverse ESPN NBA bulk releases",
