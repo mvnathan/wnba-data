@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-31T06:57:16.621869+00:00",
+  "generated_at_utc": "2026-12-31T20:01:13.032499+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 3,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2138052670283984967",
-  "newest_id": "2138457528707203516",
+  "since_id_used": "2138457528707203516",
+  "newest_id": "2138706150438891589",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,25 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2138457528707203516",
+      "post_id": "2138706150438891589",
       "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-31T02:09:40.000Z",
-      "text": "The year OKC blew the 3-1 lead I had almost the entirety of my net worth on OKC to win the West and to win the title that year. I was taking shots trying to build my bankroll and leave music behind. I remember hedging on GS in the WCF with pocket money just so I could survive. I https://t.co/RzLLhdtQ4o",
-      "url": "https://x.com/iamrahstradamus/status/2138457528707203516"
+      "published_at_utc": "2026-12-31T18:37:36.000Z",
+      "text": "In some ways you have to sympathize with KD. LeBron got to play the Tobias Harris led Pistons, the Hawks with Milsap and Horford, the Raptors with Lowry and Derozan to make the Finals while he had to go through the Dirk led Mavs, Kawhi led Spurs and 73-9 Steph led Warriors just https://t.co/RzLLhdtQ4o",
+      "url": "https://x.com/iamrahstradamus/status/2138706150438891589"
     },
     {
-      "post_id": "2138384893759656333",
-      "source": "@RufusPeabody",
-      "published_at_utc": "2026-12-30T21:21:02.000Z",
-      "text": "No BTP this week so I'll just give the heater pick for tonight's CFB game here instead: \n\nMiami (pick)",
-      "url": "https://x.com/RufusPeabody/status/2138384893759656333"
+      "post_id": "2138700841662255579",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-31T18:16:30.000Z",
+      "text": "In some ways you have to sympathize with KD. LeBron got to play the Tobias Harris led Pistons, the Hawks with Milsap and Horford, the Raptors with Lowry and Derozan to make the Finals while the he had to go through the Dirk led Mavs, Kawhi led Spurs and 73-9 Steph led Warriors https://t.co/RzLLhdtQ4o",
+      "url": "https://x.com/iamrahstradamus/status/2138700841662255579"
+    },
+    {
+      "post_id": "2138547680544768072",
+      "source": "@wheatonbrando",
+      "published_at_utc": "2026-12-31T08:07:53.000Z",
+      "text": "@natesportsguy 100%. There\u2019s no end game now. Missing out on all the rivalry games and all the playoff games was a huge loss. All so we can play some meaningless games against San Jose and Ohio.",
+      "url": "https://x.com/wheatonbrando/status/2138547680544768072"
     }
   ],
   "promotion_thresholds": {
