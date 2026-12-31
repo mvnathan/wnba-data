@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-30T19:46:18.968148+00:00",
+  "generated_at_utc": "2026-12-31T06:57:16.621869+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 0,
+  "new_posts_seen": 2,
   "new_picks_parsed": 0,
   "ledger_size": 0,
   "since_id_used": "2138052670283984967",
-  "newest_id": "2138052670283984967",
+  "newest_id": "2138457528707203516",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -60,7 +60,22 @@
     }
   },
   "new_picks": [],
-  "candidate_posts": [],
+  "candidate_posts": [
+    {
+      "post_id": "2138457528707203516",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-31T02:09:40.000Z",
+      "text": "The year OKC blew the 3-1 lead I had almost the entirety of my net worth on OKC to win the West and to win the title that year. I was taking shots trying to build my bankroll and leave music behind. I remember hedging on GS in the WCF with pocket money just so I could survive. I https://t.co/RzLLhdtQ4o",
+      "url": "https://x.com/iamrahstradamus/status/2138457528707203516"
+    },
+    {
+      "post_id": "2138384893759656333",
+      "source": "@RufusPeabody",
+      "published_at_utc": "2026-12-30T21:21:02.000Z",
+      "text": "No BTP this week so I'll just give the heater pick for tonight's CFB game here instead: \n\nMiami (pick)",
+      "url": "https://x.com/RufusPeabody/status/2138384893759656333"
+    }
+  ],
   "promotion_thresholds": {
     "minimum_graded_picks": 100,
     "minimum_positive_clv_rate": 0.52,
