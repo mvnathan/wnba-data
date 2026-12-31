@@ -1,31 +1,31 @@
 {
-  "generated_at_utc": "2026-12-30T23:36:12.676045Z",
+  "generated_at_utc": "2026-12-31T06:13:03.689068Z",
   "metrics": [
     {
       "tour": "ATP",
-      "training_matches": 5169,
-      "holdout_matches": 1034,
+      "training_matches": 5154,
+      "holdout_matches": 1031,
       "holdout_start": "2026-07-03",
       "holdout_end": "2026-12-13",
-      "winner_accuracy": 0.6702,
-      "winner_auc": 0.7201,
-      "winner_log_loss": 0.616,
-      "winner_brier_score": 0.214,
-      "spread_mae_games": 3.996,
-      "total_mae_games": 5.299
+      "winner_accuracy": 0.6586,
+      "winner_auc": 0.7205,
+      "winner_log_loss": 0.6169,
+      "winner_brier_score": 0.2143,
+      "spread_mae_games": 3.976,
+      "total_mae_games": 5.319
     },
     {
       "tour": "WTA",
-      "training_matches": 4767,
-      "holdout_matches": 954,
-      "holdout_start": "2026-07-02",
+      "training_matches": 4749,
+      "holdout_matches": 950,
+      "holdout_start": "2026-07-03",
       "holdout_end": "2026-11-22",
-      "winner_accuracy": 0.6709,
-      "winner_auc": 0.7337,
-      "winner_log_loss": 0.6041,
-      "winner_brier_score": 0.2088,
-      "spread_mae_games": 4.396,
-      "total_mae_games": 4.575
+      "winner_accuracy": 0.6526,
+      "winner_auc": 0.7297,
+      "winner_log_loss": 0.6053,
+      "winner_brier_score": 0.2097,
+      "spread_mae_games": 4.424,
+      "total_mae_games": 4.563
     }
   ],
   "features": [
