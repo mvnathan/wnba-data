@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-31T20:01:13.032499+00:00",
+  "generated_at_utc": "2027-01-01T07:21:08.016636+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 3,
+  "new_posts_seen": 4,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2138457528707203516",
-  "newest_id": "2138706150438891589",
+  "since_id_used": "2138706150438891589",
+  "newest_id": "2138882809037258858",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,25 +62,32 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2138706150438891589",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-31T18:37:36.000Z",
-      "text": "In some ways you have to sympathize with KD. LeBron got to play the Tobias Harris led Pistons, the Hawks with Milsap and Horford, the Raptors with Lowry and Derozan to make the Finals while he had to go through the Dirk led Mavs, Kawhi led Spurs and 73-9 Steph led Warriors just https://t.co/RzLLhdtQ4o",
-      "url": "https://x.com/iamrahstradamus/status/2138706150438891589"
+      "post_id": "2138882809037258858",
+      "source": "@FezzikSports",
+      "published_at_utc": "2027-01-01T06:19:34.000Z",
+      "text": "0-3 ON NFL props tonight.\n\nI lost HILL OVER 37.5 yards by 1/2 a yard.........\n\nA great2026 ends w/ a bad game.\n\nLet's have a great 2027!",
+      "url": "https://x.com/FezzikSports/status/2138882809037258858"
     },
     {
-      "post_id": "2138700841662255579",
-      "source": "@iamrahstradamus",
-      "published_at_utc": "2026-12-31T18:16:30.000Z",
-      "text": "In some ways you have to sympathize with KD. LeBron got to play the Tobias Harris led Pistons, the Hawks with Milsap and Horford, the Raptors with Lowry and Derozan to make the Finals while the he had to go through the Dirk led Mavs, Kawhi led Spurs and 73-9 Steph led Warriors https://t.co/RzLLhdtQ4o",
-      "url": "https://x.com/iamrahstradamus/status/2138700841662255579"
+      "post_id": "2138815911461355542",
+      "source": "@FezzikSports",
+      "published_at_utc": "2027-01-01T01:53:45.000Z",
+      "text": "New Year's Eve:  Top 3 things that drive me crazy....... from the toutsville:\n\n1.  My play is on Team A +3 ......... it's good to +2\n(EVERYONE knows it is NOT good at +2.5 much less +2...... c'mon...... stop lying to everyone...... it's not 1996 anymore)\n\n2. A tout gives out Team",
+      "url": "https://x.com/FezzikSports/status/2138815911461355542"
     },
     {
-      "post_id": "2138547680544768072",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2026-12-31T08:07:53.000Z",
-      "text": "@natesportsguy 100%. There\u2019s no end game now. Missing out on all the rivalry games and all the playoff games was a huge loss. All so we can play some meaningless games against San Jose and Ohio.",
-      "url": "https://x.com/wheatonbrando/status/2138547680544768072"
+      "post_id": "2138807222537007180",
+      "source": "@FezzikSports",
+      "published_at_utc": "2027-01-01T01:19:13.000Z",
+      "text": "New Year's Eve:  Top 3 things that drive me crazy....... from the toutsville:\n\n1.  My play is on Team A +3 ......... it's good to +2\n(EVERYONE knows it is NOT got at +2.5 much less +2...... c'mon...... stop lying to everyone)\n\n2. A tout gives out Team A +11 AND SAYS \n(i DO THINK",
+      "url": "https://x.com/FezzikSports/status/2138807222537007180"
+    },
+    {
+      "post_id": "2138735202453340305",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2026-12-31T20:33:02.000Z",
+      "text": "Florida was literally running out the clock after dominating the 2nd half. Gets a holding penalty on a play that would have made it 4th and 1 in Nebraska territory and then gives up 2 touchdowns with 5 minutes to go. Football is such a crazy sport.",
+      "url": "https://x.com/iamrahstradamus/status/2138735202453340305"
     }
   ],
   "promotion_thresholds": {
