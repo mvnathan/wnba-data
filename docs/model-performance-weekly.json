@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-31T17:55:27.656538+00:00",
-  "season": 2026,
+  "generated_at_utc": "2027-01-01T18:14:49.318912+00:00",
+  "season": 2027,
   "status": "ok",
   "models": [
     {
       "name": "NFL v2",
       "sport": "NFL",
-      "season": 2026,
+      "season": 2027,
       "source_type": "leakage_safe_current_season_reconstruction",
       "market_notes": {
         "ml": "Leakage-safe model winner vs final result.",
@@ -14,478 +14,35 @@
         "ou": "Model total side vs nflverse historical closing total."
       },
       "overall": {
-        "n": 240,
+        "n": 0,
         "ml": {
-          "wins": 157,
-          "losses": 83,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 240,
-          "rate": 0.6541666666666667
+          "graded": 0,
+          "rate": null
         },
         "ats": {
-          "wins": 100,
-          "losses": 112,
-          "pushes": 9,
-          "graded": 212,
-          "rate": 0.4716981132075472
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "graded": 0,
+          "rate": null
         },
         "ou": {
-          "wins": 101,
-          "losses": 116,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 217,
-          "rate": 0.46543778801843316
+          "graded": 0,
+          "rate": null
         }
       },
-      "weekly": [
-        {
-          "week_start": "2026-09-07",
-          "week_label": "Sep 7\u2013Sep 13",
-          "n": 15,
-          "ml": {
-            "wins": 9,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.6
-          },
-          "ats": {
-            "wins": 6,
-            "losses": 6,
-            "pushes": 1,
-            "graded": 12,
-            "rate": 0.5
-          },
-          "ou": {
-            "wins": 4,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 13,
-            "rate": 0.3076923076923077
-          }
-        },
-        {
-          "week_start": "2026-09-14",
-          "week_label": "Sep 14\u2013Sep 20",
-          "n": 16,
-          "ml": {
-            "wins": 9,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.5625
-          },
-          "ats": {
-            "wins": 8,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5714285714285714
-          },
-          "ou": {
-            "wins": 6,
-            "losses": 8,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.42857142857142855
-          }
-        },
-        {
-          "week_start": "2026-09-21",
-          "week_label": "Sep 21\u2013Sep 27",
-          "n": 16,
-          "ml": {
-            "wins": 10,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.625
-          },
-          "ats": {
-            "wins": 6,
-            "losses": 6,
-            "pushes": 2,
-            "graded": 12,
-            "rate": 0.5
-          },
-          "ou": {
-            "wins": 6,
-            "losses": 8,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.42857142857142855
-          }
-        },
-        {
-          "week_start": "2026-09-28",
-          "week_label": "Sep 28\u2013Oct 4",
-          "n": 16,
-          "ml": {
-            "wins": 12,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.75
-          },
-          "ats": {
-            "wins": 11,
-            "losses": 2,
-            "pushes": 2,
-            "graded": 13,
-            "rate": 0.8461538461538461
-          },
-          "ou": {
-            "wins": 5,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.35714285714285715
-          }
-        },
-        {
-          "week_start": "2026-10-05",
-          "week_label": "Oct 5\u2013Oct 11",
-          "n": 15,
-          "ml": {
-            "wins": 9,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.6
-          },
-          "ats": {
-            "wins": 5,
-            "losses": 8,
-            "pushes": 1,
-            "graded": 13,
-            "rate": 0.38461538461538464
-          },
-          "ou": {
-            "wins": 5,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.35714285714285715
-          }
-        },
-        {
-          "week_start": "2026-10-12",
-          "week_label": "Oct 12\u2013Oct 18",
-          "n": 14,
-          "ml": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5
-          },
-          "ats": {
-            "wins": 8,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5714285714285714
-          },
-          "ou": {
-            "wins": 6,
-            "losses": 8,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.42857142857142855
-          }
-        },
-        {
-          "week_start": "2026-10-19",
-          "week_label": "Oct 19\u2013Oct 25",
-          "n": 14,
-          "ml": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5
-          },
-          "ats": {
-            "wins": 4,
-            "losses": 8,
-            "pushes": 0,
-            "graded": 12,
-            "rate": 0.3333333333333333
-          },
-          "ou": {
-            "wins": 9,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.6428571428571429
-          }
-        },
-        {
-          "week_start": "2026-10-26",
-          "week_label": "Oct 26\u2013Nov 1",
-          "n": 14,
-          "ml": {
-            "wins": 10,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.7142857142857143
-          },
-          "ats": {
-            "wins": 4,
-            "losses": 10,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.2857142857142857
-          },
-          "ou": {
-            "wins": 7,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 12,
-            "rate": 0.5833333333333334
-          }
-        },
-        {
-          "week_start": "2026-11-02",
-          "week_label": "Nov 2\u2013Nov 8",
-          "n": 15,
-          "ml": {
-            "wins": 12,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.8
-          },
-          "ats": {
-            "wins": 5,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.35714285714285715
-          },
-          "ou": {
-            "wins": 9,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.6
-          }
-        },
-        {
-          "week_start": "2026-11-09",
-          "week_label": "Nov 9\u2013Nov 15",
-          "n": 14,
-          "ml": {
-            "wins": 9,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.6428571428571429
-          },
-          "ats": {
-            "wins": 4,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 13,
-            "rate": 0.3076923076923077
-          },
-          "ou": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5
-          }
-        },
-        {
-          "week_start": "2026-11-16",
-          "week_label": "Nov 16\u2013Nov 22",
-          "n": 13,
-          "ml": {
-            "wins": 10,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 13,
-            "rate": 0.7692307692307693
-          },
-          "ats": {
-            "wins": 5,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 12,
-            "rate": 0.4166666666666667
-          },
-          "ou": {
-            "wins": 4,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 9,
-            "rate": 0.4444444444444444
-          }
-        },
-        {
-          "week_start": "2026-11-23",
-          "week_label": "Nov 23\u2013Nov 29",
-          "n": 16,
-          "ml": {
-            "wins": 12,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.75
-          },
-          "ats": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 1,
-            "graded": 14,
-            "rate": 0.5
-          },
-          "ou": {
-            "wins": 4,
-            "losses": 10,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.2857142857142857
-          }
-        },
-        {
-          "week_start": "2026-11-30",
-          "week_label": "Nov 30\u2013Dec 6",
-          "n": 14,
-          "ml": {
-            "wins": 8,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5714285714285714
-          },
-          "ats": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5
-          },
-          "ou": {
-            "wins": 8,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 12,
-            "rate": 0.6666666666666666
-          }
-        },
-        {
-          "week_start": "2026-12-07",
-          "week_label": "Dec 7\u2013Dec 13",
-          "n": 15,
-          "ml": {
-            "wins": 12,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.8
-          },
-          "ats": {
-            "wins": 8,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 13,
-            "rate": 0.6153846153846154
-          },
-          "ou": {
-            "wins": 8,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5714285714285714
-          }
-        },
-        {
-          "week_start": "2026-12-14",
-          "week_label": "Dec 14\u2013Dec 20",
-          "n": 16,
-          "ml": {
-            "wins": 10,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.625
-          },
-          "ats": {
-            "wins": 7,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.4375
-          },
-          "ou": {
-            "wins": 5,
-            "losses": 10,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.3333333333333333
-          }
-        },
-        {
-          "week_start": "2026-12-21",
-          "week_label": "Dec 21\u2013Dec 27",
-          "n": 16,
-          "ml": {
-            "wins": 10,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 16,
-            "rate": 0.625
-          },
-          "ats": {
-            "wins": 5,
-            "losses": 7,
-            "pushes": 1,
-            "graded": 12,
-            "rate": 0.4166666666666667
-          },
-          "ou": {
-            "wins": 7,
-            "losses": 7,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.5
-          }
-        },
-        {
-          "week_start": "2026-12-28",
-          "week_label": "Dec 28\u2013Jan 3",
-          "n": 1,
-          "ml": {
-            "wins": 1,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 1,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 1,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
-          }
-        }
-      ]
+      "weekly": []
     },
     {
       "name": "NBA roster model",
       "sport": "NBA",
-      "season": 2026,
+      "season": 2027,
       "source_type": "chronological_two_season_holdout",
       "market_notes": {
         "ml": "Untouched chronological holdout winner prediction vs final result.",
@@ -493,13 +50,13 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 542,
+        "n": 551,
         "ml": {
-          "wins": 333,
-          "losses": 209,
+          "wins": 340,
+          "losses": 211,
           "pushes": 0,
-          "graded": 542,
-          "rate": 0.6143911439114391
+          "graded": 551,
+          "rate": 0.617059891107078
         },
         "ats": {
           "wins": 40,
@@ -832,13 +389,13 @@
         {
           "week_start": "2026-12-28",
           "week_label": "Dec 28\u2013Jan 3",
-          "n": 25,
+          "n": 34,
           "ml": {
-            "wins": 19,
-            "losses": 6,
+            "wins": 26,
+            "losses": 8,
             "pushes": 0,
-            "graded": 25,
-            "rate": 0.76
+            "graded": 34,
+            "rate": 0.7647058823529411
           },
           "ats": {
             "wins": 3,
@@ -860,7 +417,7 @@
     {
       "name": "MLB v2",
       "sport": "MLB",
-      "season": 2026,
+      "season": 2027,
       "source_type": "leakage_safe_current_season_backtest",
       "market_notes": {
         "ml": "Leakage-safe model winner vs final result.",
@@ -868,13 +425,13 @@
         "ou": "Historical issued totals were not retained; prospective tracking is required."
       },
       "overall": {
-        "n": 273,
+        "n": 0,
         "ml": {
-          "wins": 160,
-          "losses": 113,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 273,
-          "rate": 0.5860805860805861
+          "graded": 0,
+          "rate": null
         },
         "ats": {
           "wins": 0,
@@ -891,117 +448,12 @@
           "rate": null
         }
       },
-      "weekly": [
-        {
-          "week_start": "2026-08-31",
-          "week_label": "Aug 31\u2013Sep 6",
-          "n": 85,
-          "ml": {
-            "wins": 47,
-            "losses": 38,
-            "pushes": 0,
-            "graded": 85,
-            "rate": 0.5529411764705883
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-07",
-          "week_label": "Sep 7\u2013Sep 13",
-          "n": 91,
-          "ml": {
-            "wins": 50,
-            "losses": 41,
-            "pushes": 0,
-            "graded": 91,
-            "rate": 0.5494505494505495
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-14",
-          "week_label": "Sep 14\u2013Sep 20",
-          "n": 94,
-          "ml": {
-            "wins": 61,
-            "losses": 33,
-            "pushes": 0,
-            "graded": 94,
-            "rate": 0.648936170212766
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-21",
-          "week_label": "Sep 21\u2013Sep 27",
-          "n": 3,
-          "ml": {
-            "wins": 2,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 3,
-            "rate": 0.6666666666666666
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        }
-      ]
+      "weekly": []
     },
     {
       "name": "WNBA production",
       "sport": "WNBA",
-      "season": 2026,
+      "season": 2027,
       "source_type": "issued_predictions",
       "market_notes": {
         "ml": "Issued pregame model winner vs final result.",
@@ -1009,322 +461,35 @@
         "ou": "Issued model total side vs sportsbook total saved with the forecast."
       },
       "overall": {
-        "n": 71,
+        "n": 0,
         "ml": {
-          "wins": 49,
-          "losses": 20,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 69,
-          "rate": 0.7101449275362319
+          "graded": 0,
+          "rate": null
         },
         "ats": {
-          "wins": 18,
-          "losses": 13,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 31,
-          "rate": 0.5806451612903226
+          "graded": 0,
+          "rate": null
         },
         "ou": {
-          "wins": 18,
-          "losses": 11,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 29,
-          "rate": 0.6206896551724138
+          "graded": 0,
+          "rate": null
         }
       },
-      "weekly": [
-        {
-          "week_start": "2026-08-10",
-          "week_label": "Aug 10\u2013Aug 16",
-          "n": 11,
-          "ml": {
-            "wins": 8,
-            "losses": 2,
-            "pushes": 0,
-            "graded": 10,
-            "rate": 0.8
-          },
-          "ats": {
-            "wins": 6,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 11,
-            "rate": 0.5454545454545454
-          },
-          "ou": {
-            "wins": 11,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 11,
-            "rate": 1.0
-          }
-        },
-        {
-          "week_start": "2026-08-17",
-          "week_label": "Aug 17\u2013Aug 23",
-          "n": 6,
-          "ml": {
-            "wins": 3,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 6,
-            "rate": 0.5
-          },
-          "ats": {
-            "wins": 4,
-            "losses": 2,
-            "pushes": 0,
-            "graded": 6,
-            "rate": 0.6666666666666666
-          },
-          "ou": {
-            "wins": 1,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 6,
-            "rate": 0.16666666666666666
-          }
-        },
-        {
-          "week_start": "2026-08-24",
-          "week_label": "Aug 24\u2013Aug 30",
-          "n": 15,
-          "ml": {
-            "wins": 10,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.6666666666666666
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-08-31",
-          "week_label": "Aug 31\u2013Sep 6",
-          "n": 1,
-          "ml": {
-            "wins": 1,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-14",
-          "week_label": "Sep 14\u2013Sep 20",
-          "n": 6,
-          "ml": {
-            "wins": 5,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 6,
-            "rate": 0.8333333333333334
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-21",
-          "week_label": "Sep 21\u2013Sep 27",
-          "n": 15,
-          "ml": {
-            "wins": 10,
-            "losses": 5,
-            "pushes": 0,
-            "graded": 15,
-            "rate": 0.6666666666666666
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-28",
-          "week_label": "Sep 28\u2013Oct 4",
-          "n": 7,
-          "ml": {
-            "wins": 6,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 7,
-            "rate": 0.8571428571428571
-          },
-          "ats": {
-            "wins": 1,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 4,
-            "rate": 0.25
-          },
-          "ou": {
-            "wins": 1,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 4,
-            "rate": 0.25
-          }
-        },
-        {
-          "week_start": "2026-10-05",
-          "week_label": "Oct 5\u2013Oct 11",
-          "n": 4,
-          "ml": {
-            "wins": 3,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 3,
-            "rate": 1.0
-          },
-          "ats": {
-            "wins": 4,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 4,
-            "rate": 1.0
-          },
-          "ou": {
-            "wins": 2,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 2,
-            "rate": 1.0
-          }
-        },
-        {
-          "week_start": "2026-10-12",
-          "week_label": "Oct 12\u2013Oct 18",
-          "n": 1,
-          "ml": {
-            "wins": 1,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
-          },
-          "ats": {
-            "wins": 1,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 1.0
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 1,
-            "rate": 0.0
-          }
-        },
-        {
-          "week_start": "2026-10-19",
-          "week_label": "Oct 19\u2013Oct 25",
-          "n": 2,
-          "ml": {
-            "wins": 0,
-            "losses": 2,
-            "pushes": 0,
-            "graded": 2,
-            "rate": 0.0
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 2,
-            "pushes": 0,
-            "graded": 2,
-            "rate": 0.0
-          },
-          "ou": {
-            "wins": 2,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 2,
-            "rate": 1.0
-          }
-        },
-        {
-          "week_start": "2026-10-26",
-          "week_label": "Oct 26\u2013Nov 1",
-          "n": 3,
-          "ml": {
-            "wins": 2,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 3,
-            "rate": 0.6666666666666666
-          },
-          "ats": {
-            "wins": 2,
-            "losses": 1,
-            "pushes": 0,
-            "graded": 3,
-            "rate": 0.6666666666666666
-          },
-          "ou": {
-            "wins": 1,
-            "losses": 2,
-            "pushes": 0,
-            "graded": 3,
-            "rate": 0.3333333333333333
-          }
-        }
-      ]
+      "weekly": []
     },
     {
       "name": "ATP production",
       "sport": "ATP",
-      "season": 2026,
+      "season": 2027,
       "source_type": "issued_predictions",
       "market_notes": {
         "ml": "Issued pre-match model winner vs final result.",
@@ -1332,13 +497,13 @@
         "ou": "Historical sportsbook totals were not retained with issued forecasts."
       },
       "overall": {
-        "n": 571,
+        "n": 0,
         "ml": {
-          "wins": 365,
-          "losses": 206,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 571,
-          "rate": 0.6392294220665499
+          "graded": 0,
+          "rate": null
         },
         "ats": {
           "wins": 0,
@@ -1355,325 +520,12 @@
           "rate": null
         }
       },
-      "weekly": [
-        {
-          "week_start": "2026-08-31",
-          "week_label": "Aug 31\u2013Sep 6",
-          "n": 33,
-          "ml": {
-            "wins": 23,
-            "losses": 10,
-            "pushes": 0,
-            "graded": 33,
-            "rate": 0.696969696969697
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-07",
-          "week_label": "Sep 7\u2013Sep 13",
-          "n": 7,
-          "ml": {
-            "wins": 4,
-            "losses": 3,
-            "pushes": 0,
-            "graded": 7,
-            "rate": 0.5714285714285714
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-21",
-          "week_label": "Sep 21\u2013Sep 27",
-          "n": 57,
-          "ml": {
-            "wins": 36,
-            "losses": 21,
-            "pushes": 0,
-            "graded": 57,
-            "rate": 0.631578947368421
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-28",
-          "week_label": "Sep 28\u2013Oct 4",
-          "n": 46,
-          "ml": {
-            "wins": 31,
-            "losses": 15,
-            "pushes": 0,
-            "graded": 46,
-            "rate": 0.6739130434782609
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-05",
-          "week_label": "Oct 5\u2013Oct 11",
-          "n": 79,
-          "ml": {
-            "wins": 46,
-            "losses": 33,
-            "pushes": 0,
-            "graded": 79,
-            "rate": 0.5822784810126582
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-12",
-          "week_label": "Oct 12\u2013Oct 18",
-          "n": 42,
-          "ml": {
-            "wins": 23,
-            "losses": 19,
-            "pushes": 0,
-            "graded": 42,
-            "rate": 0.5476190476190477
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-19",
-          "week_label": "Oct 19\u2013Oct 25",
-          "n": 104,
-          "ml": {
-            "wins": 63,
-            "losses": 41,
-            "pushes": 0,
-            "graded": 104,
-            "rate": 0.6057692307692307
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-26",
-          "week_label": "Oct 26\u2013Nov 1",
-          "n": 83,
-          "ml": {
-            "wins": 57,
-            "losses": 26,
-            "pushes": 0,
-            "graded": 83,
-            "rate": 0.6867469879518072
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-02",
-          "week_label": "Nov 2\u2013Nov 8",
-          "n": 69,
-          "ml": {
-            "wins": 44,
-            "losses": 25,
-            "pushes": 0,
-            "graded": 69,
-            "rate": 0.6376811594202898
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-09",
-          "week_label": "Nov 9\u2013Nov 15",
-          "n": 27,
-          "ml": {
-            "wins": 18,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 27,
-            "rate": 0.6666666666666666
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-16",
-          "week_label": "Nov 16\u2013Nov 22",
-          "n": 13,
-          "ml": {
-            "wins": 13,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 13,
-            "rate": 1.0
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-12-07",
-          "week_label": "Dec 7\u2013Dec 13",
-          "n": 11,
-          "ml": {
-            "wins": 7,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 11,
-            "rate": 0.6363636363636364
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        }
-      ]
+      "weekly": []
     },
     {
       "name": "WTA production",
       "sport": "WTA",
-      "season": 2026,
+      "season": 2027,
       "source_type": "issued_predictions",
       "market_notes": {
         "ml": "Issued pre-match model winner vs final result.",
@@ -1681,13 +533,13 @@
         "ou": "Historical sportsbook totals were not retained with issued forecasts."
       },
       "overall": {
-        "n": 766,
+        "n": 0,
         "ml": {
-          "wins": 494,
-          "losses": 272,
+          "wins": 0,
+          "losses": 0,
           "pushes": 0,
-          "graded": 766,
-          "rate": 0.6449086161879896
+          "graded": 0,
+          "rate": null
         },
         "ats": {
           "wins": 0,
@@ -1704,398 +556,7 @@
           "rate": null
         }
       },
-      "weekly": [
-        {
-          "week_start": "2026-08-31",
-          "week_label": "Aug 31\u2013Sep 6",
-          "n": 30,
-          "ml": {
-            "wins": 21,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 30,
-            "rate": 0.7
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-07",
-          "week_label": "Sep 7\u2013Sep 13",
-          "n": 35,
-          "ml": {
-            "wins": 26,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 35,
-            "rate": 0.7428571428571429
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-14",
-          "week_label": "Sep 14\u2013Sep 20",
-          "n": 49,
-          "ml": {
-            "wins": 35,
-            "losses": 14,
-            "pushes": 0,
-            "graded": 49,
-            "rate": 0.7142857142857143
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-21",
-          "week_label": "Sep 21\u2013Sep 27",
-          "n": 74,
-          "ml": {
-            "wins": 48,
-            "losses": 26,
-            "pushes": 0,
-            "graded": 74,
-            "rate": 0.6486486486486487
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-09-28",
-          "week_label": "Sep 28\u2013Oct 4",
-          "n": 76,
-          "ml": {
-            "wins": 48,
-            "losses": 28,
-            "pushes": 0,
-            "graded": 76,
-            "rate": 0.631578947368421
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-05",
-          "week_label": "Oct 5\u2013Oct 11",
-          "n": 68,
-          "ml": {
-            "wins": 41,
-            "losses": 27,
-            "pushes": 0,
-            "graded": 68,
-            "rate": 0.6029411764705882
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-12",
-          "week_label": "Oct 12\u2013Oct 18",
-          "n": 110,
-          "ml": {
-            "wins": 64,
-            "losses": 46,
-            "pushes": 0,
-            "graded": 110,
-            "rate": 0.5818181818181818
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-19",
-          "week_label": "Oct 19\u2013Oct 25",
-          "n": 60,
-          "ml": {
-            "wins": 44,
-            "losses": 16,
-            "pushes": 0,
-            "graded": 60,
-            "rate": 0.7333333333333333
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-10-26",
-          "week_label": "Oct 26\u2013Nov 1",
-          "n": 82,
-          "ml": {
-            "wins": 50,
-            "losses": 32,
-            "pushes": 0,
-            "graded": 82,
-            "rate": 0.6097560975609756
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-02",
-          "week_label": "Nov 2\u2013Nov 8",
-          "n": 83,
-          "ml": {
-            "wins": 60,
-            "losses": 23,
-            "pushes": 0,
-            "graded": 83,
-            "rate": 0.7228915662650602
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-09",
-          "week_label": "Nov 9\u2013Nov 15",
-          "n": 29,
-          "ml": {
-            "wins": 12,
-            "losses": 17,
-            "pushes": 0,
-            "graded": 29,
-            "rate": 0.41379310344827586
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-16",
-          "week_label": "Nov 16\u2013Nov 22",
-          "n": 19,
-          "ml": {
-            "wins": 13,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 19,
-            "rate": 0.6842105263157895
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-23",
-          "week_label": "Nov 23\u2013Nov 29",
-          "n": 12,
-          "ml": {
-            "wins": 6,
-            "losses": 6,
-            "pushes": 0,
-            "graded": 12,
-            "rate": 0.5
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-11-30",
-          "week_label": "Nov 30\u2013Dec 6",
-          "n": 25,
-          "ml": {
-            "wins": 16,
-            "losses": 9,
-            "pushes": 0,
-            "graded": 25,
-            "rate": 0.64
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        },
-        {
-          "week_start": "2026-12-14",
-          "week_label": "Dec 14\u2013Dec 20",
-          "n": 14,
-          "ml": {
-            "wins": 10,
-            "losses": 4,
-            "pushes": 0,
-            "graded": 14,
-            "rate": 0.7142857142857143
-          },
-          "ats": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          },
-          "ou": {
-            "wins": 0,
-            "losses": 0,
-            "pushes": 0,
-            "graded": 0,
-            "rate": null
-          }
-        }
-      ]
+      "weekly": []
     }
   ],
   "metric_definition": "Hit rate = wins / (wins + losses). Pushes are displayed separately and excluded from the denominator.",
