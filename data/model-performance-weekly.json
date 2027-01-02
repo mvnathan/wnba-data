@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T18:14:49.318912+00:00",
+  "generated_at_utc": "2027-01-02T16:55:58.396770+00:00",
   "season": 2027,
   "status": "ok",
   "models": [
@@ -50,13 +50,13 @@
         "ou": "Prospective issued-line tracking begins with NBA launch; historical line data is not imputed."
       },
       "overall": {
-        "n": 551,
+        "n": 557,
         "ml": {
-          "wins": 340,
-          "losses": 211,
+          "wins": 344,
+          "losses": 213,
           "pushes": 0,
-          "graded": 551,
-          "rate": 0.617059891107078
+          "graded": 557,
+          "rate": 0.6175942549371634
         },
         "ats": {
           "wins": 40,
@@ -389,13 +389,13 @@
         {
           "week_start": "2026-12-28",
           "week_label": "Dec 28\u2013Jan 3",
-          "n": 34,
+          "n": 40,
           "ml": {
-            "wins": 26,
-            "losses": 8,
+            "wins": 30,
+            "losses": 10,
             "pushes": 0,
-            "graded": 34,
-            "rate": 0.7647058823529411
+            "graded": 40,
+            "rate": 0.75
           },
           "ats": {
             "wins": 3,
