@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2027-01-02T06:51:51.229518+00:00",
+  "generated_at_utc": "2027-01-02T18:37:35.573348+00:00",
   "status": "ok",
   "production_adjustment_enabled": false,
-  "new_posts_seen": 2,
+  "new_posts_seen": 1,
   "new_picks_parsed": 0,
   "ledger_size": 0,
-  "since_id_used": "2139073740206145708",
-  "newest_id": "2139221498065805357",
+  "since_id_used": "2139221498065805357",
+  "newest_id": "2139419503012495572",
   "accounts": {
     "@RufusPeabody": {
       "tier": "established_professional",
@@ -62,18 +62,11 @@
   "new_picks": [],
   "candidate_posts": [
     {
-      "post_id": "2139221498065805357",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2027-01-02T04:45:24.000Z",
-      "text": "Just to be clear, if the Vikings somehow play Carson Wentz and the Giants in the playoffs, they literally can\u2019t set the line high enough.",
-      "url": "https://x.com/wheatonbrando/status/2139221498065805357"
-    },
-    {
-      "post_id": "2139221437801984477",
-      "source": "@wheatonbrando",
-      "published_at_utc": "2027-01-02T04:45:10.000Z",
-      "text": "Just to be clear, if the Vikings somehow play Carson Wentz and the Giants in the playoffs, they literally can\u2019t at the line high enough.",
-      "url": "https://x.com/wheatonbrando/status/2139221437801984477"
+      "post_id": "2139419503012495572",
+      "source": "@iamrahstradamus",
+      "published_at_utc": "2027-01-02T17:52:12.000Z",
+      "text": "@FIVESTARINVEGAS He held the ball for literally 5 seconds. That was the Calvin Johnson play all over again",
+      "url": "https://x.com/iamrahstradamus/status/2139419503012495572"
     }
   ],
   "promotion_thresholds": {
